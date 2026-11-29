@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-11-29T06:21:33+01:00",
-  "ausgabe": "Morgenausgabe 2026-11-29",
-  "gruss": "Guten Morgen am ersten Advent! In der Nacht hatten die deutschen NBA-Spieler viel zu tun: Franz Wagner und Tristan da Silva gewannen mit Orlando deutlich in Washington, Hannes Steinbach holte ein Double-Double. Für Isaiah Hartenstein und OKC gab es in Milwaukee leider die vierte Niederlage in Folge. Morgen um 19:30 Uhr spielt Deutschland in Frankfurt gegen Polen.",
+  "aktualisiert": "2026-11-29T16:15:53+01:00",
+  "ausgabe": "Nachmittagsausgabe 2026-11-29",
+  "gruss": "Hallo am ersten Advent! Heute Abend geht es in der NBA weiter: Um Mitternacht spielen Franz Wagner und Tristan da Silva mit Orlando in Detroit. Golden State empfängt in der Nacht die Clippers. Und morgen um 19:30 Uhr spielt Deutschland in Frankfurt gegen Polen – das WM-Ticket ist schon sicher.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
   "quizId": "2026-11-29",
   "zahlDesTages": {
-    "zahl": "36",
-    "text": "36 Assists spielten die Houston Rockets beim 131:93 gegen Philadelphia – und machten dabei nur 9 Ballverluste."
+    "zahl": "35:14",
+    "text": "So hoch gewannen die Dallas Mavericks das letzte Viertel in Phoenix. Vorher lagen sie mit 17 Punkten hinten – am Ende siegten sie 113:109."
   },
   "spielerDerWoche": {
     "name": "Victor Wembanyama",
@@ -2490,10 +2490,10 @@
       "position": "Guard",
       "favorit": true,
       "stats": {
-        "spiele": 18,
-        "pkt": 32.1,
-        "reb": 4.1,
-        "ast": 4.7
+        "spiele": 19,
+        "pkt": 32.0,
+        "reb": 3.8,
+        "ast": 4.8
       },
       "notiz": "31 Punkte in Milwaukee – doch OKC verlor 111:119. Es war die vierte Niederlage in Folge."
     },
@@ -2519,10 +2519,10 @@
       "deutsch": true,
       "favorit": true,
       "stats": {
-        "spiele": 17,
+        "spiele": 18,
         "pkt": 24.2,
-        "reb": 7.0,
-        "ast": 8.1
+        "reb": 6.8,
+        "ast": 8.0
       },
       "notiz": "23 Punkte und 6 Assists beim 116:91-Sieg in Washington."
     },
@@ -2561,10 +2561,10 @@
       "position": "Center",
       "deutsch": true,
       "stats": {
-        "spiele": 19,
-        "pkt": 8.4,
-        "reb": 10.8,
-        "ast": 3.9
+        "spiele": 20,
+        "pkt": 8.1,
+        "reb": 10.9,
+        "ast": 4.0
       },
       "notiz": "Holte in Milwaukee 12 Rebounds, traf aber nur einen von sieben Würfen. OKC verlor 111:119."
     },
@@ -2575,10 +2575,10 @@
       "position": "Forward",
       "deutsch": true,
       "stats": {
-        "spiele": 15,
-        "pkt": 14.2,
+        "spiele": 16,
+        "pkt": 14.7,
         "reb": 3.6,
-        "ast": 1.5
+        "ast": 1.6
       },
       "notiz": "Traf beim 116:91 in Washington 6 Dreier und machte 22 Punkte."
     },
@@ -2588,10 +2588,10 @@
       "position": "Forward",
       "deutsch": true,
       "stats": {
-        "spiele": 7,
-        "pkt": 2.9,
-        "reb": 3.6,
-        "ast": 0.4
+        "spiele": 8,
+        "pkt": 3.8,
+        "reb": 4.4,
+        "ast": 0.6
       },
       "notiz": "Double-Double gegen Brooklyn: 10 Punkte und 10 Rebounds. Charlotte verlor knapp 116:118."
     },
@@ -3862,53 +3862,24 @@
   },
   "auffaellig": [
     {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-11-28",
-      "titel": "Kel'el Ware",
-      "team": "MIL",
-      "wert": "30 Punkte",
-      "grund": "So viele Punkte hatte der Center noch nie in einem NBA-Spiel. Dazu kamen 13 Rebounds beim Sieg gegen Oklahoma City.",
-      "newsId": "2026-11-29-ware-30-okc-verliert"
-    },
-    {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-11-28",
-      "titel": "Jevon Carter",
-      "team": "ORL",
-      "wert": "6 von 6",
-      "grund": "In der ersten Halbzeit traf er jeden Wurf, darunter fünf Dreier. Mit 17 Punkten stellte er seinen Saisonbestwert auf.",
-      "newsId": "2026-11-29-magic-wagner-da-silva"
-    },
-    {
       "art": "spiel",
       "liga": "NBA",
-      "datum": "2026-11-28",
-      "heim": "CHI",
-      "gast": "IND",
-      "wert": "Nur 1 Punkt!",
-      "grund": "In der letzten Minute wechselte die Führung viermal. Matas Buzelis traf 55 Sekunden vor Schluss zum 108:107.",
-      "newsId": "2026-11-29-bulls-pacers-ein-punkt"
+      "datum": "2026-11-27",
+      "heim": "PHX",
+      "gast": "DAL",
+      "wert": "17 Punkte aufgeholt",
+      "grund": "Nach drei Vierteln lag Dallas 78:95 hinten. Dann gewannen die Mavericks das letzte Viertel 35:14 und blieben im NBA Cup ungeschlagen.",
+      "newsId": "2026-11-28-flagg-mavs-aufholjagd"
     },
     {
       "art": "spieler",
       "liga": "NBA",
-      "datum": "2026-11-28",
-      "titel": "Hannes Steinbach",
-      "team": "CHA",
-      "wert": "10 + 10",
-      "grund": "Der deutsche Rookie schaffte ein Double-Double mit 10 Punkten und 10 Rebounds – fünf davon am gegnerischen Korb.",
-      "newsId": "2026-11-29-steinbach-double-double"
-    },
-    {
-      "art": "spiel",
-      "liga": "NBA",
-      "datum": "2026-11-28",
-      "heim": "HOU",
-      "gast": "PHI",
-      "wert": "36 Assists",
-      "grund": "Houston traf 59 Prozent der Würfe, so gut wie noch nie in dieser Saison. Schon zum fünften Mal in Folge spielten die Rockets 30 oder mehr Assists."
+      "datum": "2026-11-27",
+      "titel": "Giannis Antetokounmpo",
+      "team": "MIA",
+      "wert": "23 Rebounds",
+      "grund": "So viele Rebounds hatte er noch nie in einem NBA-Spiel. Miami gewann damit in New York und beendete die Siegesserie der Knicks.",
+      "newsId": "2026-11-28-giannis-23-rebounds"
     },
     {
       "art": "spieler",
@@ -3917,8 +3888,38 @@
       "titel": "Andreas Obst",
       "team": "GER",
       "wert": "25 Punkte",
-      "grund": "In den letzten zwei Minuten traf er Wurf um Wurf. Damit sicherte er Deutschland das Ticket für die WM 2027.",
+      "grund": "In den letzten zwei Minuten in Riga traf er immer wieder. Mit dem 78:76 hat Deutschland das Ticket für die WM 2027 sicher.",
       "newsId": "2026-11-28-dbb-wm-ticket"
+    },
+    {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-11-27",
+      "titel": "Immanuel Quickley",
+      "team": "TOR",
+      "wert": "Triple-Double",
+      "grund": "24 Punkte, 14 Assists und 10 Rebounds – in drei Kategorien zweistellig. Toronto gewann jedes Viertel gegen Brooklyn.",
+      "newsId": "2026-11-28-quickley-triple-double-nets"
+    },
+    {
+      "art": "spiel",
+      "liga": "NBA",
+      "datum": "2026-11-27",
+      "heim": "BOS",
+      "gast": "ATL",
+      "wert": "Nur 1 Punkt!",
+      "grund": "Atlanta lag zur Pause zwölf Punkte hinten und kam zurück. Derrick Whites Dreier mit der Schlusssirene reichte Boston nicht mehr: 86:87.",
+      "newsId": "2026-11-28-hawks-celtics-1-punkt"
+    },
+    {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-11-28",
+      "titel": "Kel'el Ware",
+      "team": "MIL",
+      "wert": "30 Punkte",
+      "grund": "So viele Punkte hatte der Center noch nie in einem NBA-Spiel. Dazu kamen 13 Rebounds beim Sieg gegen Oklahoma City.",
+      "newsId": "2026-11-29-ware-30-okc-verliert"
     }
   ],
   "legacyGestellt": [
