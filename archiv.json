@@ -2,6 +2,334 @@
   "hinweis": "Ältere Artikel, die aus data.json herausgefallen sind. Gleicher Aufbau wie data.json/news. Neueste zuerst; Artikel älter als 4 Wochen werden gelöscht.",
   "news": [
     {
+      "id": "2026-11-28-dbb-wm-ticket",
+      "liga": "DBB",
+      "lang": "de",
+      "motiv": "flagge",
+      "datum": "2026-11-28",
+      "tags": [],
+      "titel": "WM-Ticket gebucht! Obst rettet den Weltmeister in Riga",
+      "teaser": "Deutschland gewinnt in Lettland ganz knapp 78:76. Andreas Obst macht 25 Punkte – und die Weltmeister fahren 2027 zur WM nach Katar.",
+      "text": [
+        "Das war ein echter Krimi! Die deutschen Basketballer haben am Freitagabend in Riga gegen Lettland mit 78:76 gewonnen. Damit ist klar: Deutschland spielt im Sommer 2027 bei der Weltmeisterschaft in Katar. Dort will der Weltmeister von 2023 seinen Titel verteidigen.",
+        "Zur Pause führte Deutschland 34:28. Doch danach wurde es eng. Die Letten kämpften sich heran und glichen in der 33. Minute zum 61:61 aus. Deutschland verlor viele Bälle und ließ einige Freiwürfe liegen.",
+        "Dann kam die Crunchtime – und die gehörte Andreas Obst. Der Dreier-Spezialist vom FC Bayern traf in den letzten zwei Minuten immer wieder: erst zum 74:71, dann zum 76:71 und 14 Sekunden vor Schluss zum 78:73. Lettland kam per Freiwürfen noch auf 76:78 heran, aber der letzte Wurf der Gastgeber ging daneben.",
+        "Obst war mit 25 Punkten der beste Werfer. Kay Bruhnke machte 14 Punkte, Oscar da Silva 12. Schon am Montag geht es weiter: Um 19:30 Uhr spielt Deutschland in Frankfurt gegen Polen."
+      ],
+      "fakten": [
+        "Endstand: Lettland 76, Deutschland 78",
+        "Halbzeit: 28:34",
+        "Andreas Obst: 25 Punkte",
+        "Kay Bruhnke: 14 Punkte, Oscar da Silva: 12 Punkte",
+        "WM 2027 in Katar: 27. August bis 12. September",
+        "Nächstes Spiel: Montag, 30.11., 19:30 Uhr gegen Polen in Frankfurt"
+      ],
+      "quellen": [
+        "Deutscher Basketball Bund",
+        "FIBA"
+      ],
+      "teams": [
+        "GER",
+        "LAT",
+        "FCB"
+      ],
+      "spieler": []
+    },
+    {
+      "id": "2026-11-28-giannis-23-rebounds",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "korb",
+      "datum": "2026-11-28",
+      "tags": [],
+      "titel": "23 Rebounds! Giannis stoppt die Siegesserie der Knicks",
+      "teaser": "Giannis Antetokounmpo holt so viele Rebounds wie noch nie in seiner Karriere. Miami gewinnt in New York 108:105.",
+      "text": [
+        "Die New York Knicks hatten sechs Spiele in Folge gewonnen. Im Madison Square Garden war am Freitag aber Schluss: Die Miami Heat siegten 108:105.",
+        "Der große Mann des Abends war Giannis Antetokounmpo. Er machte 22 Punkte und holte 23 Rebounds. So viele Rebounds hatte er in seiner ganzen NBA-Karriere noch nie in einem Spiel. Bam Adebayo war mit 25 Punkten Topscorer der Heat.",
+        "Bei den Knicks traf Jalen Brunson 27 Punkte. Neun Sekunden vor Schluss verwandelte er Freiwürfe zum 105:106. Doch dann spielte Davion Mitchell einen Pass zu Pelle Larsson, und der machte mit einem Dunk alles klar.",
+        "Für die Knicks war es auch das Aus im NBA Cup. Sie hatten den Cup im vergangenen Jahr gewonnen."
+      ],
+      "fakten": [
+        "Endstand: Knicks 105, Heat 108",
+        "Giannis Antetokounmpo: 22 Punkte, 23 Rebounds (Karrierebestwert)",
+        "Bam Adebayo: 25 Punkte",
+        "Jalen Brunson: 27 Punkte, 8 Assists",
+        "Die Knicks verlieren nach sechs Siegen in Folge"
+      ],
+      "quellen": [
+        "ESPN",
+        "NBA.com"
+      ],
+      "teams": [
+        "NYK",
+        "MIA"
+      ],
+      "spieler": [
+        "Giannis Antetokounmpo",
+        "Bam Adebayo",
+        "Jalen Brunson",
+        "Davion Mitchell",
+        "Pelle Larsson"
+      ]
+    },
+    {
+      "id": "2026-11-28-hawks-celtics-1-punkt",
+      "liga": "NBA",
+      "lang": "en",
+      "motiv": "dreier",
+      "datum": "2026-11-28",
+      "tags": [],
+      "titel": "Only one point! The Hawks win in Boston",
+      "teaser": "Atlanta beats the Celtics 87:86. Derrick White hits a three at the buzzer – but it is not enough.",
+      "text": [
+        "What a close game! The Atlanta Hawks won 87:86 against the Boston Celtics in the NBA Cup on Friday.",
+        "Boston was ahead 51:39 at halftime. But Atlanta came back. Jalen Johnson scored 24 points and got 12 rebounds. Nickeil Alexander-Walker scored the last four points for the Hawks.",
+        "With 2.6 seconds left, Alexander-Walker made two free throws. Atlanta led 87:83. Then Derrick White shot a long three-pointer. It went in at the buzzer – but Boston still lost by one point.",
+        "Neemias Queta of the Celtics had a big night, too: he grabbed 22 rebounds."
+      ],
+      "fakten": [
+        "Final score: Celtics 86, Hawks 87",
+        "Jalen Johnson: 24 points, 12 rebounds",
+        "Nickeil Alexander-Walker: 20 points",
+        "Neemias Queta (BOS): 22 rebounds",
+        "Halftime: Boston led 51:39"
+      ],
+      "vokabeln": [
+        {
+          "en": "close",
+          "de": "knapp"
+        },
+        {
+          "en": "halftime",
+          "de": "Halbzeit"
+        },
+        {
+          "en": "to come back",
+          "de": "zurückkommen, aufholen"
+        },
+        {
+          "en": "still",
+          "de": "trotzdem"
+        }
+      ],
+      "quellen": [
+        "ESPN",
+        "NBA.com"
+      ],
+      "teams": [
+        "BOS",
+        "ATL"
+      ],
+      "spieler": [
+        "Jalen Johnson",
+        "Nickeil Alexander-Walker",
+        "Derrick White",
+        "Neemias Queta",
+        "Jayson Tatum"
+      ]
+    },
+    {
+      "id": "2026-11-28-flagg-mavs-aufholjagd",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "jubel",
+      "datum": "2026-11-28",
+      "tags": [],
+      "titel": "17 Punkte hinten – Cooper Flagg führt Dallas zum Sieg",
+      "teaser": "Im letzten Viertel drehen die Mavericks das Spiel in Phoenix. Flagg macht 34 Punkte, Dallas bleibt im NBA Cup ohne Niederlage.",
+      "text": [
+        "Nach drei Vierteln sah es schlecht aus für Dallas: Die Phoenix Suns führten 95:78. Doch dann kam ein unglaubliches Schlussviertel. Die Mavericks gewannen es mit 35:14 und am Ende das ganze Spiel mit 113:109.",
+        "Der Anführer war Cooper Flagg. Der 19-Jährige machte 34 Punkte, gab 8 Assists, holte 7 Rebounds und blockte 4 Würfe. Devin Booker traf für Phoenix 31 Punkte, aber im letzten Viertel kamen die Suns kaum noch zum Korb.",
+        "Dallas hat damit alle vier Gruppenspiele im NBA Cup gewonnen."
+      ],
+      "fakten": [
+        "Endstand: Suns 109, Mavericks 113",
+        "Nach drei Vierteln: 95:78 für Phoenix",
+        "Letztes Viertel: 35:14 für Dallas",
+        "Cooper Flagg: 34 Punkte, 8 Assists, 7 Rebounds, 4 Blocks",
+        "Devin Booker: 31 Punkte",
+        "Dallas: 4 Siege, 0 Niederlagen in der Cup-Gruppe"
+      ],
+      "quellen": [
+        "ESPN",
+        "NBA.com"
+      ],
+      "teams": [
+        "DAL",
+        "PHX"
+      ],
+      "spieler": [
+        "Cooper Flagg",
+        "Devin Booker"
+      ]
+    },
+    {
+      "id": "2026-11-28-spurs-drehen-lakers",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-11-28",
+      "tags": [],
+      "titel": "Aufholjagd in San Antonio: Spurs schlagen die Lakers",
+      "teaser": "Zur Pause lagen die Spurs 16 Punkte hinten. Dann drehten Stephon Castle und Victor Wembanyama das Spitzenspiel des Westens.",
+      "text": [
+        "Es war das Duell der beiden besten Teams im Westen. Und es fing für San Antonio gar nicht gut an: Zur Pause führten die Los Angeles Lakers 54:38.",
+        "In der zweiten Halbzeit wurden die Spurs immer stärker. Stephon Castle machte 26 Punkte und gab 9 Assists. Victor Wembanyama kam auf 25 Punkte und 16 Rebounds. Am Ende gewann San Antonio 99:96.",
+        "Luka Dončić machte für die Lakers 31 Punkte. Von 13 Dreiern traf er aber nur einen. Die Spurs stehen jetzt mit 16 Siegen und 4 Niederlagen ganz oben im Westen."
+      ],
+      "fakten": [
+        "Endstand: Spurs 99, Lakers 96",
+        "Halbzeit: 38:54",
+        "Stephon Castle: 26 Punkte, 9 Assists",
+        "Victor Wembanyama: 25 Punkte, 16 Rebounds",
+        "Luka Dončić: 31 Punkte, 1 von 13 Dreiern"
+      ],
+      "quellen": [
+        "ESPN",
+        "NBA.com"
+      ],
+      "teams": [
+        "SAS",
+        "LAL"
+      ],
+      "spieler": [
+        "Stephon Castle",
+        "Victor Wembanyama",
+        "Luka Dončić",
+        "Austin Reaves",
+        "De'Aaron Fox"
+      ]
+    },
+    {
+      "id": "2026-11-28-warriors-in-portland",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "korb",
+      "datum": "2026-11-28",
+      "tags": [],
+      "titel": "Ohne Curry chancenlos: Warriors verlieren in Portland",
+      "teaser": "Golden State fehlen gleich fünf Spieler. Nach dem ersten Viertel steht es schon 11:37 – am Ende gewinnt Portland 116:94.",
+      "text": [
+        "Für die Golden State Warriors war es ein schwerer Abend. Stephen Curry fiel verletzt aus, ebenso Jimmy Butler, Kristaps Porziņģis, Moses Moody und Gui Santos.",
+        "Portland nutzte das sofort aus. Das erste Viertel gewannen die Trail Blazers mit 37:11. Danach kämpften die Warriors zwar, aber der Rückstand war zu groß. Am Ende hieß es 116:94 für Portland.",
+        "Deni Avdija war wieder der beste Werfer der Blazers: 26 Punkte, 7 Rebounds und 7 Assists. Bei Golden State machte Yaxel Lendeborg 18 Punkte. Die Warriors haben jetzt 10 Siege und 9 Niederlagen."
+      ],
+      "fakten": [
+        "Endstand: Trail Blazers 116, Warriors 94",
+        "1. Viertel: 37:11 für Portland",
+        "Deni Avdija: 26 Punkte, 7 Rebounds, 7 Assists",
+        "Toumani Camara: 20 Punkte",
+        "Bester Warriors-Werfer: Yaxel Lendeborg mit 18 Punkten"
+      ],
+      "quellen": [
+        "ESPN",
+        "NBA.com"
+      ],
+      "teams": [
+        "GSW",
+        "POR"
+      ],
+      "spieler": [
+        "Stephen Curry",
+        "Deni Avdija",
+        "Toumani Camara",
+        "Yaxel Lendeborg"
+      ]
+    },
+    {
+      "id": "2026-11-28-quickley-triple-double-nets",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "wurf",
+      "datum": "2026-11-28",
+      "tags": [],
+      "titel": "Triple-Double von Quickley: Nets verlieren in Toronto",
+      "teaser": "Immanuel Quickley sammelt 24 Punkte, 14 Assists und 10 Rebounds. Brooklyn muss ohne Moritz Wagner auskommen.",
+      "text": [
+        "Die Brooklyn Nets haben ihr letztes Gruppenspiel im NBA Cup klar verloren. Bei den Toronto Raptors hieß es am Ende 100:124.",
+        "Moritz Wagner war nicht dabei. Er fiel aus, nachdem er im Spiel in Milwaukee angeschlagen rausmusste.",
+        "Bei Toronto glänzte Immanuel Quickley mit einem Triple-Double: 24 Punkte, 14 Assists und 10 Rebounds. Scottie Barnes war mit 34 Punkten der Topscorer. Für Brooklyn trafen Mikel Brown Jr. und Julius Randle je 21 Punkte.",
+        "Schon am Samstag geht es für die Nets weiter: Um Mitternacht deutscher Zeit spielen sie in Charlotte gegen Dennis Schröder und Hannes Steinbach."
+      ],
+      "fakten": [
+        "Endstand: Raptors 124, Nets 100",
+        "Immanuel Quickley: 24 Punkte, 14 Assists, 10 Rebounds",
+        "Scottie Barnes: 34 Punkte, 3 Blocks",
+        "Mikel Brown Jr. und Julius Randle: je 21 Punkte",
+        "Moritz Wagner fiel aus"
+      ],
+      "quellen": [
+        "ESPN",
+        "NBA.com"
+      ],
+      "teams": [
+        "TOR",
+        "BKN",
+        "CHA"
+      ],
+      "spieler": [
+        "Immanuel Quickley",
+        "Scottie Barnes",
+        "Moritz Wagner",
+        "Mikel Brown Jr.",
+        "Julius Randle",
+        "Dennis Schröder",
+        "Hannes Steinbach"
+      ]
+    },
+    {
+      "id": "2026-11-28-cup-gruppenphase-ende",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "pokal",
+      "datum": "2026-11-28",
+      "tags": [],
+      "titel": "NBA Cup: Sixers und Grizzlies holen den Gruppensieg",
+      "teaser": "In der Nacht auf Samstag ging die Gruppenphase zu Ende. LeBron James und Philadelphia sind genauso weiter wie Memphis und Dallas.",
+      "text": [
+        "Elf Spiele, viele Entscheidungen: Die Gruppenphase im NBA Cup ist vorbei. Die Philadelphia 76ers gewannen 111:87 in Indiana und sind Erster ihrer Gruppe im Osten. LeBron James machte 21 Punkte, 7 Rebounds und 6 Assists.",
+        "Im Westen holten die Memphis Grizzlies den Gruppensieg. Sie gewannen das Endspiel um Platz eins gegen Minnesota mit 114:109. Cedric Coward war mit 22 Punkten bester Werfer. Auch Dallas ist nach vier Siegen in vier Spielen weiter.",
+        "In Denver machte Jamal Murray 36 Punkte beim 120:107 gegen Utah. Detroit gewann gegen Milwaukee 113:98, Isaiah Joe traf dabei fünf Dreier. Und New Orleans siegte 105:104 gegen die Clippers – deren letzter Dreier fiel erst mit der Schlusssirene.",
+        "Die Viertelfinals werden am 4. und 5. Dezember (US-Zeit) gespielt."
+      ],
+      "fakten": [
+        "76ers – Pacers: 111:87 (Philadelphia gewinnt die Gruppe B im Osten)",
+        "Grizzlies – Timberwolves: 114:109 (Memphis gewinnt die Gruppe B im Westen)",
+        "Nuggets – Jazz: 120:107, Jamal Murray 36 Punkte",
+        "Pistons – Bucks: 113:98",
+        "Pelicans – Clippers: 105:104",
+        "Viertelfinals: 4. und 5. Dezember (US-Zeit)"
+      ],
+      "quellen": [
+        "ESPN",
+        "NBA.com"
+      ],
+      "teams": [
+        "PHI",
+        "IND",
+        "MEM",
+        "MIN",
+        "DAL",
+        "DEN",
+        "UTA",
+        "DET",
+        "MIL",
+        "NOP",
+        "LAC"
+      ],
+      "spieler": [
+        "LeBron James",
+        "Cedric Coward",
+        "Jamal Murray",
+        "Nikola Jokić",
+        "Isaiah Joe",
+        "Zion Williamson",
+        "Trey Murphy III",
+        "Brook Lopez"
+      ]
+    },
+    {
       "id": "2026-11-28-deutsche-nba-nacht",
       "liga": "NBA",
       "lang": "de",
@@ -7909,270 +8237,6 @@
         "Tristan da Silva",
         "Dennis Schröder",
         "Hannes Steinbach"
-      ]
-    },
-    {
-      "id": "2026-11-01-wemby-43",
-      "liga": "NBA",
-      "lang": "en",
-      "motiv": "zahlen",
-      "datum": "2026-11-01",
-      "tags": [],
-      "titel": "Wemby scores 43 points",
-      "teaser": "Victor Wembanyama scores 43 points and blocks 6 shots. The Spurs beat Minnesota 121-111.",
-      "text": [
-        "Victor Wembanyama is very tall and very good. On Saturday he played against the Minnesota Timberwolves. He scored 43 points. That is his best game of the season.",
-        "Wemby took 34 shots. He never took so many shots in one game before. He also blocked 6 shots. Once he blocked a three-pointer, ran down the court and made a big dunk.",
-        "Dylan Harper scored 25 points and De'Aaron Fox scored 22. San Antonio has won four games in a row. Minnesota played without Anthony Edwards."
-      ],
-      "fakten": [
-        "Final score: Spurs 121, Timberwolves 111",
-        "Wembanyama: 43 Punkte, 7 Rebounds, 6 Blocks",
-        "34 Würfe – so viele wie noch nie",
-        "Spurs: 4 Siege in Folge"
-      ],
-      "vokabeln": [
-        {
-          "en": "tall",
-          "de": "groß"
-        },
-        {
-          "en": "shot",
-          "de": "Wurf"
-        },
-        {
-          "en": "to block",
-          "de": "blocken, einen Wurf abwehren"
-        },
-        {
-          "en": "in a row",
-          "de": "hintereinander"
-        }
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "SAS",
-        "MIN"
-      ],
-      "spieler": [
-        "Victor Wembanyama",
-        "Dylan Harper",
-        "De'Aaron Fox",
-        "Ayo Dosunmu",
-        "Jonathan Kuminga",
-        "LaMelo Ball",
-        "Anthony Edwards"
-      ]
-    },
-    {
-      "id": "2026-11-01-wochenvorschau",
-      "liga": "BBL",
-      "lang": "de",
-      "motiv": "zahlen",
-      "datum": "2026-11-01",
-      "tags": [],
-      "titel": "Die Woche: Bayern dreimal gefordert, deutsches Duell in Brooklyn",
-      "teaser": "Der FC Bayern spielt in einer Woche in drei Wettbewerben, OKC trifft zweimal auf Cleveland und Moritz Wagner auf Dennis Schröder.",
-      "text": [
-        "Für den FC Bayern wird die neue Woche anstrengend. Am Dienstag um 20 Uhr kommt Braunschweig zu einem Nachholspiel der Bundesliga nach München. Am Donnerstag geht es in der Euroleague nach Villeurbanne in Frankreich. Und am Sonntag um 18 Uhr spielen die Bayern in Würzburg.",
-        "ALBA Berlin hat am Freitag um 20 Uhr ein Heimspiel gegen Hagen. Die Telekom Baskets Bonn spielen am Mittwoch in der Champions League gegen Bnei Herzliya aus Israel.",
-        "In der NBA treffen die Oklahoma City Thunder mit Isaiah Hartenstein gleich zweimal hintereinander auf die Cleveland Cavaliers: erst in Cleveland, dann zu Hause in Oklahoma City. Zweimal kurz hintereinander gegen denselben Gegner – da kann man gleich zeigen, was man aus dem ersten Spiel gelernt hat.",
-        "In der Nacht zu Donnerstag gibt es ein deutsches Duell: Moritz Wagner und die Brooklyn Nets empfangen Charlotte mit Dennis Schröder und Hannes Steinbach. Anwurf ist um 1:30 Uhr deutscher Zeit."
-      ],
-      "fakten": [
-        "Di 3.11., 20 Uhr: FC Bayern – Braunschweig (BBL)",
-        "Do 5.11., 20 Uhr: Villeurbanne – FC Bayern (Euroleague)",
-        "Fr 6.11., 20 Uhr: ALBA – Hagen (BBL)",
-        "Do 5.11., 1:30 Uhr: Brooklyn – Charlotte (NBA)"
-      ],
-      "quellen": [
-        "easycredit-bbl.de",
-        "euroleaguebasketball.net",
-        "espn.com"
-      ],
-      "teams": [
-        "FCB",
-        "BRA",
-        "ASV",
-        "WUE",
-        "ALBA",
-        "HAG",
-        "BON",
-        "HRZ",
-        "OKC",
-        "CLE",
-        "BKN",
-        "CHA"
-      ],
-      "spieler": [
-        "Isaiah Hartenstein",
-        "Moritz Wagner",
-        "Dennis Schröder",
-        "Hannes Steinbach"
-      ]
-    },
-    {
-      "id": "2026-11-01-bbl-samstag",
-      "liga": "BBL",
-      "lang": "de",
-      "motiv": "korb",
-      "datum": "2026-11-01",
-      "tags": [],
-      "titel": "Würzburg feiert, Ulm und Chemnitz siegen",
-      "teaser": "Würzburg gewinnt in Braunschweig mit 96:72. Heute spielt ALBA in Bonn und der FC Bayern in Rostock.",
-      "text": [
-        "Am Samstag gab es drei Spiele in der Bundesliga. Den höchsten Sieg holte Würzburg: Die Baskets gewannen in Braunschweig mit 96:72. Schon zur Pause führte Würzburg mit 58:30. Sam Griffin war mit 19 Punkten bester Werfer.",
-        "Ulm schlug Oldenburg mit 81:65. Michael Rataj machte für Ulm 23 Punkte. Im zweiten Viertel ließ Ulm nur 12 Punkte zu.",
-        "Chemnitz besiegte Ludwigsburg mit 94:78. Zur Pause lag Chemnitz noch mit 43:48 hinten. Doch im dritten Viertel ließen die NINERS nur 10 Punkte zu.",
-        "Heute geht es weiter: Der FC Bayern spielt um 15 Uhr in Rostock. ALBA Berlin tritt um 18 Uhr in Bonn an. Beide Spiele laufen bei DYN."
-      ],
-      "fakten": [
-        "Braunschweig – Würzburg 72:96",
-        "Ulm – Oldenburg 81:65",
-        "Chemnitz – Ludwigsburg 94:78",
-        "Sonntag: Rostock – Bayern (15 Uhr), Bonn – ALBA (18 Uhr)"
-      ],
-      "quellen": [
-        "easyCredit BBL"
-      ],
-      "teams": [
-        "BRA",
-        "WUE",
-        "ULM",
-        "OLD",
-        "CHE",
-        "LUD",
-        "FCB",
-        "ROS",
-        "ALBA",
-        "BON"
-      ],
-      "spieler": []
-    },
-    {
-      "id": "2026-11-01-hornets-sixers",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "ball",
-      "datum": "2026-11-01",
-      "tags": [],
-      "titel": "Schröder und Charlotte verlieren knapp",
-      "teaser": "Die Hornets führten lange gegen die 76ers. Am Ende gewann Philadelphia trotzdem mit 109:104 – sogar ohne LeBron James und Joel Embiid.",
-      "text": [
-        "Philadelphia ließ LeBron James und Joel Embiid in Charlotte ausruhen. Die beiden hatten am Abend vorher gegen die Knicks gespielt. Trotzdem gewannen die 76ers mit 109:104.",
-        "Die Hornets sahen fünf Minuten vor Schluss wie der Sieger aus. Brandon Miller blockte einen Korbleger und legte dann den Ball zu Moussa Diabaté vor. Der dunkte zum 97:90. Doch danach traf Charlotte kaum noch.",
-        "Tyrese Maxey war nicht zu stoppen. Er machte 38 Punkte und brachte Philadelphia mit zwei Freiwürfen 82 Sekunden vor Schluss in Führung. Anfernee Simons kam von der Bank auf 19 Punkte.",
-        "Dennis Schröder verteilte 7 Assists, traf aber nur 1 von 11 Würfen. Bester Hornet war Grayson Allen mit 27 Punkten und 7 Dreiern. Brandon Miller machte 24 Punkte."
-      ],
-      "fakten": [
-        "Endstand: Charlotte 104, Philadelphia 109",
-        "Maxey: 38 Punkte",
-        "Grayson Allen: 7 von 10 Dreiern",
-        "Schröder: 4 Punkte, 7 Assists"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "CHA",
-        "PHI"
-      ],
-      "spieler": [
-        "Dennis Schröder",
-        "Brandon Miller",
-        "Grayson Allen",
-        "Moussa Diabaté",
-        "Tyrese Maxey",
-        "Anfernee Simons",
-        "Jaylen Brown",
-        "LeBron James",
-        "Joel Embiid",
-        "VJ Edgecombe"
-      ]
-    },
-    {
-      "id": "2026-11-01-grizzlies-6-0",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "pokal",
-      "datum": "2026-11-01",
-      "tags": [],
-      "titel": "Memphis bleibt ohne Niederlage",
-      "teaser": "Die Grizzlies schlagen Sacramento mit 136:105. Sechs Siege zum Start – das gab es in Memphis bisher nur einmal.",
-      "text": [
-        "Die Memphis Grizzlies sind das einzige NBA-Team ohne Niederlage. Gegen die Sacramento Kings gewannen sie deutlich mit 136:105.",
-        "Rookie Cameron Boozer war wieder stark. Er machte 27 Punkte und holte 9 Rebounds. Isaiah Stewart traf 8 von 9 Würfen und kam auf 24 Punkte. GG Jackson traf alle 5 Dreier, die er versuchte. Cam Spencer verteilte 13 Assists.",
-        "Mit 6 Siegen in 6 Spielen stellt Memphis den besten Saisonstart der Vereinsgeschichte ein. Genauso gut lief es nur in der Saison 2014/15.",
-        "Bei Sacramento zeigte ein anderer Rookie, was er kann: Darius Acuff Jr. machte 38 Punkte und traf 9 Dreier. Trotzdem haben die Kings noch kein Spiel gewonnen."
-      ],
-      "fakten": [
-        "Endstand: Memphis 136, Sacramento 105",
-        "Memphis: 6 Siege, 0 Niederlagen",
-        "Boozer: 27 Punkte, 9 Rebounds",
-        "Acuff Jr.: 38 Punkte, 9 von 14 Dreiern"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "MEM",
-        "SAC"
-      ],
-      "spieler": [
-        "Cameron Boozer",
-        "Isaiah Stewart",
-        "GG Jackson",
-        "Cam Spencer",
-        "Darius Acuff Jr.",
-        "Domantas Sabonis",
-        "De'Andre Hunter"
-      ]
-    },
-    {
-      "id": "2026-11-01-thunder-rockets",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "korb",
-      "datum": "2026-11-01",
-      "tags": [],
-      "titel": "OKC verliert das Spitzenspiel in Houston",
-      "teaser": "Die Thunder verlieren bei den Rockets mit 98:119. Es ist schon die zweite Niederlage in Folge. Und Chet Holmgren fällt länger aus.",
-      "text": [
-        "Das Duell der Top-Teams im Westen ging klar an Houston. Die Rockets gewannen gegen Oklahoma City mit 119:98.",
-        "Im zweiten Viertel machte Houston einen 18:4-Lauf und führte plötzlich mit 21 Punkten. OKC kam vor der Pause noch einmal auf 51:62 heran. Doch nach der Pause zog Houston sofort wieder davon.",
-        "Jabari Smith Jr. war der beste Werfer des Abends. Er machte 30 Punkte und traf 6 Dreier. Marcus Smart versenkte sogar 7 von 10 Dreiern und kam auf 24 Punkte. Alperen Sengun verpasste mit 16 Punkten, 10 Assists und 9 Rebounds nur knapp ein Triple-Double.",
-        "Bei OKC machte Shai Gilgeous-Alexander 26 Punkte. Isaiah Hartenstein kam auf 10 Punkte, 7 Rebounds und 3 Steals. Die Thunder müssen jetzt mindestens zwei Monate ohne Chet Holmgren auskommen, er fällt verletzt aus. Nach vier Siegen zum Start hat OKC nun zweimal hintereinander verloren."
-      ],
-      "fakten": [
-        "Endstand: Houston 119, Oklahoma City 98",
-        "Jabari Smith Jr.: 30 Punkte, 9 Rebounds",
-        "Marcus Smart: 7 von 10 Dreiern",
-        "Gilgeous-Alexander: 26 Punkte",
-        "OKC-Bilanz: 4 Siege, 2 Niederlagen"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "OKC",
-        "HOU"
-      ],
-      "spieler": [
-        "Shai Gilgeous-Alexander",
-        "Isaiah Hartenstein",
-        "Chet Holmgren",
-        "Jabari Smith",
-        "Marcus Smart",
-        "Alperen Sengun",
-        "Kevin Durant",
-        "Kenrich Williams",
-        "Bennett Stirtz"
       ]
     }
   ]

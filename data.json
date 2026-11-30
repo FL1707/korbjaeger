@@ -1,86 +1,81 @@
 {
-  "aktualisiert": "2026-11-29T16:15:53+01:00",
-  "ausgabe": "Nachmittagsausgabe 2026-11-29",
-  "gruss": "Hallo am ersten Advent! Heute Abend geht es in der NBA weiter: Um Mitternacht spielen Franz Wagner und Tristan da Silva mit Orlando in Detroit. Golden State empfängt in der Nacht die Clippers. Und morgen um 19:30 Uhr spielt Deutschland in Frankfurt gegen Polen – das WM-Ticket ist schon sicher.",
+  "aktualisiert": "2026-11-30T06:24:09+01:00",
+  "ausgabe": "Morgenausgabe",
+  "gruss": "Guten Morgen und einen guten Start in die Woche! Franz Wagner machte in der Nacht 31 Punkte beim Sieg in Detroit, und die Warriors gewannen mit der Schlusssirene. Heute um 19:30 Uhr spielt Deutschland in Frankfurt gegen Polen. In der Nacht ist OKC in Brooklyn zu Gast.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
-  "quizId": "2026-11-29",
+  "quizId": "2026-11-30",
   "zahlDesTages": {
-    "zahl": "35:14",
-    "text": "So hoch gewannen die Dallas Mavericks das letzte Viertel in Phoenix. Vorher lagen sie mit 17 Punkten hinten – am Ende siegten sie 113:109."
+    "zahl": "728",
+    "text": "So viele Spiele hintereinander stand Giannis Antetokounmpo in der Startaufstellung. Am Sonntag kam er zum ersten Mal seit 2015 von der Bank – und machte 36 Punkte."
   },
   "spielerDerWoche": {
-    "name": "Victor Wembanyama",
-    "team": "SAS",
-    "text": "Gegen New Orleans machte er 50 Punkte und holte 19 Rebounds. Mit ihm stehen die San Antonio Spurs ganz oben im Westen.",
+    "name": "Franz Wagner",
+    "team": "ORL",
+    "text": "Mit 23 Punkten in Washington und 31 Punkten in Detroit führte er Orlando am Wochenende zu zwei Auswärtssiegen.",
     "profil": {
-      "geboren": "2004-01-04",
-      "geburtsort": "Le Chesnay (Frankreich)",
-      "nation": "Frankreich",
-      "groesse": "2,24 m",
-      "position": "Center",
-      "nummer": 1,
+      "geboren": "2001-08-27",
+      "geburtsort": "Berlin",
+      "nation": "Deutschland",
+      "groesse": "2,08 m",
+      "position": "Flügelspieler (Forward)",
+      "nummer": 22,
       "stationen": [
         {
-          "zeit": "bis 2021",
-          "team": "Nanterre 92",
-          "info": "Jugend und erste Profi-Spiele in Frankreich"
+          "zeit": "bis 2019",
+          "team": "ALBA Berlin",
+          "info": "Jugend und erste Profi-Spiele in der Bundesliga"
         },
         {
-          "zeit": "2021–2022",
-          "team": "ASVEL Villeurbanne",
-          "info": "Profi in Frankreich und Euroleague"
+          "zeit": "2019–2021",
+          "team": "Michigan Wolverines",
+          "info": "College in den USA"
         },
         {
-          "zeit": "2022–2023",
-          "team": "Metropolitans 92",
-          "info": "Profi in Frankreich, bester Spieler der Liga"
-        },
-        {
-          "zeit": "seit 2023",
-          "team": "San Antonio Spurs",
-          "info": "NBA, Nummer 1 im Draft 2023"
+          "zeit": "seit 2021",
+          "team": "Orlando Magic",
+          "info": "NBA, Nummer 8 im Draft 2021"
         }
       ],
       "saisons": [
         {
           "saison": "2026/27",
-          "team": "San Antonio Spurs",
+          "team": "Orlando Magic",
           "liga": "NBA",
           "live": "nba",
-          "sp": 17,
-          "pkt": 29.9,
-          "fgp": 54.1,
-          "tpp": 31.5,
-          "reb": 12.3,
-          "ast": 3.2
+          "sp": 18,
+          "pkt": 24.2,
+          "fgp": 47.2,
+          "tpp": 23.9,
+          "reb": 6.8,
+          "ast": 8.0
         },
         {
           "saison": "2025/26",
-          "team": "San Antonio Spurs",
+          "team": "Orlando Magic",
           "liga": "NBA",
-          "sp": 64,
-          "pkt": 25.0,
-          "fgp": 51.2,
-          "tpp": 34.9,
-          "reb": 11.5,
-          "ast": 3.1
+          "sp": 34,
+          "pkt": 20.6,
+          "fgp": 48.1,
+          "tpp": 34.5,
+          "reb": 5.2,
+          "ast": 3.3
         }
       ],
       "fakten": [
-        "2023 wählten ihn die San Antonio Spurs im Draft als Nummer 1 aus.",
-        "2024 wurde er einstimmig zum Rookie des Jahres gewählt.",
-        "Bei den Olympischen Spielen 2024 in Paris gewann er mit Frankreich die Silbermedaille.",
-        "2026 stand er mit den Spurs zum ersten Mal in den NBA-Finals."
+        "Er ist in Berlin geboren und lernte das Basketballspielen bei ALBA Berlin.",
+        "2021 wählten ihn die Orlando Magic im Draft an Nummer 8 aus.",
+        "2023 wurde er mit Deutschland Weltmeister, 2025 auch Europameister.",
+        "Sein älterer Bruder Moritz Wagner spielt ebenfalls in der NBA."
       ],
       "bild": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_%28cropped%29.jpg/500px-Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_%28cropped%29.jpg",
-        "seite": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_(cropped).jpg",
-        "autor": "Daiei Onoguchi",
-        "lizenz": "CC BY 4.0",
-        "lizenzUrl": "https://creativecommons.org/licenses/by/4.0"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Franz_Wagner_%28basketball%29.jpg/500px-Franz_Wagner_%28basketball%29.jpg",
+        "seite": "https://commons.wikimedia.org/wiki/File:Franz_Wagner_(basketball).jpg",
+        "autor": "Sven Mandel",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "quellen": [
         "ESPN",
@@ -91,131 +86,139 @@
     }
   },
   "werIst": {
-    "id": "2026-11-29",
+    "id": "2026-11-30",
     "fragen": [
       {
         "liga": "NBA",
         "hinweise": [
-          "Er spielte im College für North Carolina.",
-          "Viele Jahre lang spielte er für die Chicago Bulls.",
-          "Am Samstag machte er 37 Punkte für Charlotte gegen Brooklyn."
+          "Im College spielte er für die kleine Murray State University.",
+          "2020 wurde er mit den Memphis Grizzlies Rookie des Jahres.",
+          "Am Sonntag kam er für Portland zurück und machte 24 Punkte und 10 Assists."
         ],
         "antworten": [
-          "Collin Sexton",
+          "De'Aaron Fox",
+          "Ja Morant",
+          "LaMelo Ball"
+        ],
+        "richtig": 1,
+        "erklaerung": "Ja Morant spielt jetzt für die Portland Trail Blazers."
+      },
+      {
+        "liga": "Deutschland",
+        "hinweise": [
+          "Als Spieler wurde er 2006 mit Spanien Weltmeister.",
+          "Viele Jahre spielte er in Bilbao.",
+          "Heute ist er Bundestrainer der deutschen Herren."
+        ],
+        "antworten": [
+          "Gordon Herbert",
+          "Svetislav Pešić",
+          "Álex Mumbrú"
+        ],
+        "richtig": 2,
+        "erklaerung": "Álex Mumbrú trainiert die deutsche Nationalmannschaft."
+      },
+      {
+        "liga": "NBA-Legende",
+        "hinweise": [
+          "Er wuchs in Chicago auf und spielte dort für die Bulls.",
+          "2008 wählten ihn die Bulls im Draft an Nummer 1.",
+          "2011 wurde er der jüngste MVP der NBA-Geschichte."
+        ],
+        "antworten": [
+          "Derrick Rose",
+          "Russell Westbrook",
+          "Kyrie Irving"
+        ],
+        "richtig": 0,
+        "erklaerung": "Derrick Rose war erst 22 Jahre alt, als er MVP wurde."
+      },
+      {
+        "liga": "NBA",
+        "hinweise": [
+          "Er kommt aus Bosnien und Herzegowina.",
+          "Er ist Center und bekannt für seine guten Pässe.",
+          "Am Sonntag hatte er für Utah ein Triple-Double mit 13 Assists."
+        ],
+        "antworten": [
+          "Jonas Valančiūnas",
+          "Nikola Vučević",
+          "Jusuf Nurkić"
+        ],
+        "richtig": 2,
+        "erklaerung": "Jusuf Nurkić spielt für die Utah Jazz."
+      },
+      {
+        "liga": "Euroleague",
+        "hinweise": [
+          "Er ist ein kleiner, sehr schneller Aufbauspieler aus Argentinien.",
+          "Zwei Jahre spielte er in der NBA für die Denver Nuggets.",
+          "Mit Real Madrid gewann er mehrmals die Euroleague."
+        ],
+        "antworten": [
+          "Facundo Campazzo",
+          "Sergio Llull",
+          "Luca Vildoza"
+        ],
+        "richtig": 0,
+        "erklaerung": "Facundo Campazzo ist einer der besten Passgeber Europas."
+      },
+      {
+        "liga": "NBA",
+        "hinweise": [
+          "2021 wurde er mit Milwaukee NBA-Meister.",
+          "2024 gewann er noch einen Titel – mit Boston.",
+          "Am Sonntag traf er für Portland in der Schlussphase die wichtigen Würfe."
+        ],
+        "antworten": [
+          "Mike Conley",
+          "Jrue Holiday",
+          "Kyle Lowry"
+        ],
+        "richtig": 1,
+        "erklaerung": "Jrue Holiday spielt jetzt für die Portland Trail Blazers."
+      },
+      {
+        "liga": "NBA-Legende",
+        "hinweise": [
+          "Im College spielte er für North Carolina.",
+          "Sein Spitzname war „Big Game James“.",
+          "1988 wurde er mit den Lakers bester Spieler der Finals."
+        ],
+        "antworten": [
+          "Magic Johnson",
+          "James Worthy",
+          "Kareem Abdul-Jabbar"
+        ],
+        "richtig": 1,
+        "erklaerung": "James Worthy gewann mit den Lakers drei Meistertitel."
+      },
+      {
+        "liga": "NBA",
+        "hinweise": [
+          "Er ist in Chicago aufgewachsen und spielte lange für die Bulls.",
+          "Im College spielte er für Illinois.",
+          "Am Sonntag machte er 34 Punkte für Minnesota in Sacramento."
+        ],
+        "antworten": [
+          "Terrence Shannon Jr.",
           "Coby White",
-          "Jordan Poole"
-        ],
-        "richtig": 1,
-        "erklaerung": "Coby White ist jetzt bei den Charlotte Hornets."
-      },
-      {
-        "liga": "NBA-Legende",
-        "hinweise": [
-          "Er spielte viele Jahre für die Portland Trail Blazers.",
-          "Wegen seiner eleganten Bewegungen nannte man ihn „The Glide“.",
-          "1995 wurde er mit Houston und Hakeem Olajuwon Meister."
-        ],
-        "antworten": [
-          "Clyde Drexler",
-          "Scottie Pippen",
-          "Dominique Wilkins"
-        ],
-        "richtig": 0,
-        "erklaerung": "Clyde Drexler war einer der besten Flügelspieler der 1990er."
-      },
-      {
-        "liga": "Deutschland",
-        "hinweise": [
-          "Sie spielte College-Basketball in Oregon State.",
-          "Sie spielte in der WNBA, der Profiliga der Frauen in den USA.",
-          "Sie ist Center der deutschen Damen-Nationalmannschaft."
-        ],
-        "antworten": [
-          "Svenja Brunckhorst",
-          "Luisa Geiselsöder",
-          "Marie Gülich"
+          "Ayo Dosunmu"
         ],
         "richtig": 2,
-        "erklaerung": "Marie Gülich ist eine der erfahrensten deutschen Basketballerinnen."
-      },
-      {
-        "liga": "NBA",
-        "hinweise": [
-          "Er kam 2024 als Rookie zu den Miami Heat.",
-          "Im College spielte er für Oregon und Indiana.",
-          "Am Samstag machte er 30 Punkte für Milwaukee gegen OKC."
-        ],
-        "antworten": [
-          "Walker Kessler",
-          "Zach Edey",
-          "Kel'el Ware"
-        ],
-        "richtig": 2,
-        "erklaerung": "Kel'el Ware stellte gegen OKC seinen Karrierebestwert auf."
-      },
-      {
-        "liga": "NBA-Legende",
-        "hinweise": [
-          "Er kam 1989 aus der Sowjetunion zu den Golden State Warriors.",
-          "1992 gewann er mit Litauen Olympia-Bronze.",
-          "Er war einer der ersten Europäer, die in der NBA zu Stars wurden."
-        ],
-        "antworten": [
-          "Šarūnas Marčiulionis",
-          "Arvydas Sabonis",
-          "Dražen Petrović"
-        ],
-        "richtig": 0,
-        "erklaerung": "Šarūnas Marčiulionis war ein schneller, kräftiger Guard aus Litauen."
-      },
-      {
-        "liga": "Deutschland",
-        "hinweise": [
-          "Er wurde in den USA geboren und spielt für Deutschland.",
-          "Er spielte mehrere Jahre für den FC Bayern München.",
-          "2023 wurde er mit Deutschland Weltmeister – als Verteidigungs-Spezialist."
-        ],
-        "antworten": [
-          "Johannes Voigtmann",
-          "Nick Weiler-Babb",
-          "David Krämer"
-        ],
-        "richtig": 1,
-        "erklaerung": "Nick Weiler-Babb war bei der WM 2023 ein wichtiger Verteidiger."
-      },
-      {
-        "liga": "NBA",
-        "hinweise": [
-          "Er kam ohne Draft in die NBA.",
-          "2024 wurde er als bester Bankspieler (Sixth Man) ausgezeichnet.",
-          "Am Samstag machte er 27 Punkte für Charlotte."
-        ],
-        "antworten": [
-          "Bobby Portis",
-          "Malik Monk",
-          "Naz Reid"
-        ],
-        "richtig": 2,
-        "erklaerung": "Naz Reid wurde mit Minnesota bester Sechster Mann der Saison 2023/24."
-      },
-      {
-        "liga": "NBA-Legende",
-        "hinweise": [
-          "Er spielte für die Lakers in Minneapolis und in Los Angeles.",
-          "Er schien in der Luft zu schweben, bevor er warf.",
-          "1962 machte er in einem Finalspiel 61 Punkte."
-        ],
-        "antworten": [
-          "Bob Pettit",
-          "Elgin Baylor",
-          "Jerry West"
-        ],
-        "richtig": 1,
-        "erklaerung": "Elgin Baylor war einer der ersten Spieler mit spektakulären Flugeinlagen."
+        "erklaerung": "Ayo Dosunmu spielt jetzt für die Minnesota Timberwolves."
       }
     ]
   },
   "werGestellt": [
+    "Ja Morant",
+    "Álex Mumbrú",
+    "Derrick Rose",
+    "Jusuf Nurkić",
+    "Facundo Campazzo",
+    "Jrue Holiday",
+    "James Worthy",
+    "Ayo Dosunmu",
     "Coby White",
     "Clyde Drexler",
     "Marie Gülich",
@@ -401,6 +404,384 @@
     "Shaquille O'Neal"
   ],
   "news": [
+    {
+      "id": "2026-11-30-franz-wagner-31-detroit",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-11-30",
+      "tags": [],
+      "titel": "31 Punkte! Franz Wagner führt Orlando zum Sieg in Detroit",
+      "teaser": "Die Magic gewinnen 108:101 bei den Pistons. Franz Wagner macht 31 Punkte und verwandelt am Ende die wichtigen Freiwürfe.",
+      "text": [
+        "Zweiter Sieg in zwei Nächten für die Orlando Magic! Nach dem klaren Erfolg in Washington gewann Orlando auch in Detroit, diesmal mit 108:101. Bester Mann auf dem Feld war Franz Wagner mit 31 Punkten und 7 Assists.",
+        "Erst fünf Tage vorher hatte Orlando zu Hause noch deutlich gegen Detroit verloren. Diesmal holten die Magic viel mehr Rebounds: 51 zu 31! Allein 20 Bälle schnappten sie sich nach eigenen Fehlwürfen. Wendell Carter Jr. holte 10 Rebounds.",
+        "Spannend wurde es trotzdem. Detroit kam 1:46 Minuten vor Schluss bis auf 99:101 heran. Dann traf Desmond Bane zwei Freiwürfe. Und 15 Sekunden vor dem Ende verwandelte Franz Wagner zwei Freiwürfe zum 107:101 – die Entscheidung.",
+        "Desmond Bane machte 27 Punkte. Tristan da Silva kam auf 9 Punkte, er traf drei Dreier. Am Mittwoch um 2 Uhr nachts spielt Orlando in Dallas."
+      ],
+      "fakten": [
+        "Endstand: Pistons 101, Magic 108",
+        "Franz Wagner: 31 Punkte, 7 Assists, 6 Rebounds",
+        "Desmond Bane: 27 Punkte",
+        "Rebounds: Orlando 51, Detroit 31",
+        "Isaiah Joe (DET): 23 Punkte"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "teams": [
+        "ORL",
+        "DET",
+        "DAL"
+      ],
+      "spieler": [
+        "Franz Wagner",
+        "Desmond Bane",
+        "Wendell Carter Jr.",
+        "Tristan da Silva",
+        "Isaiah Joe",
+        "Ausar Thompson"
+      ]
+    },
+    {
+      "id": "2026-11-30-warriors-santos-sirene",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "jubel",
+      "datum": "2026-11-30",
+      "tags": [],
+      "titel": "Mit der Sirene! Gui Santos rettet die Warriors",
+      "teaser": "Golden State schlägt die Clippers 105:103. Der Siegtreffer fällt genau mit der Schlusssirene.",
+      "text": [
+        "Was für ein Ende in San Francisco! Beim Stand von 103:103 bekam Gui Santos von Yaxel Lendeborg den Ball unter dem Korb. Er legte ihn hinein – genau als die Schlusssirene ertönte. Die Golden State Warriors gewannen 105:103 gegen die Los Angeles Clippers.",
+        "Dabei sah es lange schlecht aus. Früh im Spiel lagen die Warriors schon 16 Punkte hinten. Doch sie kämpften sich Stück für Stück heran. Knapp vier Minuten vor Schluss traf Lendeborg einen wichtigen Dreier.",
+        "Kurz vor dem Ende wurde es noch einmal eng: Max Strus klaute Lendeborg den Ball. Doch Darius Garland vergab danach für die Clippers einen Korbleger. So hatte Golden State noch die letzte Chance – und nutzte sie.",
+        "Rookie Lendeborg war mit 26 Punkten bester Werfer. Brandin Podziemski machte 24 Punkte. Für die Warriors war es der neunte Heimsieg in Folge. Stephen Curry fehlt weiter verletzt. Er hofft, am 7. Dezember in New Orleans wieder spielen zu können."
+      ],
+      "fakten": [
+        "Endstand: Warriors 105, Clippers 103",
+        "Siegtreffer: Gui Santos mit der Schlusssirene",
+        "Yaxel Lendeborg: 26 Punkte, 8 Rebounds, 6 Assists",
+        "Brandin Podziemski: 24 Punkte",
+        "Charles Bassey: 17 Punkte, 12 Rebounds",
+        "9. Heimsieg in Folge"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "teams": [
+        "GSW",
+        "LAC"
+      ],
+      "spieler": [
+        "Gui Santos",
+        "Yaxel Lendeborg",
+        "Brandin Podziemski",
+        "Charles Bassey",
+        "Stephen Curry",
+        "Max Strus",
+        "Darius Garland",
+        "Rui Hachimura",
+        "Draymond Green"
+      ]
+    },
+    {
+      "id": "2026-11-30-wembanyama-sieben-blocks",
+      "liga": "NBA",
+      "lang": "en",
+      "motiv": "korb",
+      "datum": "2026-11-30",
+      "tags": [],
+      "titel": "40 points and 7 blocks: Wemby is too good for Boston",
+      "teaser": "Victor Wembanyama scores 40 points. The Spurs beat the Celtics 126:105.",
+      "text": [
+        "Victor Wembanyama had another amazing game. He scored 40 points, grabbed 10 rebounds and blocked 7 shots. The San Antonio Spurs beat the Boston Celtics 126:105.",
+        "The first half was close. But in the fourth quarter, the Spurs started with an 11:2 run. Wembanyama scored 8 points in that run.",
+        "Wemby now has 705 blocks for the Spurs. Only two players in team history have more: Tim Duncan and David Robinson. Dylan Harper added 21 points. Jayson Tatum scored 23 points for Boston."
+      ],
+      "fakten": [
+        "Final score: Spurs 126, Celtics 105",
+        "Victor Wembanyama: 40 points, 10 rebounds, 7 blocks",
+        "Dylan Harper: 21 points",
+        "Stephon Castle: 17 points, 9 assists",
+        "Jayson Tatum (BOS): 23 points"
+      ],
+      "vokabeln": [
+        {
+          "en": "amazing",
+          "de": "unglaublich, toll"
+        },
+        {
+          "en": "to block",
+          "de": "blocken, abwehren"
+        },
+        {
+          "en": "close",
+          "de": "knapp, eng"
+        },
+        {
+          "en": "run",
+          "de": "Lauf (viele Punkte am Stück)"
+        },
+        {
+          "en": "history",
+          "de": "Geschichte"
+        }
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "teams": [
+        "SAS",
+        "BOS"
+      ],
+      "spieler": [
+        "Victor Wembanyama",
+        "Dylan Harper",
+        "Stephon Castle",
+        "Jayson Tatum",
+        "Derrick White"
+      ]
+    },
+    {
+      "id": "2026-11-30-giannis-von-der-bank",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "korb",
+      "datum": "2026-11-30",
+      "tags": [],
+      "titel": "Zum ersten Mal seit 2015 von der Bank: Giannis macht 36 Punkte",
+      "teaser": "Miami gewinnt in Cleveland 124:119. Giannis Antetokounmpo kommt als Einwechselspieler und ist trotzdem der beste Werfer.",
+      "text": [
+        "Seltener Anblick in Cleveland: Giannis Antetokounmpo saß beim Anpfiff auf der Bank! Eigentlich sollte er in der Startaufstellung stehen. Kurz vor dem Spiel entschied Miami aber anders. Nach ein paar Minuten kam er ins Spiel.",
+        "Vorher hatte Giannis 728 Spiele hintereinander von Anfang an gespielt. Zuletzt war er im Dezember 2015 eingewechselt worden – damals noch für Milwaukee.",
+        "Von der Bank aus machte er dann 36 Punkte. Die Entscheidung brachte aber ein anderer: 37 Sekunden vor Schluss traf Davion Mitchell beim Stand von 118:118 einen Dreier aus der Ecke. Erst sah es so aus, als würde der Korb nicht zählen. Doch der Videobeweis zeigte: Der Wurf war gültig.",
+        "Miami gewann 124:119. Es war der neunte Sieg der Heat in den letzten zehn Spielen. Bei Cleveland machte Donovan Mitchell 27 Punkte."
+      ],
+      "fakten": [
+        "Endstand: Cavaliers 119, Heat 124",
+        "Giannis Antetokounmpo: 36 Punkte von der Bank",
+        "Vorher 728 Spiele in Folge in der Startaufstellung",
+        "Davion Mitchell: entscheidender Dreier, 14 Punkte, 9 Assists",
+        "Donovan Mitchell (CLE): 27 Punkte"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "teams": [
+        "MIA",
+        "CLE",
+        "MIL"
+      ],
+      "spieler": [
+        "Giannis Antetokounmpo",
+        "Davion Mitchell",
+        "Bam Adebayo",
+        "Klay Thompson",
+        "Donovan Mitchell",
+        "James Harden",
+        "Jarrett Allen"
+      ]
+    },
+    {
+      "id": "2026-11-30-barnes-41-raptors",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-11-30",
+      "tags": [],
+      "titel": "41 Punkte! Scottie Barnes stellt seinen Rekord ein",
+      "teaser": "Toronto schlägt Denver 118:105. Scottie Barnes macht so viele Punkte wie noch nie – zum zweiten Mal in seiner Karriere.",
+      "text": [
+        "Scottie Barnes hatte einen Riesenabend. Er machte 41 Punkte und holte 10 Rebounds. Das ist sein Karrierebestwert – so viele Punkte hatte er bisher erst einmal gemacht.",
+        "Im dritten Viertel lag Toronto noch 75:87 hinten. Dann starteten die Raptors einen Lauf von 12:0 Punkten und glichen zum 87:87 aus. Allein im dritten Viertel machte Barnes 15 Punkte.",
+        "Immanuel Quickley verteilte 14 Assists. Die Raptors gewannen 118:105. Vorher hatten sie siebenmal hintereinander gegen Denver verloren. Bei den Nuggets machte Nikola Jokić 24 Punkte."
+      ],
+      "fakten": [
+        "Endstand: Raptors 118, Nuggets 105",
+        "Scottie Barnes: 41 Punkte (Karrierebestwert eingestellt), 10 Rebounds",
+        "Immanuel Quickley: 18 Punkte, 14 Assists",
+        "Lauf von 12:0 im dritten Viertel",
+        "Nikola Jokić (DEN): 24 Punkte"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "teams": [
+        "TOR",
+        "DEN"
+      ],
+      "spieler": [
+        "Scottie Barnes",
+        "Immanuel Quickley",
+        "Collin Murray-Boyles",
+        "Ja'Kobe Walter",
+        "Nikola Jokić",
+        "Jamal Murray"
+      ]
+    },
+    {
+      "id": "2026-11-30-hawks-sechs-siege",
+      "liga": "NBA",
+      "lang": "en",
+      "motiv": "jubel",
+      "datum": "2026-11-30",
+      "tags": [],
+      "titel": "Six wins in a row! The Hawks never trail in New York",
+      "teaser": "Atlanta wins 132:108 against the Knicks. The Hawks have the longest winning streak in the NBA right now.",
+      "text": [
+        "The Atlanta Hawks are on fire! They beat the New York Knicks 132:108. It was their sixth win in a row. No other NBA team has a longer winning streak right now.",
+        "The Hawks scored the first 8 points of the game. They never trailed. At one point, they were 30 points ahead.",
+        "Jalen Johnson scored 26 points and grabbed 12 rebounds. Eight Hawks players scored 10 points or more. For New York, Karl-Anthony Towns had 27 points."
+      ],
+      "fakten": [
+        "Final score: Knicks 108, Hawks 132",
+        "6 wins in a row for Atlanta",
+        "Jalen Johnson: 26 points, 12 rebounds, 7 assists",
+        "8 Hawks players with 10 or more points",
+        "Karl-Anthony Towns (NYK): 27 points"
+      ],
+      "vokabeln": [
+        {
+          "en": "on fire",
+          "de": "in Topform"
+        },
+        {
+          "en": "winning streak",
+          "de": "Siegesserie"
+        },
+        {
+          "en": "to trail",
+          "de": "hinten liegen"
+        },
+        {
+          "en": "ahead",
+          "de": "vorne"
+        }
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "teams": [
+        "ATL",
+        "NYK"
+      ],
+      "spieler": [
+        "Jalen Johnson",
+        "Nickeil Alexander-Walker",
+        "Dyson Daniels",
+        "Luguentz Dort",
+        "Karl-Anthony Towns",
+        "Jalen Brunson"
+      ]
+    },
+    {
+      "id": "2026-11-30-nba-sonntag-kurz",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "wurf",
+      "datum": "2026-11-30",
+      "tags": [],
+      "titel": "Doncic, Morant und ein Triple-Double: Der NBA-Sonntag kurz",
+      "teaser": "Luka Dončić macht 38 Punkte, Ja Morant feiert ein starkes Comeback und Jusuf Nurkić sammelt ein Triple-Double.",
+      "text": [
+        "In Memphis machte Luka Dončić 38 Punkte. Die Grizzlies hatten einen Rückstand von 23 Punkten aufgeholt und zum 88:88 ausgeglichen. Dann machte Dončić in vier Minuten 10 Punkte – die Lakers gewannen 103:95.",
+        "Ja Morant spielte nach zwölf Spielen Pause wieder für Portland. Er machte 24 Punkte und 10 Assists. Die Blazers lagen gegen New Orleans schon 75:90 hinten. Dann traf Jrue Holiday in der Schlussphase wichtige Würfe – Portland gewann 112:109.",
+        "In Salt Lake City hatte Jusuf Nurkić ein Triple-Double: 10 Punkte, 13 Assists und mehr als zehn Rebounds. Keyonte George traf 7 Dreier, Utah gewann 112:105 gegen Phoenix.",
+        "Und in Sacramento machte Ayo Dosunmu 34 Punkte – Saisonbestwert. Minnesota gewann 116:98. Für die Kings traf Rookie Darius Acuff Jr. 31 Punkte."
+      ],
+      "fakten": [
+        "Grizzlies – Lakers 95:103, Luka Dončić 38 Punkte",
+        "Trail Blazers – Pelicans 112:109, Ja Morant 24 Punkte, 10 Assists",
+        "Jazz – Suns 112:105, Triple-Double von Jusuf Nurkić",
+        "Kings – Timberwolves 98:116, Ayo Dosunmu 34 Punkte"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "teams": [
+        "LAL",
+        "MEM",
+        "POR",
+        "NOP",
+        "UTA",
+        "PHX",
+        "SAC",
+        "MIN"
+      ],
+      "spieler": [
+        "Luka Dončić",
+        "Austin Reaves",
+        "Walker Kessler",
+        "Cedric Coward",
+        "Ja Morant",
+        "Jrue Holiday",
+        "Scoot Henderson",
+        "Trey Murphy III",
+        "Jusuf Nurkić",
+        "Keyonte George",
+        "Devin Booker",
+        "Ayo Dosunmu",
+        "Darius Acuff Jr.",
+        "Domantas Sabonis"
+      ]
+    },
+    {
+      "id": "2026-11-30-nba-woche-vorschau",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "pokal",
+      "datum": "2026-11-30",
+      "tags": [],
+      "titel": "OKC in Brooklyn, Cup-Viertelfinale: Das bringt die NBA-Woche",
+      "teaser": "Heute Nacht treffen Isaiah Hartenstein und Moritz Wagner aufeinander. Am Freitag und Samstag geht es im NBA Cup um das Halbfinale.",
+      "text": [
+        "Oklahoma City hat zuletzt viermal hintereinander verloren. In der Nacht auf Dienstag um 1:30 Uhr spielt OKC in Brooklyn. Mit dabei: Isaiah Hartenstein bei OKC und Moritz Wagner bei den Nets. Schon am Mittwoch um 2 Uhr gibt es das Rückspiel in Oklahoma City.",
+        "Auch Dennis Schröder und Hannes Steinbach sind gefordert. Charlotte empfängt heute Nacht um 1 Uhr die Washington Wizards. Am Mittwoch um 1:30 Uhr spielen die Hornets in Boston.",
+        "Im NBA Cup stehen die Viertelfinals an. In der Nacht auf Samstag spielt Atlanta gegen Philadelphia mit LeBron James (1 Uhr) und Dallas gegen San Antonio (3:30 Uhr). In der Nacht auf Sonntag empfängt Detroit Boston (1:30 Uhr), Portland trifft auf Memphis (4 Uhr)."
+      ],
+      "fakten": [
+        "Di., 1:30 Uhr: Nets – Thunder",
+        "Di., 1:00 Uhr: Hornets – Wizards",
+        "Sa., 1:00 Uhr: Hawks – 76ers (NBA Cup)",
+        "Sa., 3:30 Uhr: Mavericks – Spurs (NBA Cup)",
+        "So., 1:30 Uhr: Pistons – Celtics (NBA Cup)",
+        "So., 4:00 Uhr: Trail Blazers – Grizzlies (NBA Cup)"
+      ],
+      "quellen": [
+        "ESPN",
+        "NBA.com"
+      ],
+      "teams": [
+        "OKC",
+        "BKN",
+        "CHA",
+        "WAS",
+        "ATL",
+        "PHI",
+        "DAL",
+        "SAS",
+        "DET",
+        "BOS",
+        "POR",
+        "MEM"
+      ],
+      "spieler": [
+        "Isaiah Hartenstein",
+        "Moritz Wagner",
+        "Shai Gilgeous-Alexander",
+        "Dennis Schröder",
+        "Hannes Steinbach",
+        "LeBron James"
+      ]
+    },
     {
       "id": "2026-11-29-magic-wagner-da-silva",
       "liga": "NBA",
@@ -655,337 +1036,224 @@
         "WUE"
       ],
       "spieler": []
-    },
-    {
-      "id": "2026-11-28-dbb-wm-ticket",
-      "liga": "DBB",
-      "lang": "de",
-      "motiv": "flagge",
-      "datum": "2026-11-28",
-      "tags": [],
-      "titel": "WM-Ticket gebucht! Obst rettet den Weltmeister in Riga",
-      "teaser": "Deutschland gewinnt in Lettland ganz knapp 78:76. Andreas Obst macht 25 Punkte – und die Weltmeister fahren 2027 zur WM nach Katar.",
-      "text": [
-        "Das war ein echter Krimi! Die deutschen Basketballer haben am Freitagabend in Riga gegen Lettland mit 78:76 gewonnen. Damit ist klar: Deutschland spielt im Sommer 2027 bei der Weltmeisterschaft in Katar. Dort will der Weltmeister von 2023 seinen Titel verteidigen.",
-        "Zur Pause führte Deutschland 34:28. Doch danach wurde es eng. Die Letten kämpften sich heran und glichen in der 33. Minute zum 61:61 aus. Deutschland verlor viele Bälle und ließ einige Freiwürfe liegen.",
-        "Dann kam die Crunchtime – und die gehörte Andreas Obst. Der Dreier-Spezialist vom FC Bayern traf in den letzten zwei Minuten immer wieder: erst zum 74:71, dann zum 76:71 und 14 Sekunden vor Schluss zum 78:73. Lettland kam per Freiwürfen noch auf 76:78 heran, aber der letzte Wurf der Gastgeber ging daneben.",
-        "Obst war mit 25 Punkten der beste Werfer. Kay Bruhnke machte 14 Punkte, Oscar da Silva 12. Schon am Montag geht es weiter: Um 19:30 Uhr spielt Deutschland in Frankfurt gegen Polen."
-      ],
-      "fakten": [
-        "Endstand: Lettland 76, Deutschland 78",
-        "Halbzeit: 28:34",
-        "Andreas Obst: 25 Punkte",
-        "Kay Bruhnke: 14 Punkte, Oscar da Silva: 12 Punkte",
-        "WM 2027 in Katar: 27. August bis 12. September",
-        "Nächstes Spiel: Montag, 30.11., 19:30 Uhr gegen Polen in Frankfurt"
-      ],
-      "quellen": [
-        "Deutscher Basketball Bund",
-        "FIBA"
-      ],
-      "teams": [
-        "GER",
-        "LAT",
-        "FCB"
-      ],
-      "spieler": []
-    },
-    {
-      "id": "2026-11-28-giannis-23-rebounds",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "korb",
-      "datum": "2026-11-28",
-      "tags": [],
-      "titel": "23 Rebounds! Giannis stoppt die Siegesserie der Knicks",
-      "teaser": "Giannis Antetokounmpo holt so viele Rebounds wie noch nie in seiner Karriere. Miami gewinnt in New York 108:105.",
-      "text": [
-        "Die New York Knicks hatten sechs Spiele in Folge gewonnen. Im Madison Square Garden war am Freitag aber Schluss: Die Miami Heat siegten 108:105.",
-        "Der große Mann des Abends war Giannis Antetokounmpo. Er machte 22 Punkte und holte 23 Rebounds. So viele Rebounds hatte er in seiner ganzen NBA-Karriere noch nie in einem Spiel. Bam Adebayo war mit 25 Punkten Topscorer der Heat.",
-        "Bei den Knicks traf Jalen Brunson 27 Punkte. Neun Sekunden vor Schluss verwandelte er Freiwürfe zum 105:106. Doch dann spielte Davion Mitchell einen Pass zu Pelle Larsson, und der machte mit einem Dunk alles klar.",
-        "Für die Knicks war es auch das Aus im NBA Cup. Sie hatten den Cup im vergangenen Jahr gewonnen."
-      ],
-      "fakten": [
-        "Endstand: Knicks 105, Heat 108",
-        "Giannis Antetokounmpo: 22 Punkte, 23 Rebounds (Karrierebestwert)",
-        "Bam Adebayo: 25 Punkte",
-        "Jalen Brunson: 27 Punkte, 8 Assists",
-        "Die Knicks verlieren nach sechs Siegen in Folge"
-      ],
-      "quellen": [
-        "ESPN",
-        "NBA.com"
-      ],
-      "teams": [
-        "NYK",
-        "MIA"
-      ],
-      "spieler": [
-        "Giannis Antetokounmpo",
-        "Bam Adebayo",
-        "Jalen Brunson",
-        "Davion Mitchell",
-        "Pelle Larsson"
-      ]
-    },
-    {
-      "id": "2026-11-28-hawks-celtics-1-punkt",
-      "liga": "NBA",
-      "lang": "en",
-      "motiv": "dreier",
-      "datum": "2026-11-28",
-      "tags": [],
-      "titel": "Only one point! The Hawks win in Boston",
-      "teaser": "Atlanta beats the Celtics 87:86. Derrick White hits a three at the buzzer – but it is not enough.",
-      "text": [
-        "What a close game! The Atlanta Hawks won 87:86 against the Boston Celtics in the NBA Cup on Friday.",
-        "Boston was ahead 51:39 at halftime. But Atlanta came back. Jalen Johnson scored 24 points and got 12 rebounds. Nickeil Alexander-Walker scored the last four points for the Hawks.",
-        "With 2.6 seconds left, Alexander-Walker made two free throws. Atlanta led 87:83. Then Derrick White shot a long three-pointer. It went in at the buzzer – but Boston still lost by one point.",
-        "Neemias Queta of the Celtics had a big night, too: he grabbed 22 rebounds."
-      ],
-      "fakten": [
-        "Final score: Celtics 86, Hawks 87",
-        "Jalen Johnson: 24 points, 12 rebounds",
-        "Nickeil Alexander-Walker: 20 points",
-        "Neemias Queta (BOS): 22 rebounds",
-        "Halftime: Boston led 51:39"
-      ],
-      "vokabeln": [
-        {
-          "en": "close",
-          "de": "knapp"
-        },
-        {
-          "en": "halftime",
-          "de": "Halbzeit"
-        },
-        {
-          "en": "to come back",
-          "de": "zurückkommen, aufholen"
-        },
-        {
-          "en": "still",
-          "de": "trotzdem"
-        }
-      ],
-      "quellen": [
-        "ESPN",
-        "NBA.com"
-      ],
-      "teams": [
-        "BOS",
-        "ATL"
-      ],
-      "spieler": [
-        "Jalen Johnson",
-        "Nickeil Alexander-Walker",
-        "Derrick White",
-        "Neemias Queta",
-        "Jayson Tatum"
-      ]
-    },
-    {
-      "id": "2026-11-28-flagg-mavs-aufholjagd",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "jubel",
-      "datum": "2026-11-28",
-      "tags": [],
-      "titel": "17 Punkte hinten – Cooper Flagg führt Dallas zum Sieg",
-      "teaser": "Im letzten Viertel drehen die Mavericks das Spiel in Phoenix. Flagg macht 34 Punkte, Dallas bleibt im NBA Cup ohne Niederlage.",
-      "text": [
-        "Nach drei Vierteln sah es schlecht aus für Dallas: Die Phoenix Suns führten 95:78. Doch dann kam ein unglaubliches Schlussviertel. Die Mavericks gewannen es mit 35:14 und am Ende das ganze Spiel mit 113:109.",
-        "Der Anführer war Cooper Flagg. Der 19-Jährige machte 34 Punkte, gab 8 Assists, holte 7 Rebounds und blockte 4 Würfe. Devin Booker traf für Phoenix 31 Punkte, aber im letzten Viertel kamen die Suns kaum noch zum Korb.",
-        "Dallas hat damit alle vier Gruppenspiele im NBA Cup gewonnen."
-      ],
-      "fakten": [
-        "Endstand: Suns 109, Mavericks 113",
-        "Nach drei Vierteln: 95:78 für Phoenix",
-        "Letztes Viertel: 35:14 für Dallas",
-        "Cooper Flagg: 34 Punkte, 8 Assists, 7 Rebounds, 4 Blocks",
-        "Devin Booker: 31 Punkte",
-        "Dallas: 4 Siege, 0 Niederlagen in der Cup-Gruppe"
-      ],
-      "quellen": [
-        "ESPN",
-        "NBA.com"
-      ],
-      "teams": [
-        "DAL",
-        "PHX"
-      ],
-      "spieler": [
-        "Cooper Flagg",
-        "Devin Booker"
-      ]
-    },
-    {
-      "id": "2026-11-28-spurs-drehen-lakers",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "duell",
-      "datum": "2026-11-28",
-      "tags": [],
-      "titel": "Aufholjagd in San Antonio: Spurs schlagen die Lakers",
-      "teaser": "Zur Pause lagen die Spurs 16 Punkte hinten. Dann drehten Stephon Castle und Victor Wembanyama das Spitzenspiel des Westens.",
-      "text": [
-        "Es war das Duell der beiden besten Teams im Westen. Und es fing für San Antonio gar nicht gut an: Zur Pause führten die Los Angeles Lakers 54:38.",
-        "In der zweiten Halbzeit wurden die Spurs immer stärker. Stephon Castle machte 26 Punkte und gab 9 Assists. Victor Wembanyama kam auf 25 Punkte und 16 Rebounds. Am Ende gewann San Antonio 99:96.",
-        "Luka Dončić machte für die Lakers 31 Punkte. Von 13 Dreiern traf er aber nur einen. Die Spurs stehen jetzt mit 16 Siegen und 4 Niederlagen ganz oben im Westen."
-      ],
-      "fakten": [
-        "Endstand: Spurs 99, Lakers 96",
-        "Halbzeit: 38:54",
-        "Stephon Castle: 26 Punkte, 9 Assists",
-        "Victor Wembanyama: 25 Punkte, 16 Rebounds",
-        "Luka Dončić: 31 Punkte, 1 von 13 Dreiern"
-      ],
-      "quellen": [
-        "ESPN",
-        "NBA.com"
-      ],
-      "teams": [
-        "SAS",
-        "LAL"
-      ],
-      "spieler": [
-        "Stephon Castle",
-        "Victor Wembanyama",
-        "Luka Dončić",
-        "Austin Reaves",
-        "De'Aaron Fox"
-      ]
-    },
-    {
-      "id": "2026-11-28-warriors-in-portland",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "korb",
-      "datum": "2026-11-28",
-      "tags": [],
-      "titel": "Ohne Curry chancenlos: Warriors verlieren in Portland",
-      "teaser": "Golden State fehlen gleich fünf Spieler. Nach dem ersten Viertel steht es schon 11:37 – am Ende gewinnt Portland 116:94.",
-      "text": [
-        "Für die Golden State Warriors war es ein schwerer Abend. Stephen Curry fiel verletzt aus, ebenso Jimmy Butler, Kristaps Porziņģis, Moses Moody und Gui Santos.",
-        "Portland nutzte das sofort aus. Das erste Viertel gewannen die Trail Blazers mit 37:11. Danach kämpften die Warriors zwar, aber der Rückstand war zu groß. Am Ende hieß es 116:94 für Portland.",
-        "Deni Avdija war wieder der beste Werfer der Blazers: 26 Punkte, 7 Rebounds und 7 Assists. Bei Golden State machte Yaxel Lendeborg 18 Punkte. Die Warriors haben jetzt 10 Siege und 9 Niederlagen."
-      ],
-      "fakten": [
-        "Endstand: Trail Blazers 116, Warriors 94",
-        "1. Viertel: 37:11 für Portland",
-        "Deni Avdija: 26 Punkte, 7 Rebounds, 7 Assists",
-        "Toumani Camara: 20 Punkte",
-        "Bester Warriors-Werfer: Yaxel Lendeborg mit 18 Punkten"
-      ],
-      "quellen": [
-        "ESPN",
-        "NBA.com"
-      ],
-      "teams": [
-        "GSW",
-        "POR"
-      ],
-      "spieler": [
-        "Stephen Curry",
-        "Deni Avdija",
-        "Toumani Camara",
-        "Yaxel Lendeborg"
-      ]
-    },
-    {
-      "id": "2026-11-28-quickley-triple-double-nets",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "wurf",
-      "datum": "2026-11-28",
-      "tags": [],
-      "titel": "Triple-Double von Quickley: Nets verlieren in Toronto",
-      "teaser": "Immanuel Quickley sammelt 24 Punkte, 14 Assists und 10 Rebounds. Brooklyn muss ohne Moritz Wagner auskommen.",
-      "text": [
-        "Die Brooklyn Nets haben ihr letztes Gruppenspiel im NBA Cup klar verloren. Bei den Toronto Raptors hieß es am Ende 100:124.",
-        "Moritz Wagner war nicht dabei. Er fiel aus, nachdem er im Spiel in Milwaukee angeschlagen rausmusste.",
-        "Bei Toronto glänzte Immanuel Quickley mit einem Triple-Double: 24 Punkte, 14 Assists und 10 Rebounds. Scottie Barnes war mit 34 Punkten der Topscorer. Für Brooklyn trafen Mikel Brown Jr. und Julius Randle je 21 Punkte.",
-        "Schon am Samstag geht es für die Nets weiter: Um Mitternacht deutscher Zeit spielen sie in Charlotte gegen Dennis Schröder und Hannes Steinbach."
-      ],
-      "fakten": [
-        "Endstand: Raptors 124, Nets 100",
-        "Immanuel Quickley: 24 Punkte, 14 Assists, 10 Rebounds",
-        "Scottie Barnes: 34 Punkte, 3 Blocks",
-        "Mikel Brown Jr. und Julius Randle: je 21 Punkte",
-        "Moritz Wagner fiel aus"
-      ],
-      "quellen": [
-        "ESPN",
-        "NBA.com"
-      ],
-      "teams": [
-        "TOR",
-        "BKN",
-        "CHA"
-      ],
-      "spieler": [
-        "Immanuel Quickley",
-        "Scottie Barnes",
-        "Moritz Wagner",
-        "Mikel Brown Jr.",
-        "Julius Randle",
-        "Dennis Schröder",
-        "Hannes Steinbach"
-      ]
-    },
-    {
-      "id": "2026-11-28-cup-gruppenphase-ende",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "pokal",
-      "datum": "2026-11-28",
-      "tags": [],
-      "titel": "NBA Cup: Sixers und Grizzlies holen den Gruppensieg",
-      "teaser": "In der Nacht auf Samstag ging die Gruppenphase zu Ende. LeBron James und Philadelphia sind genauso weiter wie Memphis und Dallas.",
-      "text": [
-        "Elf Spiele, viele Entscheidungen: Die Gruppenphase im NBA Cup ist vorbei. Die Philadelphia 76ers gewannen 111:87 in Indiana und sind Erster ihrer Gruppe im Osten. LeBron James machte 21 Punkte, 7 Rebounds und 6 Assists.",
-        "Im Westen holten die Memphis Grizzlies den Gruppensieg. Sie gewannen das Endspiel um Platz eins gegen Minnesota mit 114:109. Cedric Coward war mit 22 Punkten bester Werfer. Auch Dallas ist nach vier Siegen in vier Spielen weiter.",
-        "In Denver machte Jamal Murray 36 Punkte beim 120:107 gegen Utah. Detroit gewann gegen Milwaukee 113:98, Isaiah Joe traf dabei fünf Dreier. Und New Orleans siegte 105:104 gegen die Clippers – deren letzter Dreier fiel erst mit der Schlusssirene.",
-        "Die Viertelfinals werden am 4. und 5. Dezember (US-Zeit) gespielt."
-      ],
-      "fakten": [
-        "76ers – Pacers: 111:87 (Philadelphia gewinnt die Gruppe B im Osten)",
-        "Grizzlies – Timberwolves: 114:109 (Memphis gewinnt die Gruppe B im Westen)",
-        "Nuggets – Jazz: 120:107, Jamal Murray 36 Punkte",
-        "Pistons – Bucks: 113:98",
-        "Pelicans – Clippers: 105:104",
-        "Viertelfinals: 4. und 5. Dezember (US-Zeit)"
-      ],
-      "quellen": [
-        "ESPN",
-        "NBA.com"
-      ],
-      "teams": [
-        "PHI",
-        "IND",
-        "MEM",
-        "MIN",
-        "DAL",
-        "DEN",
-        "UTA",
-        "DET",
-        "MIL",
-        "NOP",
-        "LAC"
-      ],
-      "spieler": [
-        "LeBron James",
-        "Cedric Coward",
-        "Jamal Murray",
-        "Nikola Jokić",
-        "Isaiah Joe",
-        "Zion Williamson",
-        "Trey Murphy III",
-        "Brook Lopez"
-      ]
     }
   ],
   "ergebnisse": [
+    {
+      "liga": "NBA",
+      "datum": "2026-11-29",
+      "runde": "Regular Season",
+      "heim": "CLE",
+      "gast": "MIA",
+      "heimPkt": 119,
+      "gastPkt": 124,
+      "bericht": {
+        "text": [
+          "Giannis Antetokounmpo kam zum ersten Mal seit Dezember 2015 von der Bank – und machte trotzdem 36 Punkte.",
+          "Beim Stand von 118:118 traf Davion Mitchell 37 Sekunden vor Schluss einen Dreier aus der Ecke. Der Videobeweis bestätigte den Korb."
+        ],
+        "highlights": [
+          "Giannis Antetokounmpo: 36 Punkte",
+          "Davion Mitchell: entscheidender Dreier",
+          "Donovan Mitchell (CLE): 27 Punkte"
+        ]
+      },
+      "newsId": "2026-11-30-giannis-von-der-bank"
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-11-29",
+      "runde": "Regular Season",
+      "heim": "MEM",
+      "gast": "LAL",
+      "heimPkt": 95,
+      "gastPkt": 103,
+      "bericht": {
+        "text": [
+          "Die Lakers führten in der ersten Halbzeit schon mit 23 Punkten. Memphis kam zurück und glich Mitte des letzten Viertels zum 88:88 aus.",
+          "Dann drehte Luka Dončić auf: In vier Minuten machte er 10 Punkte. Los Angeles gewann 103:95."
+        ],
+        "highlights": [
+          "Luka Dončić: 38 Punkte",
+          "Austin Reaves: 27 Punkte",
+          "Walker Kessler: 16 Rebounds",
+          "Cedric Coward (MEM): 16 Punkte, 13 Rebounds"
+        ]
+      },
+      "newsId": "2026-11-30-nba-sonntag-kurz"
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-11-29",
+      "runde": "Regular Season",
+      "heim": "SAS",
+      "gast": "BOS",
+      "heimPkt": 126,
+      "gastPkt": 105,
+      "bericht": {
+        "text": [
+          "Die erste Halbzeit war eng. Im letzten Viertel starteten die Spurs aber mit einem 11:2-Lauf und zogen davon.",
+          "Victor Wembanyama machte 40 Punkte, holte 10 Rebounds und blockte 7 Würfe."
+        ],
+        "highlights": [
+          "Victor Wembanyama: 40 Punkte, 10 Rebounds, 7 Blocks",
+          "Dylan Harper: 21 Punkte",
+          "Jayson Tatum (BOS): 23 Punkte"
+        ]
+      },
+      "newsId": "2026-11-30-wembanyama-sieben-blocks"
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-11-29",
+      "runde": "Regular Season",
+      "heim": "UTA",
+      "gast": "PHX",
+      "heimPkt": 112,
+      "gastPkt": 105,
+      "bericht": {
+        "text": [
+          "Utah beendete eine Serie von vier Niederlagen. Devin Booker glich 2:21 Minuten vor Schluss noch aus.",
+          "Dann trafen Keyonte George mit einem Dreier und Ace Bailey – die Jazz führten 108:103 und gaben den Sieg nicht mehr her."
+        ],
+        "highlights": [
+          "Keyonte George: 32 Punkte, 7 Dreier",
+          "Jusuf Nurkić: Triple-Double mit 13 Assists",
+          "Devin Booker (PHX): 23 Punkte"
+        ]
+      },
+      "newsId": "2026-11-30-nba-sonntag-kurz"
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-11-29",
+      "runde": "Regular Season",
+      "heim": "DET",
+      "gast": "ORL",
+      "heimPkt": 101,
+      "gastPkt": 108,
+      "bericht": {
+        "text": [
+          "Orlando holte viel mehr Rebounds als Detroit: 51 zu 31. Detroit kam am Ende bis auf zwei Punkte heran.",
+          "Franz Wagner machte mit zwei Freiwürfen 15 Sekunden vor Schluss alles klar."
+        ],
+        "highlights": [
+          "Franz Wagner: 31 Punkte, 7 Assists",
+          "Desmond Bane: 27 Punkte",
+          "Tristan da Silva: 9 Punkte, 3 Dreier",
+          "Isaiah Joe (DET): 23 Punkte"
+        ]
+      },
+      "newsId": "2026-11-30-franz-wagner-31-detroit"
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-11-29",
+      "runde": "Regular Season",
+      "heim": "NYK",
+      "gast": "ATL",
+      "heimPkt": 108,
+      "gastPkt": 132,
+      "bericht": {
+        "text": [
+          "Atlanta machte die ersten acht Punkte des Spiels und lag nie hinten. Zwischendurch führten die Hawks mit 30 Punkten.",
+          "Es war der sechste Sieg in Folge für Atlanta."
+        ],
+        "highlights": [
+          "Jalen Johnson: 26 Punkte, 12 Rebounds",
+          "8 Hawks mit mindestens 10 Punkten",
+          "Karl-Anthony Towns (NYK): 27 Punkte"
+        ]
+      },
+      "newsId": "2026-11-30-hawks-sechs-siege"
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-11-29",
+      "runde": "Regular Season",
+      "heim": "TOR",
+      "gast": "DEN",
+      "heimPkt": 118,
+      "gastPkt": 105,
+      "bericht": {
+        "text": [
+          "Toronto lag im dritten Viertel 75:87 hinten. Mit einem 12:0-Lauf glichen die Raptors aus.",
+          "Scottie Barnes machte 41 Punkte – so viele wie bei seinem bisherigen Karrierebestwert."
+        ],
+        "highlights": [
+          "Scottie Barnes: 41 Punkte, 10 Rebounds",
+          "Immanuel Quickley: 14 Assists",
+          "Nikola Jokić (DEN): 24 Punkte"
+        ]
+      },
+      "newsId": "2026-11-30-barnes-41-raptors"
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-11-29",
+      "runde": "Regular Season",
+      "heim": "POR",
+      "gast": "NOP",
+      "heimPkt": 112,
+      "gastPkt": 109,
+      "bericht": {
+        "text": [
+          "New Orleans führte Anfang des letzten Viertels 90:75. Dann kam Portland zurück.",
+          "Jrue Holiday traf in der Schlussphase einen Dreier und zwei Korbleger. Ja Morant machte bei seinem Comeback 24 Punkte und 10 Assists."
+        ],
+        "highlights": [
+          "Ja Morant: 24 Punkte, 10 Assists",
+          "Jrue Holiday: 20 Punkte",
+          "Trey Murphy III (NOP): 30 Punkte",
+          "4. Sieg in Folge für Portland"
+        ]
+      },
+      "newsId": "2026-11-30-nba-sonntag-kurz"
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-11-29",
+      "runde": "Regular Season",
+      "heim": "GSW",
+      "gast": "LAC",
+      "heimPkt": 105,
+      "gastPkt": 103,
+      "bericht": {
+        "text": [
+          "Golden State lag früh 16 Punkte hinten und kämpfte sich heran. Beim Stand von 103:103 bekam Gui Santos kurz vor Schluss den Ball.",
+          "Er legte ihn genau mit der Schlusssirene in den Korb. Es war der neunte Heimsieg in Folge für die Warriors."
+        ],
+        "highlights": [
+          "Gui Santos: Siegtreffer mit der Sirene",
+          "Yaxel Lendeborg: 26 Punkte",
+          "Brandin Podziemski: 24 Punkte",
+          "Rui Hachimura (LAC): 19 Punkte"
+        ]
+      },
+      "newsId": "2026-11-30-warriors-santos-sirene"
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-11-29",
+      "runde": "Regular Season",
+      "heim": "SAC",
+      "gast": "MIN",
+      "heimPkt": 98,
+      "gastPkt": 116,
+      "bericht": {
+        "text": [
+          "Minnesota zog im zweiten Viertel mit einem 23:6-Lauf davon. Die Timberwolves holten viele Punkte nach Ballgewinnen.",
+          "Ayo Dosunmu machte 34 Punkte, so viele wie noch nie in dieser Saison."
+        ],
+        "highlights": [
+          "Ayo Dosunmu: 34 Punkte",
+          "Rudy Gobert: 15 Punkte, 11 Rebounds",
+          "Darius Acuff Jr. (SAC): 31 Punkte",
+          "Domantas Sabonis (SAC): 19 Rebounds"
+        ]
+      },
+      "newsId": "2026-11-30-nba-sonntag-kurz"
+    },
     {
       "liga": "NBA",
       "datum": "2026-11-28",
@@ -1363,67 +1631,6 @@
   ],
   "spielplan": [
     {
-      "liga": "NBA",
-      "zeit": "2026-11-29T21:30:00+01:00",
-      "heim": "CLE",
-      "gast": "MIA"
-    },
-    {
-      "liga": "NBA",
-      "zeit": "2026-11-29T22:00:00+01:00",
-      "heim": "MEM",
-      "gast": "LAL"
-    },
-    {
-      "liga": "NBA",
-      "zeit": "2026-11-29T22:00:00+01:00",
-      "heim": "SAS",
-      "gast": "BOS"
-    },
-    {
-      "liga": "NBA",
-      "zeit": "2026-11-29T23:00:00+01:00",
-      "heim": "UTA",
-      "gast": "PHX"
-    },
-    {
-      "liga": "NBA",
-      "zeit": "2026-11-30T00:00:00+01:00",
-      "heim": "DET",
-      "gast": "ORL",
-      "info": "mit F. Wagner und da Silva"
-    },
-    {
-      "liga": "NBA",
-      "zeit": "2026-11-30T00:00:00+01:00",
-      "heim": "NYK",
-      "gast": "ATL"
-    },
-    {
-      "liga": "NBA",
-      "zeit": "2026-11-30T00:00:00+01:00",
-      "heim": "TOR",
-      "gast": "DEN"
-    },
-    {
-      "liga": "NBA",
-      "zeit": "2026-11-30T00:00:00+01:00",
-      "heim": "POR",
-      "gast": "NOP"
-    },
-    {
-      "liga": "NBA",
-      "zeit": "2026-11-30T02:30:00+01:00",
-      "heim": "GSW",
-      "gast": "LAC"
-    },
-    {
-      "liga": "NBA",
-      "zeit": "2026-11-30T03:00:00+01:00",
-      "heim": "SAC",
-      "gast": "MIN"
-    },
-    {
       "liga": "DBB",
       "zeit": "2026-11-30T19:30:00+01:00",
       "heim": "GER",
@@ -1782,12 +1989,44 @@
       "zeit": "2026-12-06T23:00:00+01:00",
       "heim": "UTA",
       "gast": "MIL"
+    },
+    {
+      "liga": "NBA",
+      "zeit": "2026-12-07T00:00:00+01:00",
+      "heim": "CLE",
+      "gast": "ORL",
+      "info": "mit F. Wagner und da Silva"
+    },
+    {
+      "liga": "NBA",
+      "zeit": "2026-12-07T00:00:00+01:00",
+      "heim": "NYK",
+      "gast": "WAS"
+    },
+    {
+      "liga": "NBA",
+      "zeit": "2026-12-07T01:00:00+01:00",
+      "heim": "MIN",
+      "gast": "LAC"
+    },
+    {
+      "liga": "NBA",
+      "zeit": "2026-12-07T01:00:00+01:00",
+      "heim": "OKC",
+      "gast": "LAL",
+      "info": "mit Hartenstein"
+    },
+    {
+      "liga": "NBA",
+      "zeit": "2026-12-07T03:00:00+01:00",
+      "heim": "DEN",
+      "gast": "SAC"
     }
   ],
   "tabellen": {
     "nbaWest": {
       "name": "NBA West",
-      "stand": "Stand: 29.11., 6:15 Uhr · nach allen Spielen vom 28.11. (US-Zeit)",
+      "stand": "Stand: 30.11., 6:15 Uhr · nach allen Spielen vom 29.11. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -1806,12 +2045,12 @@
       "zeilen": [
         {
           "team": "SAS",
-          "s": 16,
+          "s": 17,
           "n": 4
         },
         {
           "team": "LAL",
-          "s": 15,
+          "s": 16,
           "n": 4
         },
         {
@@ -1820,23 +2059,18 @@
           "n": 5
         },
         {
-          "team": "MEM",
+          "team": "MIN",
           "s": 15,
-          "n": 5
+          "n": 6
         },
         {
-          "team": "MIN",
-          "s": 14,
+          "team": "MEM",
+          "s": 15,
           "n": 6
         },
         {
           "team": "POR",
-          "s": 13,
-          "n": 6
-        },
-        {
-          "team": "DEN",
-          "s": 11,
+          "s": 14,
           "n": 6
         },
         {
@@ -1845,8 +2079,13 @@
           "n": 7
         },
         {
+          "team": "DEN",
+          "s": 11,
+          "n": 7
+        },
+        {
           "team": "GSW",
-          "s": 10,
+          "s": 11,
           "n": 9
         },
         {
@@ -1857,33 +2096,33 @@
         {
           "team": "PHX",
           "s": 9,
-          "n": 9
+          "n": 10
         },
         {
           "team": "NOP",
           "s": 6,
-          "n": 14
+          "n": 15
         },
         {
           "team": "LAC",
           "s": 4,
-          "n": 14
+          "n": 15
         },
         {
           "team": "UTA",
-          "s": 3,
+          "s": 4,
           "n": 17
         },
         {
           "team": "SAC",
           "s": 2,
-          "n": 16
+          "n": 17
         }
       ]
     },
     "nbaOst": {
       "name": "NBA Ost",
-      "stand": "Stand: 29.11., 6:15 Uhr · nach allen Spielen vom 28.11. (US-Zeit)",
+      "stand": "Stand: 30.11., 6:15 Uhr · nach allen Spielen vom 29.11. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -1907,42 +2146,42 @@
         },
         {
           "team": "ATL",
-          "s": 12,
+          "s": 13,
           "n": 6
         },
         {
           "team": "DET",
           "s": 12,
-          "n": 6
-        },
-        {
-          "team": "BOS",
-          "s": 12,
-          "n": 7
-        },
-        {
-          "team": "NYK",
-          "s": 12,
           "n": 7
         },
         {
           "team": "MIA",
-          "s": 11,
+          "s": 12,
           "n": 7
         },
         {
-          "team": "CLE",
+          "team": "BOS",
+          "s": 12,
+          "n": 8
+        },
+        {
+          "team": "NYK",
+          "s": 12,
+          "n": 8
+        },
+        {
+          "team": "ORL",
           "s": 9,
           "n": 10
         },
         {
-          "team": "ORL",
-          "s": 8,
-          "n": 10
+          "team": "CLE",
+          "s": 9,
+          "n": 11
         },
         {
           "team": "TOR",
-          "s": 7,
+          "s": 8,
           "n": 11
         },
         {
@@ -2509,7 +2748,7 @@
         "reb": 3.7,
         "ast": 3.9
       },
-      "notiz": "Mit 38 Jahren noch ein Superstar. Er fällt verletzt aus – ohne ihn verloren die Warriors in Portland 94:116."
+      "notiz": "Fehlt weiter verletzt. Er hofft auf ein Comeback am 7. Dezember in New Orleans."
     },
     {
       "name": "Franz Wagner",
@@ -2524,7 +2763,7 @@
         "reb": 6.8,
         "ast": 8.0
       },
-      "notiz": "23 Punkte und 6 Assists beim 116:91-Sieg in Washington."
+      "notiz": "31 Punkte und 7 Assists beim 108:101 in Detroit – zweiter Sieg für Orlando in zwei Nächten."
     },
     {
       "name": "Moritz Wagner",
@@ -2580,7 +2819,7 @@
         "reb": 3.6,
         "ast": 1.6
       },
-      "notiz": "Traf beim 116:91 in Washington 6 Dreier und machte 22 Punkte."
+      "notiz": "9 Punkte und 3 Dreier beim 108:101 in Detroit. Am Abend vorher hatte er 6 Dreier getroffen."
     },
     {
       "name": "Hannes Steinbach",
@@ -2632,7 +2871,7 @@
         "reb": 6.6,
         "ast": 7.7
       },
-      "notiz": "31 Punkte in San Antonio, aber nur 1 von 13 Dreiern traf. Die Lakers verloren 96:99."
+      "notiz": "38 Punkte beim 103:95 in Memphis. Mit 36,3 Punkten pro Spiel ist er der beste Werfer der NBA."
     },
     {
       "name": "Anthony Edwards",
@@ -2658,7 +2897,7 @@
         "reb": 10.8,
         "ast": 9.3
       },
-      "notiz": "Beim 120:107 in Utah gab er 15 Assists und machte 17 Punkte."
+      "notiz": "24 Punkte beim 105:118 in Toronto."
     },
     {
       "name": "Victor Wembanyama",
@@ -2671,7 +2910,7 @@
         "reb": 12.7,
         "ast": 3.1
       },
-      "notiz": "25 Punkte und 16 Rebounds beim 99:96 gegen die Lakers. Die Spurs sind jetzt Erster im Westen."
+      "notiz": "40 Punkte, 10 Rebounds und 7 Blocks beim 126:105 gegen Boston."
     },
     {
       "name": "Damian Lillard",
@@ -2712,131 +2951,131 @@
   "quiz": [
     {
       "liga": "NBA",
-      "frage": "Wie viele Dreier traf Tristan da Silva beim 116:91 der Orlando Magic in Washington?",
+      "frage": "Wie viele Punkte machte Franz Wagner beim 108:101 der Orlando Magic in Detroit?",
       "antworten": [
-        "3",
-        "4",
-        "6",
-        "9"
+        "19",
+        "24",
+        "27",
+        "31"
       ],
-      "richtig": 2,
-      "erklaerung": "Da Silva traf 6 von 11 Dreiern und machte 22 Punkte."
+      "richtig": 3,
+      "erklaerung": "Franz Wagner machte 31 Punkte und 7 Assists. Am Ende verwandelte er die entscheidenden Freiwürfe."
     },
     {
       "liga": "BBL",
       "art": "legacy",
-      "jahr": "2020",
-      "frage": "Mit Trainer Aito García Reneses wurde ALBA Berlin 2020 und 2021 Meister. Aus welchem Land kommt er?",
-      "antworten": [
-        "Italien",
-        "Spanien",
-        "Serbien",
-        "Griechenland"
-      ],
-      "richtig": 1,
-      "erklaerung": "Aito García Reneses ist Spanier. Er ist einer der erfahrensten Trainer Europas und förderte bei ALBA viele junge Spieler."
-    },
-    {
-      "liga": "BBL",
-      "frage": "Welches Team steht vor der Länderspielpause an der Spitze der Bundesliga?",
+      "jahr": "1974",
+      "frage": "Welcher Klub wurde 1974 deutscher Meister?",
       "antworten": [
         "ALBA Berlin",
-        "Telekom Baskets Bonn",
-        "Rostock Seawolves",
+        "SSV Hagen",
+        "ratiopharm ulm",
         "FC Bayern München"
       ],
-      "richtig": 3,
-      "erklaerung": "Der FC Bayern hat 9 Siege und nur 1 Niederlage."
+      "richtig": 1,
+      "erklaerung": "1974 holte der SSV Hagen den Titel. Heute spielt Hagen mit Phoenix Hagen wieder in der Bundesliga."
+    },
+    {
+      "liga": "BBL",
+      "frage": "Welches Team führt die Bundesliga-Tabelle nach dem 10. Spieltag an?",
+      "antworten": [
+        "FC Bayern München",
+        "ALBA Berlin",
+        "Telekom Baskets Bonn",
+        "Rostock Seawolves"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der FC Bayern hat 9 von 10 Spielen gewonnen und steht ganz oben."
     },
     {
       "liga": "NBA",
       "art": "legacy",
-      "jahr": "1957",
-      "frage": "Gegen welches Team gewannen die Boston Celtics 1957 ihren ersten NBA-Titel?",
+      "jahr": "1988",
+      "frage": "1988 gewann Michael Jordan den Dunk-Wettbewerb mit einem berühmten Dunk. Wo sprang er ab?",
       "antworten": [
-        "St. Louis Hawks",
-        "New York Knicks",
-        "Minneapolis Lakers",
-        "Philadelphia Warriors"
-      ],
-      "richtig": 0,
-      "erklaerung": "1957 schlugen die Celtics die St. Louis Hawks im Finale. Es war der Beginn einer langen Erfolgsgeschichte."
-    },
-    {
-      "liga": "NBA",
-      "frage": "Wer machte beim 119:111 der Milwaukee Bucks gegen Oklahoma City 30 Punkte – so viele wie noch nie in seiner Karriere?",
-      "antworten": [
-        "Ryan Rollins",
-        "Brayden Burries",
-        "Kel'el Ware",
-        "Ousmane Dieng"
+        "An der Mittellinie",
+        "An der Dreierlinie",
+        "An der Freiwurflinie",
+        "Direkt unter dem Korb"
       ],
       "richtig": 2,
-      "erklaerung": "Center Kel'el Ware machte 30 Punkte und holte dazu 13 Rebounds."
-    },
-    {
-      "liga": "BBL",
-      "frage": "Gegen welches Team spielt der FC Bayern am Donnerstag in der Euroleague?",
-      "antworten": [
-        "Paris Basketball",
-        "Real Madrid",
-        "Olympiakos Piräus",
-        "Partizan Belgrad"
-      ],
-      "richtig": 0,
-      "erklaerung": "Am Donnerstag um 20 Uhr empfangen die Bayern Paris in München."
+      "erklaerung": "Jordan sprang von der Freiwurflinie ab und flog bis zum Korb. Das Foto davon ist weltberühmt."
     },
     {
       "liga": "NBA",
-      "art": "legacy",
-      "jahr": "2019",
-      "frage": "Kawhi Leonard traf 2019 im 7. Playoff-Spiel mit der Schlusssirene. Der Ball sprang mehrmals auf dem Ring, dann fiel er rein. Für welches Team spielte Kawhi damals?",
+      "frage": "Wer traf für Golden State mit der Schlusssirene zum 105:103 gegen die Clippers?",
       "antworten": [
-        "San Antonio Spurs",
-        "Los Angeles Clippers",
-        "Philadelphia 76ers",
-        "Toronto Raptors"
+        "Draymond Green",
+        "Gui Santos",
+        "Brandin Podziemski",
+        "Stephen Curry"
       ],
-      "richtig": 3,
-      "erklaerung": "Kawhi spielte für Toronto und warf Philadelphia raus. Wenig später wurden die Raptors sogar Meister."
+      "richtig": 1,
+      "erklaerung": "Gui Santos legte den Ball genau mit der Sirene in den Korb. Den Pass spielte Yaxel Lendeborg."
     },
     {
       "liga": "BBL",
-      "frage": "Andreas Obst traf in Riga 25 Punkte für Deutschland. Für welchen Bundesliga-Klub spielt er?",
+      "frage": "ALBA Berlin steht in der Champions League in Gruppe G mit 3 Siegen und 1 Niederlage oben. Welches Team hat genauso viele Siege?",
       "antworten": [
-        "ALBA Berlin",
-        "FC Bayern München",
-        "ratiopharm Ulm",
+        "Igokea",
+        "Slavia Prag",
+        "Surne Bilbao",
         "Telekom Baskets Bonn"
       ],
-      "richtig": 1,
-      "erklaerung": "Der Dreier-Spezialist Andreas Obst spielt für den FC Bayern."
+      "richtig": 2,
+      "erklaerung": "ALBA und Bilbao haben beide 3:1 Siege. Weiter geht es in der Champions League am 8. Dezember."
     },
     {
       "liga": "NBA",
-      "frage": "Mit welchem Wurf brachte Matas Buzelis die Bulls 55 Sekunden vor Schluss mit 108:107 in Führung?",
+      "frage": "Wie viele Würfe blockte Victor Wembanyama beim 126:105 gegen Boston?",
       "antworten": [
-        "Mit einem Dreier von der Mittellinie",
-        "Mit einem Korbleger, bei dem er die Hand wechselte",
-        "Mit zwei Freiwürfen",
-        "Mit einem Alley-oop-Dunk"
+        "7",
+        "3",
+        "5",
+        "10"
       ],
-      "richtig": 1,
-      "erklaerung": "Buzelis zog zum Korb, nahm den Ball in die andere Hand und legte ihn rein."
+      "richtig": 0,
+      "erklaerung": "Wemby blockte 7 Würfe und machte dazu 40 Punkte und 10 Rebounds."
     },
     {
       "liga": "BBL",
       "art": "legacy",
-      "jahr": "2000er",
-      "frage": "Der Rekordmeister aus Leverkusen hatte lange einen Spitznamen. Wie hieß das Team?",
+      "jahr": "1973",
+      "frage": "1973 spielten Heidelberg und Gießen das Finale mit Hin- und Rückspiel. Das Hinspiel endete 70:70. Wie ging das Rückspiel aus?",
       "antworten": [
-        "Bayer Giants",
-        "Bayer Dragons",
-        "Bayer Titans",
-        "Bayer Eagles"
+        "Gießen gewann mit 20 Punkten",
+        "Es gab noch ein drittes Spiel",
+        "Das Spiel wurde abgesagt",
+        "Heidelberg gewann 71:70 nach Verlängerung"
+      ],
+      "richtig": 3,
+      "erklaerung": "Das Rückspiel ging in die Verlängerung. Heidelberg gewann mit einem einzigen Punkt und wurde Meister."
+    },
+    {
+      "liga": "NBA",
+      "art": "legacy",
+      "jahr": "2009",
+      "frage": "Seit 2009 ist die Trophäe für den besten Spieler der NBA-Finals nach einem Spieler benannt. Nach wem?",
+      "antworten": [
+        "Michael Jordan",
+        "Magic Johnson",
+        "Bill Russell",
+        "Larry Bird"
+      ],
+      "richtig": 2,
+      "erklaerung": "Der Finals-MVP bekommt die Bill-Russell-Trophäe. Russell gewann mit Boston 11 Meistertitel."
+    },
+    {
+      "liga": "BBL",
+      "frage": "Gegen welches Team spielt ALBA Berlin am Sonntag in Weißenfels?",
+      "antworten": [
+        "Syntainics MBC",
+        "Science City Jena",
+        "Niners Chemnitz",
+        "Phoenix Hagen"
       ],
       "richtig": 0,
-      "erklaerung": "Die Leverkusener hießen Bayer Giants – auf Deutsch „Riesen“."
+      "erklaerung": "ALBA spielt am Sonntag um 15 Uhr beim Mitteldeutschen BC (MBC) in Weißenfels."
     }
   ],
   "lexikon": [
@@ -3232,6 +3471,21 @@
       "begriff": "Pleitenserie",
       "en": "losing streak",
       "erklaerung": "Mehrere Niederlagen hintereinander."
+    },
+    {
+      "begriff": "Rückfeld",
+      "en": "backcourt",
+      "erklaerung": "Die eigene Hälfte des Spielfelds, also die Seite mit dem Korb, den man verteidigt. Ist der Angriff einmal über die Mittellinie, darf er den Ball nicht mehr selbst zurückspielen."
+    },
+    {
+      "begriff": "Sternschritt",
+      "en": "pivot",
+      "erklaerung": "Eine Drehung mit dem Ball, bei der ein Fuß (der Standfuß) am Boden bleibt. Der andere Fuß darf sich frei bewegen."
+    },
+    {
+      "begriff": "Einwechselspieler",
+      "en": "bench player",
+      "erklaerung": "Ein Spieler, der nicht von Anfang an spielt, sondern erst später ins Spiel kommt."
     }
   ],
   "teams": {
@@ -3862,24 +4116,54 @@
   },
   "auffaellig": [
     {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-11-29",
+      "titel": "Victor Wembanyama",
+      "team": "SAS",
+      "wert": "40 Pkt. · 7 Blocks",
+      "grund": "40 Punkte, 10 Rebounds und 7 geblockte Würfe in einem Spiel – das schaffen nur ganz wenige. Alle vier solcher Spiele seiner Karriere hatte er in dieser Saison.",
+      "newsId": "2026-11-30-wembanyama-sieben-blocks"
+    },
+    {
       "art": "spiel",
       "liga": "NBA",
-      "datum": "2026-11-27",
-      "heim": "PHX",
-      "gast": "DAL",
-      "wert": "17 Punkte aufgeholt",
-      "grund": "Nach drei Vierteln lag Dallas 78:95 hinten. Dann gewannen die Mavericks das letzte Viertel 35:14 und blieben im NBA Cup ungeschlagen.",
-      "newsId": "2026-11-28-flagg-mavs-aufholjagd"
+      "datum": "2026-11-29",
+      "heim": "GSW",
+      "gast": "LAC",
+      "wert": "Mit der Sirene!",
+      "grund": "Beim Stand von 103:103 legte Gui Santos den Ball genau mit der Schlusssirene in den Korb. Vorher hatten die Warriors schon 16 Punkte hinten gelegen.",
+      "newsId": "2026-11-30-warriors-santos-sirene"
     },
     {
       "art": "spieler",
       "liga": "NBA",
-      "datum": "2026-11-27",
+      "datum": "2026-11-29",
       "titel": "Giannis Antetokounmpo",
       "team": "MIA",
-      "wert": "23 Rebounds",
-      "grund": "So viele Rebounds hatte er noch nie in einem NBA-Spiel. Miami gewann damit in New York und beendete die Siegesserie der Knicks.",
-      "newsId": "2026-11-28-giannis-23-rebounds"
+      "wert": "36 Pkt. von der Bank",
+      "grund": "Zum ersten Mal seit Dezember 2015 stand er nicht in der Startaufstellung – nach 728 Spielen in Folge. Trotzdem war er Miamis bester Werfer.",
+      "newsId": "2026-11-30-giannis-von-der-bank"
+    },
+    {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-11-29",
+      "titel": "Scottie Barnes",
+      "team": "TOR",
+      "wert": "41 Punkte",
+      "grund": "Damit stellte er seinen Karrierebestwert ein. Allein im dritten Viertel machte er 15 Punkte und half Toronto, einen Rückstand von 12 Punkten aufzuholen.",
+      "newsId": "2026-11-30-barnes-41-raptors"
+    },
+    {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-11-29",
+      "titel": "Franz Wagner",
+      "team": "ORL",
+      "wert": "31 Punkte",
+      "grund": "Der Berliner war der beste Werfer beim 108:101 in Detroit. 15 Sekunden vor Schluss machte er mit zwei Freiwürfen alles klar.",
+      "newsId": "2026-11-30-franz-wagner-31-detroit"
     },
     {
       "art": "spieler",
@@ -3890,39 +4174,13 @@
       "wert": "25 Punkte",
       "grund": "In den letzten zwei Minuten in Riga traf er immer wieder. Mit dem 78:76 hat Deutschland das Ticket für die WM 2027 sicher.",
       "newsId": "2026-11-28-dbb-wm-ticket"
-    },
-    {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-11-27",
-      "titel": "Immanuel Quickley",
-      "team": "TOR",
-      "wert": "Triple-Double",
-      "grund": "24 Punkte, 14 Assists und 10 Rebounds – in drei Kategorien zweistellig. Toronto gewann jedes Viertel gegen Brooklyn.",
-      "newsId": "2026-11-28-quickley-triple-double-nets"
-    },
-    {
-      "art": "spiel",
-      "liga": "NBA",
-      "datum": "2026-11-27",
-      "heim": "BOS",
-      "gast": "ATL",
-      "wert": "Nur 1 Punkt!",
-      "grund": "Atlanta lag zur Pause zwölf Punkte hinten und kam zurück. Derrick Whites Dreier mit der Schlusssirene reichte Boston nicht mehr: 86:87.",
-      "newsId": "2026-11-28-hawks-celtics-1-punkt"
-    },
-    {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-11-28",
-      "titel": "Kel'el Ware",
-      "team": "MIL",
-      "wert": "30 Punkte",
-      "grund": "So viele Punkte hatte der Center noch nie in einem NBA-Spiel. Dazu kamen 13 Rebounds beim Sieg gegen Oklahoma City.",
-      "newsId": "2026-11-29-ware-30-okc-verliert"
     }
   ],
   "legacyGestellt": [
+    "SSV Hagen Meister (1974)",
+    "Michael Jordan Freiwurflinien-Dunk (1988)",
+    "USC Heidelberg Finale gegen Gießen (1973)",
+    "Finals-MVP-Trophäe nach Bill Russell (2009)",
     "Aito García Reneses ALBA-Trainer (2017-2021)",
     "Celtics erster Titel gegen St. Louis (1957)",
     "Kawhi Leonard Buzzer-Beater gegen Philadelphia (2019)",
@@ -4056,6 +4314,78 @@
     "LeBron James überholt Kareem (2023)"
   ],
   "training": [
+    {
+      "id": "2026-11-30-sternschritt",
+      "titel": "Der Sternschritt – drehen, ohne zu laufen",
+      "ziel": "Du lernst, dich mit dem Ball zu drehen, ohne einen Schrittfehler zu machen. So findest du einen freien Weg zum Pass oder zum Wurf.",
+      "ort": "Zuhause oder Halle",
+      "dauer": "15 Minuten",
+      "material": "Ein Ball",
+      "schritte": [
+        "Stell dich mit dem Ball in beiden Händen hin, die Füße schulterbreit. Geh leicht in die Knie.",
+        "Such dir einen Standfuß aus, zum Beispiel den linken. Dieser Fuß bleibt die ganze Zeit mit dem Ballen am Boden.",
+        "Dreh dich mit dem anderen Fuß nach vorne, als würdest du einen Kreis um den Standfuß malen. Der Standfuß dreht sich nur auf der Stelle.",
+        "Dreh dich jetzt nach hinten. Halte den Ball dabei fest vor der Brust und schütze ihn mit den Ellbogen.",
+        "Wechsle nach 10 Drehungen den Standfuß."
+      ],
+      "stufen": {
+        "leicht": "Langsam drehen und laut mitzählen: „Standfuß bleibt!“",
+        "mittel": "Erst ein Dribbling, dann mit beiden Füßen stoppen und sofort einen Sternschritt machen.",
+        "schwer": "Ein Partner verteidigt locker. Mach Sternschritte, bis du einen freien Pass spielen kannst."
+      },
+      "fehler": [
+        "Der Standfuß rutscht weg oder hebt ab: Das ist ein Schrittfehler. Drück den Fußballen fest auf den Boden.",
+        "Den Ball weit weg vom Körper halten: Dann kann ihn der Gegner wegschlagen. Halte ihn eng an der Brust.",
+        "Zu aufrecht stehen: In den Knien bleibst du stabiler und schneller."
+      ],
+      "profi": {
+        "text": "Nikola Jokić von den Denver Nuggets ist für seine Fußarbeit bekannt. Mit Drehungen um seinen Standfuß lässt er Verteidiger oft ins Leere laufen."
+      },
+      "skizze": {
+        "spieler": [
+          {
+            "x": 50,
+            "y": 30,
+            "team": "a",
+            "label": "D"
+          },
+          {
+            "x": 50,
+            "y": 20,
+            "team": "b",
+            "label": "V"
+          }
+        ],
+        "ball": {
+          "x": 50,
+          "y": 31
+        },
+        "pfeile": [
+          {
+            "von": [
+              50,
+              30
+            ],
+            "nach": [
+              60,
+              34
+            ],
+            "art": "lauf"
+          },
+          {
+            "von": [
+              50,
+              30
+            ],
+            "nach": [
+              40,
+              34
+            ],
+            "art": "lauf"
+          }
+        ]
+      }
+    },
     {
       "id": "2026-11-23-ausboxen",
       "titel": "Ausboxen – so sicherst du dir den Rebound",
@@ -4406,60 +4736,83 @@
     }
   ],
   "schiri": {
-    "id": "2026-11-29",
-    "titel": "Ball trifft den Schiedsrichter",
+    "id": "2026-11-30",
+    "titel": "Abgefälschter Pass ins Rückfeld",
     "regel": "beide",
-    "situation": "Die Nummer 4 von Team Blau will einen Pass zu Lena spielen. Der Ball prallt aber gegen den Schiedsrichter, der mitten im Spielfeld steht. Danach rollt der Ball weiter im Feld und Ben von Team Rot schnappt ihn sich.",
+    "situation": "Team Blau greift an und ist schon über die Mittellinie. Mia passt zu ihrer Mitspielerin. Die Nummer 9 von Team Rot berührt den Ball mit den Fingerspitzen. Der Ball springt hinter die Mittellinie zurück, und Mia holt ihn sich dort.",
     "frage": "Was pfeifst du?",
     "antworten": [
-      "Einwurf für Team Blau, weil der Schiri im Weg war",
+      "Rückspiel – Ball für Team Rot",
+      "Nichts – Team Blau darf weiterspielen",
       "Sprungball bzw. Wechselpfeil",
-      "Gar nichts – das Spiel läuft weiter, Team Rot hat den Ball",
-      "Der Pass wird wiederholt"
+      "Einwurf für Team Rot an der Mittellinie"
     ],
-    "richtig": 2,
-    "erklaerung": "Ein Schiedsrichter im Spielfeld zählt wie der Boden an der Stelle, wo er steht. Prallt der Ball von ihm ab und bleibt im Feld, ist er einfach ein freier Ball. Wer ihn sich schnappt, darf weiterspielen. Steht der Schiri aber mit einem Fuß im Aus, ist der Ball im Aus.",
+    "richtig": 1,
+    "erklaerung": "Ein Rückspiel ist es nur, wenn das angreifende Team den Ball zuletzt berührt hat, bevor er ins Rückfeld geht. Hier hat aber eine Verteidigerin den Ball zuletzt berührt. Darum darf Team Blau den Ball im Rückfeld holen und weiterspielen.",
     "skizze": {
       "spieler": [
         {
-          "x": 30,
+          "x": 35,
+          "y": 80,
+          "team": "a",
+          "label": "M"
+        },
+        {
+          "x": 70,
           "y": 60,
           "team": "a",
-          "label": "4"
-        },
-        {
-          "x": 72,
-          "y": 40,
-          "team": "a",
-          "label": "L"
-        },
-        {
-          "x": 55,
-          "y": 46,
-          "team": "b",
           "label": "B"
+        },
+        {
+          "x": 52,
+          "y": 72,
+          "team": "b",
+          "label": "9"
         }
       ],
       "ball": {
-        "x": 50,
-        "y": 52
+        "x": 52,
+        "y": 90
       },
       "pfeile": [
         {
           "von": [
-            30,
-            60
+            35,
+            80
+          ],
+          "nach": [
+            52,
+            72
+          ],
+          "art": "pass"
+        },
+        {
+          "von": [
+            52,
+            72
+          ],
+          "nach": [
+            52,
+            92
+          ],
+          "art": "pass"
+        },
+        {
+          "von": [
+            35,
+            80
           ],
           "nach": [
             50,
-            52
+            92
           ],
-          "art": "pass"
+          "art": "lauf"
         }
       ]
     }
   },
   "schiriGestellt": [
+    "Verteidiger fälscht Pass ins Rückfeld ab (kein Rückspiel)",
     "Ball prallt vom Schiedsrichter ab (weiterspielen)",
     "Fuß auf der Dreierlinie beim Wurf (2 Punkte)",
     "Freiwurf berührt den Ring nicht (Freiwurf-Verstoß)",
@@ -4494,66 +4847,62 @@
     "Zwei Schritte nach dem Fangen (Schrittfehler)"
   ],
   "comic": {
-    "datum": "2026-11-28",
+    "datum": "2026-11-29",
     "liga": "NBA",
-    "heim": "WAS",
-    "gast": "ORL",
-    "newsId": "2026-11-29-magic-wagner-da-silva",
-    "titel": "Dreier-Regen in Washington",
-    "untertitel": "Wizards – Magic · NBA · Samstag, 28. November",
-    "erklaerung": "Orlando gewann in Washington 116:91. Tristan da Silva traf 6 Dreier und machte 22 Punkte, Franz Wagner war mit 23 Punkten bester Werfer. Zur Pause führten die Magic schon mit 30 Punkten.",
+    "heim": "GSW",
+    "gast": "LAC",
+    "newsId": "2026-11-30-warriors-santos-sirene",
+    "titel": "Mit der Sirene",
+    "untertitel": "Warriors – Clippers · NBA · Sonntag, 29. November",
+    "erklaerung": "Golden State lag früh 16 Punkte hinten und kämpfte sich zurück. Beim Stand von 103:103 legte Gui Santos den Ball genau mit der Schlusssirene in den Korb. Die Warriors gewannen 105:103 – ihr neunter Heimsieg in Folge.",
     "bilder": [
       {
         "szene": "ankunft",
-        "text": "Washington, Samstagabend: Tristan da Silva und die Magic wollen ihre Pleitenserie beenden.",
+        "text": "San Francisco, Sonntagabend: Gui Santos und die Warriors empfangen die Clippers.",
         "spieler": {
-          "name": "Tristan da Silva",
-          "team": "ORL",
-          "nr": "23"
+          "name": "Gui Santos",
+          "team": "GSW"
         }
+      },
+      {
+        "szene": "halle",
+        "text": "Früh liegen die Warriors 16 Punkte hinten. Die Fans hoffen auf eine Aufholjagd.",
+        "label": "LET'S GO WARRIORS"
       },
       {
         "szene": "wurf",
-        "text": "Da Silva wirft von draußen – und trifft einen Dreier nach dem anderen.",
+        "text": "Rookie Yaxel Lendeborg trifft knapp vier Minuten vor Schluss einen wichtigen Dreier.",
         "sfx": "SWISH!",
         "spieler": {
-          "name": "Tristan da Silva",
-          "team": "ORL",
-          "nr": "23"
+          "name": "Yaxel Lendeborg",
+          "team": "GSW"
         },
-        "gegner": "WAS"
-      },
-      {
-        "szene": "duell",
-        "text": "Franz Wagner zieht zum Korb. Orlando startet einen Lauf von 61:21 Punkten.",
-        "spieler": {
-          "name": "Franz Wagner",
-          "team": "ORL",
-          "nr": "22"
-        },
-        "gegner": "WAS"
+        "gegner": "LAC"
       },
       {
         "szene": "anzeige",
-        "text": "Halbzeit – und die Magic führen schon mit 30 Punkten!",
-        "tafel": "WIZARDS 38 : 68 MAGIC",
-        "label": "HALBZEIT"
+        "text": "Ausgleich! Der Korbleger der Clippers geht daneben.",
+        "tafel": "LAC 103 : 103 GSW",
+        "label": "NOCH 3 SEKUNDEN"
+      },
+      {
+        "szene": "duell",
+        "text": "Lendeborg passt zu Santos – der legt den Ball mit der Sirene in den Korb!",
+        "sfx": "BUZZ!",
+        "spieler": {
+          "name": "Gui Santos",
+          "team": "GSW"
+        },
+        "gegner": "LAC"
       },
       {
         "szene": "jubel",
-        "text": "Am Ende steht ein klarer Sieg: 116:91 für Orlando.",
+        "text": "Sieg! 105:103 – der neunte Heimsieg in Folge für Golden State.",
         "sfx": "YES!",
         "spieler": {
-          "name": "Franz Wagner",
-          "team": "ORL",
-          "nr": "22"
+          "name": "Gui Santos",
+          "team": "GSW"
         }
-      },
-      {
-        "szene": "zahl",
-        "text": "Sechs Dreier und 22 Punkte für Tristan da Silva.",
-        "zahl": "6",
-        "label": "DREIER VON DA SILVA"
       }
     ]
   }
