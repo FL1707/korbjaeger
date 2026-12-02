@@ -2,6 +2,51 @@
   "hinweis": "Ältere Artikel, die aus data.json herausgefallen sind. Gleicher Aufbau wie data.json/news. Neueste zuerst; Artikel älter als 4 Wochen werden gelöscht.",
   "news": [
     {
+      "id": "2026-12-01-nba-montag-kurz",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "zahlen",
+      "datum": "2026-12-01",
+      "tags": [],
+      "titel": "NBA kurz: 33 Punkte von John Collins und ein perfekter Abend",
+      "teaser": "Detroit schlägt Denver, Boston gewinnt deutlich in Dallas und Houston setzt sich gegen die Lakers durch.",
+      "text": [
+        "Detroit – Denver 112:99: John Collins war nicht zu bremsen. Er traf 12 von 17 Würfen, darunter 6 Dreier, und machte 33 Punkte. Isaiah Joe verpasste mit 18 Punkten, 8 Rebounds und 10 Assists nur knapp ein Triple-Double. Bei Denver holte Nikola Jokić 28 Punkte und 18 Rebounds.",
+        "Dallas – Boston 101:125: Die Celtics gewannen klar. Jayson Tatum schaffte 22 Punkte und 10 Assists. Jordan Walsh hatte einen perfekten Abend: Er traf alle 7 Würfe und machte 17 Punkte. Cooper Flagg war mit 17 Punkten bester Mann bei Dallas.",
+        "Houston – Lakers 110:105: Alperen Sengun machte 27 Punkte und traf 10 von 14 Würfen. Amen Thompson kam auf 22 Punkte. Luka Dončić hatte 26 Punkte, aber er traf nur 9 von 26 Würfen. Jetzt haben Houston und die Lakers beide 16 Siege und 5 Niederlagen."
+      ],
+      "fakten": [
+        "Pistons 112, Nuggets 99",
+        "Mavericks 101, Celtics 125",
+        "Rockets 110, Lakers 105",
+        "John Collins: 33 Punkte, 6 Dreier",
+        "Jordan Walsh: 7 von 7 Würfen"
+      ],
+      "quellen": [
+        "ESPN"
+      ],
+      "teams": [
+        "DET",
+        "DEN",
+        "DAL",
+        "BOS",
+        "HOU",
+        "LAL"
+      ],
+      "spieler": [
+        "John Collins",
+        "Isaiah Joe",
+        "Nikola Jokić",
+        "Jayson Tatum",
+        "Jordan Walsh",
+        "Cooper Flagg",
+        "Alperen Sengun",
+        "Amen Thompson",
+        "Luka Dončić",
+        "Kevin Durant"
+      ]
+    },
+    {
       "id": "2026-11-30-franz-wagner-31-detroit",
       "liga": "NBA",
       "lang": "de",
