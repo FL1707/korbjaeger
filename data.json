@@ -1,7 +1,7 @@
 {
-  "aktualisiert": "2026-12-03T06:22:25+01:00",
-  "ausgabe": "Morgenausgabe",
-  "gruss": "Guten Morgen! Tristan da Silva traf in Dallas 7 von 7 Dreiern – Rekord für Orlando. Franz Wagner machte 26 Punkte beim 104:96. OKC verlor zu Hause gegen Brooklyn, Luka Dončić glänzte mit 45 Punkten. Heute geht es in Bundesliga und Euroleague weiter: Der FC Bayern empfängt um 20 Uhr Paris.",
+  "aktualisiert": "2026-12-03T16:30:00+01:00",
+  "ausgabe": "Nachmittagsausgabe",
+  "gruss": "Hallo! In der Nacht gab es noch einen Krimi: Bones Hyland traf 0,6 Sekunden vor Schluss zum 124:122-Sieg von Minnesota bei den Clippers. Heute Abend spielt der FC Bayern um 20 Uhr in der Euroleague gegen Paris, und in der Bundesliga empfängt Frankfurt um 18:30 Uhr Würzburg.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
@@ -413,6 +413,47 @@
     "Daniel Theis"
   ],
   "news": [
+    {
+      "id": "2026-12-03-hyland-siegwurf",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "wurf",
+      "datum": "2026-12-03",
+      "tags": [],
+      "titel": "Bones Hyland trifft 0,6 Sekunden vor Schluss",
+      "teaser": "Minnesota gewann bei den Clippers 124:122. Den Siegwurf machte Bones Hyland, als fast keine Zeit mehr auf der Uhr war. Er kam von der Bank und machte 32 Punkte.",
+      "text": [
+        "Das letzte Spiel der Nacht war das spannendste. Die Minnesota Timberwolves gewannen in Los Angeles bei den Clippers mit 124:122.",
+        "Bones Hyland kam von der Bank und hatte einen tollen Abend. Er traf 8 von 11 Dreiern und machte 32 Punkte. Gut eine Minute vor Schluss glich er mit einem Dreier zum 117:117 aus. Kurz danach traf er von weit hinter der Dreierlinie zum 120:117.",
+        "Die Clippers gaben nicht auf. Brook Lopez traf 20 Sekunden vor Schluss einen Dreier zum 122:122. Dann hatte Minnesota den letzten Angriff. Hyland drehte sich und warf aus der Mitteldistanz – der Ball ging rein. Nur noch 0,6 Sekunden waren übrig. Das reichte den Clippers nicht mehr.",
+        "Der junge Franzose Joan Beringer holte für Minnesota 21 Punkte und 12 Rebounds. Bei den Clippers war der Neuling Keaton Wagler mit 29 Punkten bester Werfer. Minnesota hat jetzt 17 Siege und 6 Niederlagen und steht im Westen auf Platz 4."
+      ],
+      "fakten": [
+        "Endstand: Clippers 122, Timberwolves 124",
+        "Bones Hyland: 32 Punkte, 8 von 11 Dreiern, Siegwurf",
+        "Joan Beringer: 21 Punkte, 12 Rebounds",
+        "Keaton Wagler (LAC): 29 Punkte",
+        "Derrick Jones Jr. (LAC): 27 Punkte",
+        "Brook Lopez (LAC): 26 Punkte, 11 Rebounds"
+      ],
+      "quellen": [
+        "ESPN"
+      ],
+      "teams": [
+        "MIN",
+        "LAC"
+      ],
+      "spieler": [
+        "Bones Hyland",
+        "Joan Beringer",
+        "Jonathan Kuminga",
+        "Jaden McDaniels",
+        "Keaton Wagler",
+        "Derrick Jones Jr.",
+        "Brook Lopez",
+        "Darius Garland"
+      ]
+    },
     {
       "id": "2026-12-03-da-silva-sieben-dreier",
       "liga": "NBA",
@@ -1213,6 +1254,28 @@
     },
     {
       "liga": "NBA",
+      "datum": "2026-12-02",
+      "runde": "Regular Season",
+      "heim": "LAC",
+      "gast": "MIN",
+      "heimPkt": 122,
+      "gastPkt": 124,
+      "bericht": {
+        "text": [
+          "Ein Krimi bis zum Schluss: Gut eine Minute vor dem Ende stand es 117:117. Bones Hyland traf danach einen weiten Wurf zum 120:117, Brook Lopez glich mit einem Dreier 20 Sekunden vor Schluss wieder aus.",
+          "Im letzten Angriff traf Hyland 0,6 Sekunden vor der Schlusssirene zum 124:122. Er war mit 32 Punkten bester Werfer des Spiels."
+        ],
+        "highlights": [
+          "Bones Hyland (MIN): 32 Punkte, 8 von 11 Dreiern, Siegwurf",
+          "Joan Beringer (MIN): 21 Punkte, 12 Rebounds",
+          "Keaton Wagler (LAC): 29 Punkte",
+          "Brook Lopez (LAC): 26 Punkte, 11 Rebounds"
+        ]
+      },
+      "newsId": "2026-12-03-hyland-siegwurf"
+    },
+    {
+      "liga": "NBA",
       "datum": "2026-12-01",
       "runde": "Regular Season",
       "heim": "GSW",
@@ -1579,12 +1642,6 @@
   ],
   "spielplan": [
     {
-      "liga": "NBA",
-      "zeit": "2026-12-03T04:30:00+01:00",
-      "heim": "LAC",
-      "gast": "MIN"
-    },
-    {
       "liga": "BBL",
       "zeit": "2026-12-03T18:30:00+01:00",
       "heim": "FRA",
@@ -1947,7 +2004,7 @@
   "tabellen": {
     "nbaWest": {
       "name": "NBA West",
-      "stand": "Stand: 03.12., 06:22 Uhr · nach den Spielen vom 02.12. (US-Zeit), Clippers – Timberwolves lief noch",
+      "stand": "Stand: 03.12., 16:30 Uhr · nach allen Spielen vom 02.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -1981,7 +2038,7 @@
         },
         {
           "team": "MIN",
-          "s": 16,
+          "s": 17,
           "n": 6
         },
         {
@@ -2027,7 +2084,7 @@
         {
           "team": "LAC",
           "s": 5,
-          "n": 15
+          "n": 16
         },
         {
           "team": "UTA",
@@ -2043,7 +2100,7 @@
     },
     "nbaOst": {
       "name": "NBA Ost",
-      "stand": "Stand: 03.12., 06:22 Uhr · nach den Spielen vom 02.12. (US-Zeit), Clippers – Timberwolves lief noch",
+      "stand": "Stand: 03.12., 16:30 Uhr · nach allen Spielen vom 02.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -4090,6 +4147,16 @@
       "art": "spieler",
       "liga": "NBA",
       "datum": "2026-12-02",
+      "titel": "Bones Hyland",
+      "team": "MIN",
+      "wert": "Siegwurf mit 0,6 Sek.",
+      "grund": "Er kam von der Bank, traf 8 von 11 Dreiern und machte 32 Punkte. Seinen letzten Wurf versenkte er, als nur noch 0,6 Sekunden übrig waren – 124:122 bei den Clippers.",
+      "newsId": "2026-12-03-hyland-siegwurf"
+    },
+    {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-12-02",
       "titel": "Luka Dončić",
       "team": "LAL",
       "wert": "45 Punkte",
@@ -4114,16 +4181,6 @@
       "gast": "BKN",
       "wert": "Überraschung in OKC",
       "grund": "Brooklyn hatte vorher nur 5 von 20 Spielen gewonnen – und siegte trotzdem 119:111 in Oklahoma City. Michael Porter Jr. traf 6 Dreier und machte 35 Punkte.",
-      "newsId": "2026-12-03-nets-schlagen-okc"
-    },
-    {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-12-02",
-      "titel": "Shai Gilgeous-Alexander",
-      "team": "OKC",
-      "wert": "10 Spiele mit 30+",
-      "grund": "Seit zehn Spielen macht er jedes Mal mindestens 30 Punkte. Gegen Brooklyn waren es 33 – dabei traf er alle 13 Freiwürfe.",
       "newsId": "2026-12-03-nets-schlagen-okc"
     },
     {
