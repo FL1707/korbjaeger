@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-12-04T06:22:00+01:00",
-  "ausgabe": "Morgenausgabe",
-  "gruss": "Guten Morgen! Klay Thompson hat in der Nacht Ray Allen überholt und ist jetzt Dritter der ewigen Dreier-Bestenliste. Der FC Bayern verlor in der Euroleague gegen Paris, und in der Nacht auf Samstag beginnen die Viertelfinals im NBA Cup.",
+  "aktualisiert": "2026-12-04T16:15:00+01:00",
+  "ausgabe": "Nachmittagsausgabe",
+  "gruss": "Hallo am Nachmittag! Portland hat Utah 118:109 geschlagen, obwohl im ersten Viertel kein einziger Dreier reinging. Heute Abend endet die 15. Euroleague-Runde, und in der Nacht beginnen die Viertelfinals im NBA Cup mit Atlanta gegen Philadelphia und Dallas gegen San Antonio.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
   "quizId": "2026-12-04",
   "zahlDesTages": {
-    "zahl": "2.975",
-    "text": "So viele Dreier hat Klay Thompson in der NBA jetzt getroffen. Damit ist er an Ray Allen vorbeigezogen – nur Stephen Curry und James Harden haben mehr."
+    "zahl": "0 von 13",
+    "text": "So viele Dreier traf Portland im ersten Viertel gegen Utah – also keinen einzigen. Trotzdem gewannen die Blazers am Ende 118:109."
   },
   "spielerDerWoche": {
     "name": "Franz Wagner",
@@ -413,6 +413,52 @@
     "Andreas Obst"
   ],
   "news": [
+    {
+      "id": "2026-12-04-blazers-schlagen-jazz",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "dreier",
+      "datum": "2026-12-04",
+      "tags": [],
+      "titel": "Schlechter Start, gutes Ende: Portland schlägt Utah",
+      "teaser": "Im ersten Viertel traf Portland keinen einzigen Dreier. Danach drehten Deni Avdija und Scoot Henderson auf. Am Samstag wartet im NBA Cup das Viertelfinale gegen Memphis.",
+      "text": [
+        "Für die Portland Trail Blazers fing der Abend gegen die Utah Jazz richtig schlecht an. Im ersten Viertel warfen sie 13 Dreier – und keiner ging rein. Nach zwölf Minuten lag Portland 13:23 hinten.",
+        "Dann wurde es besser. Im zweiten Viertel machte Portland 40 Punkte. Scoot Henderson kam von der Bank und traf in diesem Viertel alle seine fünf Würfe. Zur Pause führte Portland knapp mit 53:52.",
+        "Im letzten Viertel kam Utah noch einmal bis auf einen Punkt heran. Doch Henderson und Toumani Camara trafen kurz hintereinander zwei Dreier. Am Ende gewann Portland 118:109.",
+        "Deni Avdija war der beste Werfer mit 27 Punkten. Dazu gab er 10 Assists. Henderson kam auf 26 Punkte. Bei Utah traf der junge Darryn Peterson 22 Punkte. Portland hat jetzt 15 Spiele gewonnen und nur 7 verloren. Damian Lillard pausierte. In der Nacht auf Sonntag spielt Portland im Viertelfinale des NBA Cups gegen die Memphis Grizzlies."
+      ],
+      "fakten": [
+        "Endstand: Trail Blazers 118, Jazz 109",
+        "Deni Avdija: 27 Punkte, 10 Assists, 8 Rebounds",
+        "Scoot Henderson: 26 Punkte von der Bank",
+        "Donovan Clingan: 13 Punkte, 14 Rebounds",
+        "Darryn Peterson (UTA): 22 Punkte",
+        "Portland traf im 1. Viertel 0 von 13 Dreiern"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "teams": [
+        "POR",
+        "UTA",
+        "MEM"
+      ],
+      "spieler": [
+        "Deni Avdija",
+        "Scoot Henderson",
+        "Toumani Camara",
+        "Donovan Clingan",
+        "Ja Morant",
+        "Jrue Holiday",
+        "Damian Lillard",
+        "Darryn Peterson",
+        "Keyonte George",
+        "Cam Thomas",
+        "Jaxson Hayes"
+      ]
+    },
     {
       "id": "2026-12-04-klay-ueberholt-ray-allen",
       "liga": "NBA",
@@ -1146,6 +1192,28 @@
       "liga": "NBA",
       "datum": "2026-12-03",
       "runde": "Regular Season",
+      "heim": "POR",
+      "gast": "UTA",
+      "heimPkt": 118,
+      "gastPkt": 109,
+      "bericht": {
+        "text": [
+          "Portland traf im ersten Viertel keinen einzigen Dreier und lag 13:23 hinten. Mit 40 Punkten im zweiten Viertel drehten die Blazers das Spiel und führten zur Pause 53:52.",
+          "Utah kam im Schlussviertel noch einmal bis auf einen Punkt heran, doch zwei Dreier von Scoot Henderson und Toumani Camara entschieden das Spiel."
+        ],
+        "highlights": [
+          "Deni Avdija: 27 Punkte, 10 Assists",
+          "Scoot Henderson: 26 Punkte von der Bank",
+          "Darryn Peterson (UTA): 22 Punkte",
+          "0 von 13 Dreiern im 1. Viertel – und trotzdem gewonnen"
+        ]
+      },
+      "newsId": "2026-12-04-blazers-schlagen-jazz"
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-12-03",
+      "runde": "Regular Season",
       "heim": "MIA",
       "gast": "WAS",
       "heimPkt": 125,
@@ -1644,12 +1712,6 @@
   ],
   "spielplan": [
     {
-      "liga": "NBA",
-      "zeit": "2026-12-04T04:00:00+01:00",
-      "heim": "POR",
-      "gast": "UTA"
-    },
-    {
       "liga": "EL",
       "zeit": "2026-12-04T18:00:00+01:00",
       "heim": "BES",
@@ -2008,7 +2070,7 @@
   "tabellen": {
     "nbaWest": {
       "name": "NBA West",
-      "stand": "Stand: 04.12., 06:22 Uhr · nach den Spielen vom 03.12. (US-Zeit) · Portland – Utah lief noch",
+      "stand": "Stand: 04.12., 16:15 Uhr · nach allen Spielen vom 03.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2047,7 +2109,7 @@
         },
         {
           "team": "POR",
-          "s": 14,
+          "s": 15,
           "n": 7
         },
         {
@@ -2093,7 +2155,7 @@
         {
           "team": "UTA",
           "s": 5,
-          "n": 17
+          "n": 18
         },
         {
           "team": "SAC",
@@ -2104,7 +2166,7 @@
     },
     "nbaOst": {
       "name": "NBA Ost",
-      "stand": "Stand: 04.12., 06:22 Uhr · nach den Spielen vom 03.12. (US-Zeit) · Portland – Utah lief noch",
+      "stand": "Stand: 04.12., 16:15 Uhr · nach allen Spielen vom 03.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -4156,6 +4218,16 @@
       "wert": "16 Punkte aufgeholt",
       "grund": "Washington führte im dritten Viertel schon 67:51. Miami kämpfte sich zurück und gewann noch 125:121 – Ryan Conwell machte alle seine 12 Punkte im Schlussviertel.",
       "newsId": "2026-12-04-klay-ueberholt-ray-allen"
+    },
+    {
+      "art": "spiel",
+      "liga": "NBA",
+      "datum": "2026-12-03",
+      "heim": "POR",
+      "gast": "UTA",
+      "wert": "0 von 13 Dreiern",
+      "grund": "Im ersten Viertel traf Portland keinen einzigen von 13 Dreiern und lag zehn Punkte hinten. Mit 40 Punkten im zweiten Viertel drehten die Blazers das Spiel und gewannen 118:109.",
+      "newsId": "2026-12-04-blazers-schlagen-jazz"
     },
     {
       "art": "spieler",
