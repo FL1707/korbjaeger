@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-12-05T06:20:00+01:00",
-  "ausgabe": "Morgenausgabe",
-  "gruss": "Guten Morgen! Atlanta steht im Halbfinale des NBA Cups: Aaron Wiggins machte gegen Philadelphia alle seine 18 Punkte im letzten Viertel. Heute geht es in der BBL weiter, morgen spielt ALBA beim MBC und der FC Bayern empfängt Bonn. In der Nacht kämpfen Detroit, Boston, Portland und Memphis um die letzten Halbfinal-Plätze.",
+  "aktualisiert": "2026-12-05T16:15:00+01:00",
+  "ausgabe": "Nachmittagsausgabe",
+  "gruss": "Hallo am Nachmittag! Victor Wembanyama hat die San Antonio Spurs mit 40 Punkten ins Halbfinale des NBA Cups geworfen. Heute Abend spielt die BBL in Chemnitz, Ludwigsburg und Vechta. Morgen tritt ALBA beim MBC an, und der FC Bayern empfängt Bonn.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
   "quizId": "2026-12-05",
   "zahlDesTages": {
-    "zahl": "18",
-    "text": "So viele Punkte machte Aaron Wiggins im letzten Viertel gegen Philadelphia. In den drei Vierteln davor hatte er noch keinen einzigen Punkt erzielt. Atlanta gewann 107:98."
+    "zahl": "40",
+    "text": "So viele Punkte machte Victor Wembanyama beim 129:122 in Dallas. Damit stehen die San Antonio Spurs im Halbfinale des NBA Cups in Las Vegas."
   },
   "spielerDerWoche": {
     "name": "Franz Wagner",
@@ -413,6 +413,50 @@
     "Pau Gasol"
   ],
   "news": [
+    {
+      "id": "2026-12-05-wembanyama-40-spurs-halbfinale",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "pokal",
+      "datum": "2026-12-05",
+      "tags": [],
+      "titel": "40 Punkte von Wembanyama: Spurs stürmen ins Cup-Halbfinale",
+      "teaser": "Victor Wembanyama war in Dallas nicht zu stoppen. Die San Antonio Spurs gewinnen 129:122 und fahren nach Las Vegas.",
+      "text": [
+        "Im Viertelfinale des NBA Cups spielten die San Antonio Spurs bei den Dallas Mavericks. Es ging um ein Ticket für das Halbfinale in Las Vegas.",
+        "Schon zur Pause führten die Spurs mit 63:48. Im zweiten Viertel ließen sie nur 15 Punkte zu. Doch Dallas gab nicht auf und kam im letzten Viertel noch einmal heran.",
+        "Victor Wembanyama machte 40 Punkte. Er traf 13 von 21 Würfen und dazu 11 Freiwürfe. Kurz vor Schluss traf er einen wichtigen Dreier und blockte einen Dreierversuch von P.J. Washington. Der junge Dylan Harper kam auf 31 Punkte, De'Aaron Fox verteilte 13 Assists.",
+        "Bei Dallas war Cooper Flagg mit 38 Punkten der Topscorer. Er traf alle 10 Freiwürfe. Daniel Gafford machte 32 Punkte und traf sogar alle 3 Dreier. Am Ende gewann San Antonio 129:122. Im Halbfinale in Las Vegas wartet der Sieger aus Portland gegen Memphis."
+      ],
+      "fakten": [
+        "Endstand: Mavericks 122, Spurs 129",
+        "Victor Wembanyama: 40 Punkte, 6 Rebounds, 2 Blocks",
+        "Dylan Harper: 31 Punkte",
+        "De'Aaron Fox: 19 Punkte, 10 Rebounds, 13 Assists",
+        "Cooper Flagg (DAL): 38 Punkte, 10 von 10 Freiwürfen",
+        "Daniel Gafford (DAL): 32 Punkte, 11 Rebounds"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "teams": [
+        "SAS",
+        "DAL",
+        "POR",
+        "MEM"
+      ],
+      "spieler": [
+        "Victor Wembanyama",
+        "Dylan Harper",
+        "De'Aaron Fox",
+        "Stephon Castle",
+        "Cooper Flagg",
+        "Daniel Gafford",
+        "P.J. Washington",
+        "Kyrie Irving"
+      ]
+    },
     {
       "id": "2026-12-05-hawks-schlagen-sixers",
       "liga": "NBA",
@@ -965,6 +1009,28 @@
       "newsId": "2026-12-05-hawks-schlagen-sixers"
     },
     {
+      "liga": "NBA",
+      "datum": "2026-12-04",
+      "runde": "NBA Cup · Viertelfinale",
+      "heim": "DAL",
+      "gast": "SAS",
+      "heimPkt": 122,
+      "gastPkt": 129,
+      "bericht": {
+        "text": [
+          "San Antonio führte zur Pause schon 63:48. Dallas kam im letzten Viertel noch einmal heran, aber die Spurs blieben vorn.",
+          "Victor Wembanyama machte 40 Punkte und traf kurz vor Schluss einen wichtigen Dreier. Die Spurs spielen jetzt im Halbfinale in Las Vegas."
+        ],
+        "highlights": [
+          "Victor Wembanyama: 40 Punkte, 2 Blocks",
+          "Dylan Harper: 31 Punkte",
+          "De'Aaron Fox: 13 Assists",
+          "Cooper Flagg (DAL): 38 Punkte, 10 von 10 Freiwürfen"
+        ]
+      },
+      "newsId": "2026-12-05-wembanyama-40-spurs-halbfinale"
+    },
+    {
       "liga": "EL",
       "datum": "2026-12-04",
       "runde": "Euroleague · 15. Runde",
@@ -1258,244 +1324,6 @@
       }
     },
     {
-      "liga": "NBA",
-      "datum": "2026-12-02",
-      "runde": "Regular Season",
-      "heim": "DET",
-      "gast": "MEM",
-      "heimPkt": 97,
-      "gastPkt": 89,
-      "bericht": {
-        "text": [
-          "Memphis führte im zweiten Viertel schon 39:29. Detroit traf schlecht, blieb aber dran.",
-          "Beim Stand von 73:72 legte Daniss Jenkins los: Er machte 17 Punkte für Detroit hintereinander. Danach stand es 88:77 – das Spiel war entschieden."
-        ],
-        "highlights": [
-          "Daniss Jenkins: 24 Punkte, davon 17 am Stück",
-          "Isaiah Joe (DET): 15 Punkte",
-          "Ty Jerome (MEM): 17 Punkte",
-          "Memphis verliert zum dritten Mal in Folge"
-        ]
-      },
-      "newsId": "2026-12-03-jenkins-17-am-stueck"
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-02",
-      "runde": "Regular Season",
-      "heim": "PHI",
-      "gast": "DEN",
-      "heimPkt": 119,
-      "gastPkt": 103,
-      "bericht": {
-        "text": [
-          "Bei Philadelphia fehlten LeBron James, Joel Embiid und Jaylen Brown. Trotzdem führten die 76ers zur Pause schon 70:48.",
-          "Danach wurde der Vorsprung sogar noch größer. Nikola Jokić schaffte zwar ein Triple-Double, doch Denver hatte keine Chance."
-        ],
-        "highlights": [
-          "Tyrese Maxey: 26 Punkte, 11 Rebounds, 7 Assists",
-          "VJ Edgecombe: 26 Punkte",
-          "Jamal Murray (DEN): 39 Punkte",
-          "Nikola Jokić: 18 Punkte, 13 Rebounds, 11 Assists"
-        ]
-      },
-      "newsId": "2026-12-03-nba-cup-viertelfinale"
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-02",
-      "runde": "Regular Season",
-      "heim": "BOS",
-      "gast": "CHA",
-      "heimPkt": 105,
-      "gastPkt": 99,
-      "bericht": {
-        "text": [
-          "Das Spiel war lange eng. Vor dem letzten Viertel führte Boston 78:72.",
-          "Charlotte kam noch auf 94:97 heran, doch Jayson Tatum traf den wichtigen Wurf. Die Hornets trafen nur 13 von 51 Dreiern. Hannes Steinbach kam nicht zum Einsatz."
-        ],
-        "highlights": [
-          "Paul George: 21 Punkte",
-          "Payton Pritchard: alle 16 Punkte nach der Pause",
-          "Coby White (CHA): 25 Punkte",
-          "Charlotte: nur 13 von 51 Dreiern"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-02",
-      "runde": "Regular Season",
-      "heim": "DAL",
-      "gast": "ORL",
-      "heimPkt": 96,
-      "gastPkt": 104,
-      "bericht": {
-        "text": [
-          "Orlando lag in Dallas schon mit 17 Punkten hinten, zur Pause stand es 49:56.",
-          "Dann kam die Aufholjagd: Franz Wagner brachte Orlando Ende des dritten Viertels in Führung. Tristan da Silva traf alle sieben Dreier – das hat bei Orlando noch nie jemand geschafft."
-        ],
-        "highlights": [
-          "Tristan da Silva: 23 Punkte, 7 von 7 Dreiern (Vereinsrekord)",
-          "Franz Wagner: 26 Punkte, 12 Rebounds, 6 Assists",
-          "Desmond Bane: 22 Punkte",
-          "Cooper Flagg (DAL): 28 Punkte, 10 Assists, 5 Steals"
-        ]
-      },
-      "newsId": "2026-12-03-da-silva-sieben-dreier"
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-02",
-      "runde": "Regular Season",
-      "heim": "MIL",
-      "gast": "NYK",
-      "heimPkt": 114,
-      "gastPkt": 103,
-      "bericht": {
-        "text": [
-          "New York kam im letzten Viertel noch zum 95:95-Ausgleich.",
-          "Dann machten die Bucks elf Punkte am Stück und gewannen 114:103. Es war ihr dritter Sieg in Folge. Die Knicks verloren zum vierten Mal hintereinander."
-        ],
-        "highlights": [
-          "Kyle Kuzma: 23 Punkte",
-          "Kel'el Ware: 18 Punkte, 13 Rebounds",
-          "OG Anunoby (NYK): 20 Punkte, 12 Rebounds",
-          "11:0-Lauf der Bucks zum Schluss"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-02",
-      "runde": "Regular Season",
-      "heim": "NOP",
-      "gast": "LAL",
-      "heimPkt": 123,
-      "gastPkt": 129,
-      "bericht": {
-        "text": [
-          "New Orleans führte lange, zur Pause 69:63 und im letzten Viertel noch 101:97.",
-          "Dann drehte Luka Dončić auf. Mit einem Step-back-Dreier aus über acht Metern machte er das 115:110. Am Ende hatte er 45 Punkte und sein erstes Triple-Double der Saison."
-        ],
-        "highlights": [
-          "Luka Dončić: 45 Punkte, 12 Rebounds, 11 Assists, 5 Steals",
-          "Ziaire Williams: 20 Punkte",
-          "Trey Murphy III (NOP): 21 Punkte",
-          "Zion Williamson: 18 Punkte, 5 Blocks"
-        ]
-      },
-      "newsId": "2026-12-03-luka-45-triple-double"
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-02",
-      "runde": "Regular Season",
-      "heim": "OKC",
-      "gast": "BKN",
-      "heimPkt": 111,
-      "gastPkt": 119,
-      "bericht": {
-        "text": [
-          "Brooklyn führte zur Pause 61:55. Kurz vor Ende des dritten Viertels holte OKC die Führung zurück: 85:84.",
-          "Im letzten Viertel waren die Nets aber stärker. Michael Porter Jr. traf knapp drei Minuten vor Schluss einen Dreier aus der Ecke zum 111:101."
-        ],
-        "highlights": [
-          "Michael Porter Jr.: 35 Punkte, 6 Dreier",
-          "Mikel Brown Jr.: 24 Punkte",
-          "Shai Gilgeous-Alexander: 33 Punkte – das 10. Spiel in Folge mit 30+",
-          "Isaiah Hartenstein: 2 Punkte, 11 Rebounds"
-        ]
-      },
-      "newsId": "2026-12-03-nets-schlagen-okc"
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-02",
-      "runde": "Regular Season",
-      "heim": "ATL",
-      "gast": "IND",
-      "heimPkt": 119,
-      "gastPkt": 127,
-      "bericht": {
-        "text": [
-          "Beide Teams trafen am Anfang fast alles. Nach dem ersten Viertel stand es 36:35 für Indiana.",
-          "Im dritten Viertel trafen die Pacers 7 von 11 Dreiern und zogen davon. Sie hatten 40 Assists bei 45 Körben."
-        ],
-        "highlights": [
-          "Pascal Siakam: 24 Punkte, 8 Rebounds",
-          "Jalen Johnson (ATL): 26 Punkte",
-          "Andrew Nembhard: 10 Punkte, 12 Assists",
-          "Indiana: 40 Assists"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-02",
-      "runde": "Regular Season",
-      "heim": "SAS",
-      "gast": "TOR",
-      "heimPkt": 120,
-      "gastPkt": 109,
-      "bericht": {
-        "text": [
-          "Toronto führte im dritten Viertel noch 80:73. Dann machte Victor Wembanyama sieben Punkte hintereinander, darunter einen Dreier und einen Dunk.",
-          "Im letzten Viertel machte Dylan Harper 16 Punkte. Das Spiel war eigentlich für Donnerstag geplant, wurde aber wegen des NBA Cups vorgezogen."
-        ],
-        "highlights": [
-          "Victor Wembanyama: 34 Punkte, 11 Rebounds",
-          "Dylan Harper: 31 Punkte",
-          "Allen Graves (TOR): 25 Punkte",
-          "Jamal Shead (TOR): 23 Punkte, 9 Assists"
-        ]
-      },
-      "newsId": "2026-12-03-nba-cup-viertelfinale"
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-02",
-      "runde": "Regular Season",
-      "heim": "PHX",
-      "gast": "SAC",
-      "heimPkt": 116,
-      "gastPkt": 101,
-      "bericht": {
-        "text": [
-          "Phoenix führte zur Pause 64:47 und gab die Führung nicht mehr ab.",
-          "Damit endete die Serie von vier Niederlagen der Suns. Sacramento hat nur 2 von 21 Spielen gewonnen."
-        ],
-        "highlights": [
-          "Devin Booker: 31 Punkte",
-          "Dillon Brooks: 20 Punkte",
-          "Darius Acuff Jr. (SAC): 23 Punkte",
-          "Domantas Sabonis (SAC): 21 Punkte, 11 Rebounds"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-02",
-      "runde": "Regular Season",
-      "heim": "LAC",
-      "gast": "MIN",
-      "heimPkt": 122,
-      "gastPkt": 124,
-      "bericht": {
-        "text": [
-          "Ein Krimi bis zum Schluss: Gut eine Minute vor dem Ende stand es 117:117. Bones Hyland traf danach einen weiten Wurf zum 120:117, Brook Lopez glich mit einem Dreier 20 Sekunden vor Schluss wieder aus.",
-          "Im letzten Angriff traf Hyland 0,6 Sekunden vor der Schlusssirene zum 124:122. Er war mit 32 Punkten bester Werfer des Spiels."
-        ],
-        "highlights": [
-          "Bones Hyland (MIN): 32 Punkte, 8 von 11 Dreiern, Siegwurf",
-          "Joan Beringer (MIN): 21 Punkte, 12 Rebounds",
-          "Keaton Wagler (LAC): 29 Punkte",
-          "Brook Lopez (LAC): 26 Punkte, 11 Rebounds"
-        ]
-      },
-      "newsId": "2026-12-03-hyland-siegwurf"
-    },
-    {
       "liga": "DBB",
       "datum": "2026-11-30",
       "runde": "WM-Quali · Gruppe K",
@@ -1541,14 +1369,6 @@
   ],
   "spielplan": [
     {
-      "liga": "NBA",
-      "zeit": "2026-12-05T03:30:00+01:00",
-      "heim": "DAL",
-      "gast": "SAS",
-      "info": "NBA Cup · Viertelfinale",
-      "tv": "PRIME"
-    },
-    {
       "liga": "BBL",
       "zeit": "2026-12-05T16:00:00+01:00",
       "heim": "CHE",
@@ -1582,7 +1402,7 @@
       "zeit": "2026-12-06T04:00:00+01:00",
       "heim": "POR",
       "gast": "MEM",
-      "info": "NBA Cup · Viertelfinale",
+      "info": "NBA Cup · Viertelfinale · Sieger gegen San Antonio",
       "tv": "PRIME"
     },
     {
@@ -1898,7 +1718,7 @@
   "tabellen": {
     "nbaWest": {
       "name": "NBA West",
-      "stand": "Stand: 05.12., 06:30 Uhr · nach allen beendeten Spielen vom 04.12. (US-Zeit)",
+      "stand": "Stand: 05.12., 16:15 Uhr · nach allen beendeten Spielen vom 04.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -1917,7 +1737,7 @@
       "zeilen": [
         {
           "team": "SAS",
-          "s": 18,
+          "s": 19,
           "n": 5
         },
         {
@@ -1946,14 +1766,14 @@
           "n": 8
         },
         {
-          "team": "DAL",
-          "s": 12,
-          "n": 9
-        },
-        {
           "team": "DEN",
           "s": 11,
           "n": 9
+        },
+        {
+          "team": "DAL",
+          "s": 12,
+          "n": 10
         },
         {
           "team": "GSW",
@@ -1994,7 +1814,7 @@
     },
     "nbaOst": {
       "name": "NBA Ost",
-      "stand": "Stand: 05.12., 06:30 Uhr · nach allen beendeten Spielen vom 04.12. (US-Zeit)",
+      "stand": "Stand: 05.12., 16:15 Uhr · nach allen beendeten Spielen vom 04.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2712,10 +2532,10 @@
       "nummer": "23",
       "position": "Forward",
       "stats": {
-        "spiele": 17,
-        "pkt": 17.5,
-        "reb": 6.9,
-        "ast": 6.8
+        "spiele": 18,
+        "pkt": 18.1,
+        "reb": 6.8,
+        "ast": 6.7
       },
       "notiz": "28 Punkte und 5 von 7 Dreiern im NBA-Cup-Viertelfinale – doch Philadelphia verlor 98:107 in Atlanta."
     },
@@ -2777,12 +2597,12 @@
       "nummer": "1",
       "position": "Center",
       "stats": {
-        "spiele": 21,
-        "pkt": 31.0,
-        "reb": 12.5,
-        "ast": 3.2
+        "spiele": 22,
+        "pkt": 31.4,
+        "reb": 12.2,
+        "ast": 3.1
       },
-      "notiz": "34 Punkte und 11 Rebounds beim 120:109 gegen Toronto."
+      "notiz": "40 Punkte beim 129:122 in Dallas – die Spurs stehen im Halbfinale des NBA Cups."
     },
     {
       "name": "Damian Lillard",
@@ -4036,20 +3856,30 @@
       "art": "spieler",
       "liga": "NBA",
       "datum": "2026-12-04",
-      "titel": "Aaron Wiggins",
-      "team": "ATL",
-      "wert": "18 Punkte im 4. Viertel",
-      "grund": "Nach drei Vierteln hatte er noch null Punkte. Dann traf er im Schlussviertel Schlag auf Schlag und schoss Atlanta ins Halbfinale des NBA Cups.",
-      "newsId": "2026-12-05-hawks-schlagen-sixers"
+      "titel": "Victor Wembanyama",
+      "team": "SAS",
+      "wert": "40 Punkte",
+      "grund": "In einem K.-o.-Spiel um das Cup-Halbfinale war er nicht zu stoppen. Kurz vor Schluss traf er einen Dreier und blockte einen Wurf.",
+      "newsId": "2026-12-05-wembanyama-40-spurs-halbfinale"
     },
     {
       "art": "spieler",
       "liga": "NBA",
       "datum": "2026-12-04",
-      "titel": "LeBron James",
-      "team": "PHI",
-      "wert": "5 von 7 Dreiern",
-      "grund": "Mit 41 Jahren war er der beste Werfer auf dem Feld: 28 Punkte bei 10 von 16 Würfen. Für den Sieg reichte es trotzdem nicht.",
+      "titel": "Cooper Flagg",
+      "team": "DAL",
+      "wert": "10 von 10 Freiwürfen",
+      "grund": "Der junge Mavs-Star machte 38 Punkte und verwarf keinen einzigen Freiwurf. Trotzdem schied Dallas aus.",
+      "newsId": "2026-12-05-wembanyama-40-spurs-halbfinale"
+    },
+    {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-12-04",
+      "titel": "Aaron Wiggins",
+      "team": "ATL",
+      "wert": "18 Punkte im 4. Viertel",
+      "grund": "Nach drei Vierteln hatte er noch null Punkte. Dann traf er im Schlussviertel Schlag auf Schlag und schoss Atlanta ins Halbfinale des NBA Cups.",
       "newsId": "2026-12-05-hawks-schlagen-sixers"
     },
     {
@@ -4071,16 +3901,6 @@
       "wert": "35 Punkte in einem Viertel",
       "grund": "Im dritten Viertel machte Olympiacos 35 Punkte und ließ nur 16 zu. Damit bleibt das Team aus Piräus Tabellenführer der Euroleague.",
       "newsId": "2026-12-05-dubai-gewinnt-in-kaunas"
-    },
-    {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-12-03",
-      "titel": "Klay Thompson",
-      "team": "MIA",
-      "wert": "Platz 3 bei den Dreiern",
-      "grund": "Mit drei Dreiern gegen Washington zog er an Ray Allen vorbei. In der ganzen NBA-Geschichte haben nur Stephen Curry und James Harden mehr Dreier getroffen.",
-      "newsId": "2026-12-04-klay-ueberholt-ray-allen"
     }
   ],
   "legacyGestellt": [
