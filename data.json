@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-12-04T16:15:00+01:00",
-  "ausgabe": "Nachmittagsausgabe",
-  "gruss": "Hallo am Nachmittag! Portland hat Utah 118:109 geschlagen, obwohl im ersten Viertel kein einziger Dreier reinging. Heute Abend endet die 15. Euroleague-Runde, und in der Nacht beginnen die Viertelfinals im NBA Cup mit Atlanta gegen Philadelphia und Dallas gegen San Antonio.",
+  "aktualisiert": "2026-12-05T06:20:00+01:00",
+  "ausgabe": "Morgenausgabe",
+  "gruss": "Guten Morgen! Atlanta steht im Halbfinale des NBA Cups: Aaron Wiggins machte gegen Philadelphia alle seine 18 Punkte im letzten Viertel. Heute geht es in der BBL weiter, morgen spielt ALBA beim MBC und der FC Bayern empfängt Bonn. In der Nacht kämpfen Detroit, Boston, Portland und Memphis um die letzten Halbfinal-Plätze.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
-  "quizId": "2026-12-04",
+  "quizId": "2026-12-05",
   "zahlDesTages": {
-    "zahl": "0 von 13",
-    "text": "So viele Dreier traf Portland im ersten Viertel gegen Utah – also keinen einzigen. Trotzdem gewannen die Blazers am Ende 118:109."
+    "zahl": "18",
+    "text": "So viele Punkte machte Aaron Wiggins im letzten Viertel gegen Philadelphia. In den drei Vierteln davor hatte er noch keinen einzigen Punkt erzielt. Atlanta gewann 107:98."
   },
   "spielerDerWoche": {
     "name": "Franz Wagner",
@@ -86,131 +86,139 @@
     }
   },
   "werIst": {
-    "id": "2026-12-04",
+    "id": "2026-12-05",
     "fragen": [
       {
         "liga": "NBA",
         "hinweise": [
-          "Er spielte am College für Michigan.",
-          "Er wurde 2021 an Nummer 8 gedraftet und spielt seitdem in Orlando.",
-          "Er ist in Berlin geboren, und sein älterer Bruder spielt auch in der NBA."
+          "Er kommt aus dem US-Bundesstaat Maine.",
+          "Er spielte ein Jahr am College für Duke.",
+          "Er wurde 2025 an Nummer 1 gedraftet – von den Dallas Mavericks."
         ],
         "antworten": [
-          "Paolo Banchero",
-          "Tristan da Silva",
-          "Franz Wagner"
+          "Dylan Harper",
+          "Cooper Flagg",
+          "Ace Bailey"
         ],
-        "richtig": 2,
-        "erklaerung": "Franz Wagner ist einer der besten deutschen Spieler und ein Star der Orlando Magic."
-      },
-      {
-        "liga": "NBA",
-        "hinweise": [
-          "Er kommt aus Frankreich.",
-          "Er ist über 2,20 Meter groß und blockt sehr viele Würfe.",
-          "2023 wurde er im Draft als Erster von den San Antonio Spurs ausgewählt."
-        ],
-        "antworten": [
-          "Victor Wembanyama",
-          "Rudy Gobert",
-          "Chet Holmgren"
-        ],
-        "richtig": 0,
-        "erklaerung": "Victor Wembanyama ist der Superstar der San Antonio Spurs."
+        "richtig": 1,
+        "erklaerung": "Cooper Flagg ist der junge Star der Dallas Mavericks."
       },
       {
         "liga": "NBA-Legende",
         "hinweise": [
-          "Er trug die Nummern 8 und 24.",
-          "Er spielte 20 Jahre lang nur für ein einziges Team.",
-          "2006 machte er 81 Punkte in einem Spiel."
+          "Er stammt aus dem kleinen Ort French Lick in Indiana.",
+          "Er wurde dreimal hintereinander zum wertvollsten Spieler (MVP) gewählt.",
+          "Er trug die Nummer 33 bei den Boston Celtics und hatte den Spitznamen „Larry Legend“."
         ],
         "antworten": [
-          "Dwyane Wade",
-          "Kobe Bryant",
-          "Tracy McGrady"
-        ],
-        "richtig": 1,
-        "erklaerung": "Kobe Bryant spielte seine ganze Karriere für die Los Angeles Lakers und gewann fünf Titel."
-      },
-      {
-        "liga": "NBA",
-        "hinweise": [
-          "Er kommt aus Ljubljana in Slowenien.",
-          "Als Teenager gewann er mit Real Madrid die Euroleague.",
-          "Heute spielt er für die Los Angeles Lakers."
-        ],
-        "antworten": [
-          "Goran Dragić",
-          "Nikola Jokić",
-          "Luka Dončić"
+          "Kevin McHale",
+          "Dominique Wilkins",
+          "Larry Bird"
         ],
         "richtig": 2,
-        "erklaerung": "Luka Dončić ist einer der besten Punktesammler der NBA."
-      },
-      {
-        "liga": "NBA-Legende",
-        "hinweise": [
-          "Er war 2,06 Meter groß und trotzdem Aufbauspieler.",
-          "In den 1980er-Jahren gewann er mit den Lakers fünf Titel.",
-          "1992 gehörte er zum Dream Team bei Olympia."
-        ],
-        "antworten": [
-          "Magic Johnson",
-          "Larry Bird",
-          "Isiah Thomas"
-        ],
-        "richtig": 0,
-        "erklaerung": "Magic Johnson war für seine Zauberpässe berühmt."
-      },
-      {
-        "liga": "NBA",
-        "hinweise": [
-          "Er kommt aus Kanada.",
-          "Seine erste NBA-Saison spielte er bei den Los Angeles Clippers.",
-          "2025 wurde er MVP und Meister mit Oklahoma City."
-        ],
-        "antworten": [
-          "Jamal Murray",
-          "Shai Gilgeous-Alexander",
-          "Tyrese Maxey"
-        ],
-        "richtig": 1,
-        "erklaerung": "Shai Gilgeous-Alexander ist der Anführer des Oklahoma City Thunder."
+        "erklaerung": "Larry Bird gewann mit Boston drei Meistertitel."
       },
       {
         "liga": "Deutschland",
         "hinweise": [
-          "Er wurde in den USA geboren, wuchs aber in Deutschland auf.",
-          "Als Jugendlicher spielte er in Quakenbrück.",
-          "2025 wurde er mit Oklahoma City NBA-Meister."
+          "Er wurde in Salzgitter geboren.",
+          "Bevor er in die NBA ging, wurde er mit Bamberg deutscher Meister.",
+          "Er ist Center und wurde 2023 mit Deutschland Weltmeister."
         ],
         "antworten": [
           "Daniel Theis",
-          "Johannes Thiemann",
-          "Isaiah Hartenstein"
+          "Johannes Voigtmann",
+          "Johannes Thiemann"
         ],
-        "richtig": 2,
-        "erklaerung": "Isaiah Hartenstein ist Center beim Oklahoma City Thunder und holt viele Rebounds."
+        "richtig": 0,
+        "erklaerung": "Daniel Theis spielte unter anderem für die Boston Celtics."
       },
       {
-        "liga": "BBL-Legende",
+        "liga": "NBA-Legende",
         "hinweise": [
-          "Er kommt aus Serbien.",
-          "1993 führte er Deutschland als Trainer zum EM-Titel.",
-          "Mit ALBA Berlin gewann er als Trainer mehrere Meistertitel."
+          "Er stammt von den Amerikanischen Jungferninseln und war als Kind Schwimmer.",
+          "Sein Spitzname ist „The Big Fundamental“.",
+          "Er gewann fünf Titel mit den San Antonio Spurs und trug die Nummer 21."
         ],
         "antworten": [
-          "Dirk Bauermann",
-          "Svetislav Pešić",
-          "Aito García Reneses"
+          "David Robinson",
+          "Tim Duncan",
+          "Kevin Garnett"
         ],
         "richtig": 1,
-        "erklaerung": "Svetislav Pešić ist einer der erfolgreichsten Trainer im deutschen Basketball."
+        "erklaerung": "Tim Duncan spielte seine ganze Karriere lang für San Antonio."
+      },
+      {
+        "liga": "NBA",
+        "hinweise": [
+          "Er spielte ein Jahr am College für Duke.",
+          "Er gewann mit den USA 2021 und 2024 Olympia-Gold.",
+          "Er trägt die Nummer 0 und wurde 2024 mit den Boston Celtics Meister."
+        ],
+        "antworten": [
+          "Jaylen Brown",
+          "Paul George",
+          "Jayson Tatum"
+        ],
+        "richtig": 2,
+        "erklaerung": "Jayson Tatum ist der große Star der Boston Celtics."
+      },
+      {
+        "liga": "Deutschland",
+        "hinweise": [
+          "Er spielte am College für Colorado.",
+          "Sein älterer Bruder Oscar spielte auch schon für ALBA Berlin.",
+          "Er ist in München geboren, spielt für Orlando und traf neulich 7 von 7 Dreiern."
+        ],
+        "antworten": [
+          "Tristan da Silva",
+          "Ariel Hukporti",
+          "Franz Wagner"
+        ],
+        "richtig": 0,
+        "erklaerung": "Tristan da Silva stellte mit 7 von 7 Dreiern einen Rekord der Orlando Magic auf."
+      },
+      {
+        "liga": "Europa-Legende",
+        "hinweise": [
+          "Er gewann mit Jugoslawien 1998 und 2002 die Weltmeisterschaft.",
+          "Er wurde mit Panathinaikos Athen Euroleague-Sieger.",
+          "Später gewann er die Euroleague auch mit dem FC Barcelona."
+        ],
+        "antworten": [
+          "Vlade Divac",
+          "Predrag Danilović",
+          "Dejan Bodiroga"
+        ],
+        "richtig": 2,
+        "erklaerung": "Dejan Bodiroga gilt als einer der besten europäischen Spieler aller Zeiten."
+      },
+      {
+        "liga": "Deutschland",
+        "hinweise": [
+          "Er spielte am College für Michigan und erreichte 2018 das Finale.",
+          "Er wurde 2018 von den Los Angeles Lakers gedraftet.",
+          "Er ist Center aus Berlin und der ältere Bruder von Franz Wagner."
+        ],
+        "antworten": [
+          "Moritz Wagner",
+          "Isaiah Hartenstein",
+          "Johannes Voigtmann"
+        ],
+        "richtig": 0,
+        "erklaerung": "Moritz Wagner wurde bei ALBA Berlin ausgebildet."
       }
     ]
   },
   "werGestellt": [
+    "Cooper Flagg",
+    "Larry Bird",
+    "Daniel Theis",
+    "Tim Duncan",
+    "Jayson Tatum",
+    "Tristan da Silva",
+    "Dejan Bodiroga",
+    "Moritz Wagner",
     "Franz Wagner",
     "Victor Wembanyama",
     "Kobe Bryant",
@@ -402,17 +410,113 @@
     "Henrik Rödl",
     "Allen Iverson",
     "Jalen Brunson",
-    "Pau Gasol",
-    "Anthony Davis",
-    "Kyrie Irving",
-    "Hakeem Olajuwon",
-    "Detlef Schrempf",
-    "Jamal Murray",
-    "Kevin Durant",
-    "Dražen Petrović",
-    "Andreas Obst"
+    "Pau Gasol"
   ],
   "news": [
+    {
+      "id": "2026-12-05-hawks-schlagen-sixers",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "pokal",
+      "datum": "2026-12-05",
+      "tags": [],
+      "titel": "18 Punkte im letzten Viertel: Atlanta schlägt Philadelphia",
+      "teaser": "Aaron Wiggins hatte nach drei Vierteln noch keinen Punkt. Dann traf er fast alles. Die Hawks stehen im Halbfinale des NBA Cups in Las Vegas.",
+      "text": [
+        "Im Viertelfinale des NBA Cups empfingen die Atlanta Hawks die Philadelphia 76ers. Die Sixers waren als bestes Team des Ostens angereist. Nach drei Vierteln führten sie 82:77.",
+        "Dann kam die große Zeit von Aaron Wiggins. In den ersten drei Vierteln hatte er keinen einzigen Punkt gemacht. Im Schlussviertel traf er Korbleger, Sprungwürfe und zwei Dreier kurz hintereinander. Am Ende hatte er 18 Punkte – alle im letzten Viertel.",
+        "Atlanta gewann das Schlussviertel 30:16 und das Spiel 107:98. Jalen Johnson war mit 23 Punkten bester Werfer und traf in den letzten Sekunden seine Freiwürfe. Dyson Daniels holte 17 Punkte und 10 Rebounds.",
+        "Bei Philadelphia war LeBron James mit 28 Punkten der Topscorer. Er traf 5 von 7 Dreiern. Joel Embiid kam auf 24 Punkte und 9 Assists. Tyrese Maxey hatte einen schweren Abend: Er traf nur 5 von 21 Würfen. Im Halbfinale in Las Vegas trifft Atlanta auf den Sieger aus Detroit gegen Boston."
+      ],
+      "fakten": [
+        "Endstand: Hawks 107, 76ers 98",
+        "Aaron Wiggins: 18 Punkte – alle im 4. Viertel",
+        "Jalen Johnson: 23 Punkte, 9 Rebounds, 6 Assists",
+        "Nickeil Alexander-Walker: 21 Punkte",
+        "LeBron James (PHI): 28 Punkte, 5 von 7 Dreiern",
+        "Joel Embiid (PHI): 24 Punkte, 9 Assists"
+      ],
+      "quellen": [
+        "ESPN",
+        "NBA.com"
+      ],
+      "teams": [
+        "ATL",
+        "PHI",
+        "DET",
+        "BOS"
+      ],
+      "spieler": [
+        "Aaron Wiggins",
+        "Jalen Johnson",
+        "Nickeil Alexander-Walker",
+        "Dyson Daniels",
+        "Onyeka Okongwu",
+        "Zuby Ejiofor",
+        "Kingston Flemings",
+        "Corey Kispert",
+        "LeBron James",
+        "Joel Embiid",
+        "Tyrese Maxey",
+        "VJ Edgecombe"
+      ]
+    },
+    {
+      "id": "2026-12-05-dubai-gewinnt-in-kaunas",
+      "liga": "EL",
+      "lang": "en",
+      "motiv": "korb",
+      "datum": "2026-12-05",
+      "tags": [],
+      "titel": "Big away win: Dubai beats Zalgiris in Kaunas",
+      "teaser": "Dubai won 109:90 in front of almost 15,000 fans in Kaunas. Olympiacos is still number one, and Isaac Bonga helped Panathinaikos win in Istanbul.",
+      "text": [
+        "Zalgiris Kaunas has very loud fans. On Friday almost 15,000 people were in the arena. But Dubai Basketball was not afraid. Dubai scored 31 points in the first quarter. At halftime it was 57:32 for Dubai.",
+        "Zalgiris came back a little in the second half, but Dubai won 109:90. Tornike Shengelia scored 18 points for Dubai. Carsen Edwards scored 22 points for Zalgiris.",
+        "Olympiacos beat ASVEL 97:81. In the third quarter Olympiacos scored 35 points. Evan Fournier had 18 points and 9 assists. Olympiacos is still first in the table with 12 wins.",
+        "Panathinaikos won 84:72 at Besiktas in Istanbul. Sylvain Francisco scored 21 points. The German player Isaac Bonga had 14 points and 6 rebounds. FC Bayern plays next Thursday in Milan."
+      ],
+      "fakten": [
+        "Final score: Zalgiris 90, Dubai 109",
+        "Olympiacos 97, ASVEL 81 – 35 points in the 3rd quarter",
+        "Besiktas 72, Panathinaikos 84",
+        "Isaac Bonga (Panathinaikos): 14 points, 6 rebounds",
+        "Olympiacos: 12 wins, 3 losses – first place"
+      ],
+      "vokabeln": [
+        {
+          "en": "away win",
+          "de": "Auswärtssieg"
+        },
+        {
+          "en": "to be afraid",
+          "de": "Angst haben"
+        },
+        {
+          "en": "halftime",
+          "de": "Halbzeit"
+        },
+        {
+          "en": "table",
+          "de": "Tabelle"
+        }
+      ],
+      "quellen": [
+        "Euroleague",
+        "ESPN"
+      ],
+      "teams": [
+        "DUB",
+        "ZAL",
+        "OLY",
+        "ASV",
+        "PAO",
+        "BES",
+        "FCB",
+        "EA7"
+      ],
+      "spieler": []
+    },
     {
       "id": "2026-12-04-blazers-schlagen-jazz",
       "liga": "NBA",
@@ -710,47 +814,6 @@
       "spieler": []
     },
     {
-      "id": "2026-12-03-hyland-siegwurf",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "wurf",
-      "datum": "2026-12-03",
-      "tags": [],
-      "titel": "Bones Hyland trifft 0,6 Sekunden vor Schluss",
-      "teaser": "Minnesota gewann bei den Clippers 124:122. Den Siegwurf machte Bones Hyland, als fast keine Zeit mehr auf der Uhr war. Er kam von der Bank und machte 32 Punkte.",
-      "text": [
-        "Das letzte Spiel der Nacht war das spannendste. Die Minnesota Timberwolves gewannen in Los Angeles bei den Clippers mit 124:122.",
-        "Bones Hyland kam von der Bank und hatte einen tollen Abend. Er traf 8 von 11 Dreiern und machte 32 Punkte. Gut eine Minute vor Schluss glich er mit einem Dreier zum 117:117 aus. Kurz danach traf er von weit hinter der Dreierlinie zum 120:117.",
-        "Die Clippers gaben nicht auf. Brook Lopez traf 20 Sekunden vor Schluss einen Dreier zum 122:122. Dann hatte Minnesota den letzten Angriff. Hyland drehte sich und warf aus der Mitteldistanz – der Ball ging rein. Nur noch 0,6 Sekunden waren übrig. Das reichte den Clippers nicht mehr.",
-        "Der junge Franzose Joan Beringer holte für Minnesota 21 Punkte und 12 Rebounds. Bei den Clippers war der Neuling Keaton Wagler mit 29 Punkten bester Werfer. Minnesota hat jetzt 17 Siege und 6 Niederlagen und steht im Westen auf Platz 4."
-      ],
-      "fakten": [
-        "Endstand: Clippers 122, Timberwolves 124",
-        "Bones Hyland: 32 Punkte, 8 von 11 Dreiern, Siegwurf",
-        "Joan Beringer: 21 Punkte, 12 Rebounds",
-        "Keaton Wagler (LAC): 29 Punkte",
-        "Derrick Jones Jr. (LAC): 27 Punkte",
-        "Brook Lopez (LAC): 26 Punkte, 11 Rebounds"
-      ],
-      "quellen": [
-        "ESPN"
-      ],
-      "teams": [
-        "MIN",
-        "LAC"
-      ],
-      "spieler": [
-        "Bones Hyland",
-        "Joan Beringer",
-        "Jonathan Kuminga",
-        "Jaden McDaniels",
-        "Keaton Wagler",
-        "Derrick Jones Jr.",
-        "Brook Lopez",
-        "Darius Garland"
-      ]
-    },
-    {
       "id": "2026-12-03-da-silva-sieben-dreier",
       "liga": "NBA",
       "lang": "de",
@@ -876,155 +939,95 @@
         "Saddiq Bey",
         "Jeremiah Fears"
       ]
-    },
-    {
-      "id": "2026-12-03-nba-cup-viertelfinale",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "pokal",
-      "datum": "2026-12-03",
-      "tags": [],
-      "titel": "NBA Cup: Diese acht Teams kämpfen ums Halbfinale",
-      "teaser": "Am Wochenende steigen die Viertelfinals im NBA Cup. Philadelphia und San Antonio haben sich mit Siegen warmgespielt – alle vier Spiele laufen auf Prime Video.",
-      "text": [
-        "Im NBA Cup geht es jetzt um alles: Im Viertelfinale gibt es nur ein Spiel. Wer verliert, ist raus. Die Sieger erreichen das Halbfinale.",
-        "In der Nacht auf Samstag spielen Atlanta gegen Philadelphia und Dallas gegen San Antonio. In der Nacht auf Sonntag treffen Detroit und Boston sowie Portland und Memphis aufeinander.",
-        "Die 76ers sind gut in Form. Gegen Denver fehlten LeBron James, Joel Embiid und Jaylen Brown – trotzdem gewann Philadelphia 119:103. Tyrese Maxey und VJ Edgecombe machten je 26 Punkte. Philadelphia ist Erster im Osten.",
-        "Auch die Spurs gewannen: 120:109 gegen Toronto. Victor Wembanyama machte 34 Punkte, Dylan Harper 31. Dieses Spiel war extra vorgezogen worden, weil San Antonio am Freitag im Cup ran muss. Atlanta und Dallas verloren dagegen ihre letzten Spiele."
-      ],
-      "fakten": [
-        "Sa., 01:00 Uhr: Atlanta – Philadelphia",
-        "Sa., 03:30 Uhr: Dallas – San Antonio",
-        "So., 01:30 Uhr: Detroit – Boston",
-        "So., 04:00 Uhr: Portland – Memphis",
-        "Alle vier Spiele auf Prime Video"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "ATL",
-        "PHI",
-        "DAL",
-        "SAS",
-        "DET",
-        "BOS",
-        "POR",
-        "MEM",
-        "TOR",
-        "DEN"
-      ],
-      "spieler": [
-        "Tyrese Maxey",
-        "VJ Edgecombe",
-        "Victor Wembanyama",
-        "Dylan Harper",
-        "Nikola Jokić",
-        "Jamal Murray",
-        "LeBron James",
-        "Joel Embiid",
-        "Jaylen Brown"
-      ]
-    },
-    {
-      "id": "2026-12-02-klay-fast-bei-ray-allen",
-      "liga": "NBA",
-      "lang": "en",
-      "motiv": "dreier",
-      "datum": "2026-12-02",
-      "tags": [],
-      "titel": "Seven threes: Klay Thompson is close to Ray Allen",
-      "teaser": "Klay Thompson made seven 3-pointers. Miami beat Atlanta 105:100. Giannis Antetokounmpo also scored 27 points.",
-      "text": [
-        "Klay Thompson was on fire in Miami. He made seven 3-pointers and scored 27 points. The Heat beat the Atlanta Hawks 105:100.",
-        "Klay now has 2,972 threes in his career. He needs only one more to tie Ray Allen. Then they share third place on the all-time list. Only Stephen Curry and James Harden have more.",
-        "Giannis Antetokounmpo also scored 27 points. With 54 seconds left, he scored the basket that broke the tie. The Hawks had won six games in a row. Now their streak is over. Jalen Johnson scored 29 points for Atlanta."
-      ],
-      "fakten": [
-        "Final score: Heat 105, Hawks 100",
-        "Klay Thompson: 27 points, 7 threes",
-        "Giannis Antetokounmpo: 27 points, 9 rebounds",
-        "Jalen Johnson (ATL): 29 points",
-        "Klay's career threes: 2,972"
-      ],
-      "vokabeln": [
-        {
-          "en": "to be on fire",
-          "de": "einen Lauf haben, alles treffen"
-        },
-        {
-          "en": "career",
-          "de": "Laufbahn, Karriere"
-        },
-        {
-          "en": "to tie",
-          "de": "gleichziehen; auch: ausgleichen"
-        },
-        {
-          "en": "all-time list",
-          "de": "ewige Bestenliste"
-        },
-        {
-          "en": "streak",
-          "de": "Serie"
-        }
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "MIA",
-        "ATL"
-      ],
-      "spieler": [
-        "Klay Thompson",
-        "Giannis Antetokounmpo",
-        "Davion Mitchell",
-        "Pelle Larsson",
-        "Bam Adebayo",
-        "Jalen Johnson",
-        "Nickeil Alexander-Walker",
-        "Luguentz Dort",
-        "Onyeka Okongwu"
-      ]
-    },
-    {
-      "id": "2026-12-01-dbb-polen-knapp",
-      "liga": "DBB",
-      "lang": "de",
-      "motiv": "flagge",
-      "datum": "2026-12-01",
-      "tags": [],
-      "titel": "Fast noch gedreht: Deutschland verliert 92:94 gegen Polen",
-      "teaser": "In Frankfurt lagen die deutschen Basketballer zur Pause 19 Punkte hinten. Dann kamen sie zurück – aber am Ende fehlten zwei Punkte.",
-      "text": [
-        "Das letzte Länderspiel des Jahres war ein echter Krimi. Vor 5.087 Fans in Frankfurt verlor Deutschland gegen Polen knapp mit 92:94.",
-        "Die erste Halbzeit gehörte den Polen. Vor allem Jerrick Harding war kaum zu stoppen: Er hatte schon zur Pause 33 Punkte. Deutschland lag 32:51 zurück.",
-        "Nach der Pause kämpfte sich das deutsche Team heran. Das dritte Viertel gewann es 33:19. 30 Sekunden vor dem Ende traf Jack Kayil einen Dreier zum 92:94. Doch der letzte deutsche Wurf ging daneben.",
-        "Bester deutscher Werfer war Oscar da Silva mit 18 Punkten. Kay Bruhnke machte 14 Punkte. Schlimm ist die Niederlage nicht: Das WM-Ticket für 2027 hat Deutschland schon sicher. Weiter geht es erst im Februar."
-      ],
-      "fakten": [
-        "Endstand: Deutschland 92, Polen 94",
-        "Halbzeit: 32:51",
-        "Oscar da Silva: 18 Punkte",
-        "Kay Bruhnke: 14 Punkte, Jack Kayil: 12 Punkte",
-        "Zuschauer: 5.087",
-        "Nächstes Spiel: 25. Februar in den Niederlanden"
-      ],
-      "quellen": [
-        "DBB",
-        "Sportschau"
-      ],
-      "teams": [
-        "GER",
-        "POL"
-      ],
-      "spieler": []
     }
   ],
   "ergebnisse": [
+    {
+      "liga": "NBA",
+      "datum": "2026-12-04",
+      "runde": "NBA Cup · Viertelfinale",
+      "heim": "ATL",
+      "gast": "PHI",
+      "heimPkt": 107,
+      "gastPkt": 98,
+      "bericht": {
+        "text": [
+          "Philadelphia führte nach drei Vierteln 82:77. Dann drehte Atlanta auf und gewann das Schlussviertel 30:16.",
+          "Aaron Wiggins machte alle seine 18 Punkte im letzten Viertel, darunter zwei Dreier hintereinander. Die Hawks stehen damit im Halbfinale des NBA Cups in Las Vegas."
+        ],
+        "highlights": [
+          "Aaron Wiggins: 18 Punkte, alle im 4. Viertel",
+          "Jalen Johnson: 23 Punkte, 9 Rebounds",
+          "LeBron James (PHI): 28 Punkte, 5 von 7 Dreiern",
+          "Joel Embiid (PHI): 24 Punkte, 9 Assists"
+        ]
+      },
+      "newsId": "2026-12-05-hawks-schlagen-sixers"
+    },
+    {
+      "liga": "EL",
+      "datum": "2026-12-04",
+      "runde": "Euroleague · 15. Runde",
+      "heim": "OLY",
+      "gast": "ASV",
+      "heimPkt": 97,
+      "gastPkt": 81,
+      "bericht": {
+        "text": [
+          "Zur Pause stand es 43:36 für Olympiacos. Im dritten Viertel machte Olympiacos 35 Punkte und zog davon.",
+          "Evan Fournier war mit 18 Punkten und 9 Assists der beste Mann. Olympiacos bleibt Tabellenführer."
+        ],
+        "highlights": [
+          "Evan Fournier: 18 Punkte, 9 Assists",
+          "3. Viertel: 35:16 für Olympiacos",
+          "Hugo Besson (ASV): 22 Punkte"
+        ]
+      },
+      "newsId": "2026-12-05-dubai-gewinnt-in-kaunas"
+    },
+    {
+      "liga": "EL",
+      "datum": "2026-12-04",
+      "runde": "Euroleague · 15. Runde",
+      "heim": "ZAL",
+      "gast": "DUB",
+      "heimPkt": 90,
+      "gastPkt": 109,
+      "bericht": {
+        "text": [
+          "Vor fast 15.000 Fans in Kaunas legte Dubai los wie die Feuerwehr: 31 Punkte im ersten Viertel. Zur Pause führte Dubai 57:32.",
+          "Zalgiris kam nach der Pause etwas heran, aber Dubai gewann klar mit 109:90."
+        ],
+        "highlights": [
+          "Tornike Shengelia: 18 Punkte, 7 Rebounds",
+          "Carsen Edwards (ZAL): 22 Punkte",
+          "Jonas Valančiūnas (ZAL): 18 Punkte",
+          "Halbzeit: 57:32 für Dubai"
+        ]
+      },
+      "newsId": "2026-12-05-dubai-gewinnt-in-kaunas"
+    },
+    {
+      "liga": "EL",
+      "datum": "2026-12-04",
+      "runde": "Euroleague · 15. Runde",
+      "heim": "BES",
+      "gast": "PAO",
+      "heimPkt": 72,
+      "gastPkt": 84,
+      "bericht": {
+        "text": [
+          "Panathinaikos gewann in Istanbul 84:72. Nach dem dritten Viertel führten die Griechen schon mit sechs Punkten und machten im Schlussviertel alles klar.",
+          "Der deutsche Nationalspieler Isaac Bonga kam auf 14 Punkte und 6 Rebounds."
+        ],
+        "highlights": [
+          "Sylvain Francisco: 21 Punkte",
+          "Kendrick Nunn: 18 Punkte",
+          "Isaac Bonga: 14 Punkte, 6 Rebounds"
+        ]
+      },
+      "newsId": "2026-12-05-dubai-gewinnt-in-kaunas"
+    },
     {
       "liga": "BBL",
       "datum": "2026-12-03",
@@ -1493,180 +1496,6 @@
       "newsId": "2026-12-03-hyland-siegwurf"
     },
     {
-      "liga": "NBA",
-      "datum": "2026-12-01",
-      "runde": "Regular Season",
-      "heim": "CLE",
-      "gast": "IND",
-      "heimPkt": 107,
-      "gastPkt": 124,
-      "bericht": {
-        "text": [
-          "Cleveland führte nach dem ersten Viertel 31:20. Danach wurde Indiana immer besser.",
-          "Im letzten Viertel gewannen die Pacers 31:16. Pascal Siakam traf 17 von 23 Würfen. Tyrese Haliburton spielte zum ersten Mal seit Oktober wieder mit."
-        ],
-        "highlights": [
-          "Pascal Siakam: 38 Punkte (Saisonbestwert)",
-          "Tyrese Haliburton: 12 Punkte, 6 Assists",
-          "Donovan Mitchell (CLE): 27 Punkte",
-          "Letztes Viertel: 31:16 für Indiana"
-        ]
-      },
-      "newsId": "2026-12-02-siakam-38-cleveland"
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-01",
-      "runde": "Regular Season",
-      "heim": "PHI",
-      "gast": "MEM",
-      "heimPkt": 103,
-      "gastPkt": 97,
-      "bericht": {
-        "text": [
-          "Memphis führte lange. Am Ende gewann Philadelphia die letzten Punkte 15:2.",
-          "Beim 97:97 klaute Tyrese Maxey den Ball und traf zum 99:97. LeBron James machte danach alles klar."
-        ],
-        "highlights": [
-          "Tyrese Maxey: 29 Punkte",
-          "LeBron James: 20 Punkte, 7 Rebounds, 7 Assists",
-          "Joel Embiid: 14 Punkte, 11 Rebounds",
-          "Cedric Coward (MEM): 24 Punkte"
-        ]
-      },
-      "newsId": "2026-12-02-sixers-maxey-lebron"
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-01",
-      "runde": "Regular Season",
-      "heim": "MIA",
-      "gast": "ATL",
-      "heimPkt": 105,
-      "gastPkt": 100,
-      "bericht": {
-        "text": [
-          "Miami startete mit einem 12:0-Lauf. Atlanta glich zur Pause 55:55 aus.",
-          "54 Sekunden vor Schluss brachte Giannis Antetokounmpo die Heat in Führung. Klay Thompson machte mit zwei Freiwürfen alles klar."
-        ],
-        "highlights": [
-          "Klay Thompson: 27 Punkte, 7 Dreier",
-          "Giannis Antetokounmpo: 27 Punkte, 9 Rebounds",
-          "Jalen Johnson (ATL): 29 Punkte",
-          "Atlantas Serie von 6 Siegen ist vorbei"
-        ]
-      },
-      "newsId": "2026-12-02-klay-fast-bei-ray-allen"
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-01",
-      "runde": "Regular Season",
-      "heim": "CHI",
-      "gast": "NYK",
-      "heimPkt": 123,
-      "gastPkt": 117,
-      "bericht": {
-        "text": [
-          "New York führte im dritten Viertel schon 88:71. Dann holte Chicago mit einem 18:2-Lauf fast alles auf.",
-          "Sechs Minuten vor Schluss gingen die Bulls in Führung. Matas Buzelis traf 66 Sekunden vor dem Ende einen Dreier mit ablaufender Wurfuhr."
-        ],
-        "highlights": [
-          "Matas Buzelis: 26 Punkte",
-          "Jalen Smith: 26 Punkte (Karrierebestwert eingestellt)",
-          "Jalen Brunson (NYK): 27 Punkte",
-          "Karl-Anthony Towns: 20. Double-Double in Folge"
-        ]
-      },
-      "newsId": "2026-12-02-bulls-drehen-knicks"
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-01",
-      "runde": "Regular Season",
-      "heim": "HOU",
-      "gast": "TOR",
-      "heimPkt": 119,
-      "gastPkt": 114,
-      "bericht": {
-        "text": [
-          "Houston führte fast das ganze Spiel. Toronto kam im letzten Viertel bis auf zwei Punkte heran.",
-          "Ein Dreier von Reed Sheppard zum 112:104 entschied das Spiel. Für die Rockets war es der fünfte Sieg in Folge."
-        ],
-        "highlights": [
-          "Scottie Barnes (TOR): 39 Punkte",
-          "Kevin Durant: 23 Punkte, 9 Assists",
-          "Alperen Sengun: 19 Punkte, 10 Rebounds",
-          "Houston: 5 Siege in Folge"
-        ]
-      },
-      "newsId": "2026-12-02-barnes-39-rockets"
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-01",
-      "runde": "Regular Season",
-      "heim": "PHX",
-      "gast": "LAC",
-      "heimPkt": 94,
-      "gastPkt": 104,
-      "bericht": {
-        "text": [
-          "Die Clippers hatten vorher alle 10 Auswärtsspiele verloren. In Phoenix führten sie lange, aber die Suns glichen zum 90:90 aus.",
-          "Dann traf Darius Garland zwei Dreier hintereinander. Die Clippers gewannen die letzten Minuten 12:2."
-        ],
-        "highlights": [
-          "Darius Garland: 28 Punkte, 5 Dreier",
-          "Brandon Ingram: 18 Punkte, 9 Assists",
-          "Dillon Brooks (PHX): 25 Punkte",
-          "Erster Auswärtssieg der Clippers in dieser Saison"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-01",
-      "runde": "Regular Season",
-      "heim": "GSW",
-      "gast": "UTA",
-      "heimPkt": 110,
-      "gastPkt": 114,
-      "bericht": {
-        "text": [
-          "Golden State führte schon mit 21 Punkten und zur Pause 60:47. Utah kam im dritten Viertel mit einem 15:3-Lauf zurück, vor dem Schlussviertel stand es 74:74.",
-          "Im letzten Viertel zogen die Jazz mit einem 11:2-Lauf davon. Darryn Peterson traf ein Vier-Punkte-Spiel zur 10-Punkte-Führung. Die Serie von neun Heimsiegen der Warriors ist vorbei."
-        ],
-        "highlights": [
-          "Ace Bailey: 26 Punkte (Saisonbestwert)",
-          "Darryn Peterson: 19 Punkte",
-          "Yaxel Lendeborg (GSW): 22 Punkte, 8 Rebounds",
-          "Utahs erster Sieg in Golden States Halle seit Januar 2020"
-        ]
-      },
-      "newsId": "2026-12-02-jazz-drehen-warriors"
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-01",
-      "runde": "Regular Season",
-      "heim": "POR",
-      "gast": "MIN",
-      "heimPkt": 104,
-      "gastPkt": 113,
-      "bericht": {
-        "text": [
-          "Zur Pause stand es 59:59. Kurz vor Ende des dritten Viertels traf Terrence Shannon Jr. zum 84:82 – danach lag Minnesota immer vorne.",
-          "Die Timberwolves trafen 15 von 33 Dreiern, Portland nur 8 von 38. Minnesota hat fünf der letzten sechs Spiele gewonnen."
-        ],
-        "highlights": [
-          "Jonathan Kuminga: 20 Punkte, 3 Steals",
-          "Rudy Gobert: 13 Punkte, 12 Rebounds",
-          "Toumani Camara (POR): 26 Punkte, 6 Dreier",
-          "Deni Avdija (POR): 20 Punkte, 15 Rebounds"
-        ]
-      }
-    },
-    {
       "liga": "DBB",
       "datum": "2026-11-30",
       "runde": "WM-Quali · Gruppe K",
@@ -1712,35 +1541,6 @@
   ],
   "spielplan": [
     {
-      "liga": "EL",
-      "zeit": "2026-12-04T18:00:00+01:00",
-      "heim": "BES",
-      "gast": "PAO",
-      "info": "15. Runde"
-    },
-    {
-      "liga": "EL",
-      "zeit": "2026-12-04T19:00:00+01:00",
-      "heim": "ZAL",
-      "gast": "DUB",
-      "info": "15. Runde"
-    },
-    {
-      "liga": "EL",
-      "zeit": "2026-12-04T20:15:00+01:00",
-      "heim": "OLY",
-      "gast": "ASV",
-      "info": "15. Runde"
-    },
-    {
-      "liga": "NBA",
-      "zeit": "2026-12-05T01:00:00+01:00",
-      "heim": "ATL",
-      "gast": "PHI",
-      "info": "NBA Cup · Viertelfinale",
-      "tv": "PRIME"
-    },
-    {
       "liga": "NBA",
       "zeit": "2026-12-05T03:30:00+01:00",
       "heim": "DAL",
@@ -1774,7 +1574,7 @@
       "zeit": "2026-12-06T01:30:00+01:00",
       "heim": "DET",
       "gast": "BOS",
-      "info": "NBA Cup · Viertelfinale",
+      "info": "NBA Cup · Viertelfinale · Sieger gegen Atlanta",
       "tv": "PRIME"
     },
     {
@@ -2065,12 +1865,40 @@
       "zeit": "2026-12-11T04:30:00+01:00",
       "heim": "LAC",
       "gast": "HOU"
+    },
+    {
+      "liga": "EL",
+      "zeit": "2026-12-11T17:00:00+01:00",
+      "heim": "DUB",
+      "gast": "BES",
+      "info": "16. Runde"
+    },
+    {
+      "liga": "EL",
+      "zeit": "2026-12-11T20:15:00+01:00",
+      "heim": "PAO",
+      "gast": "OLY",
+      "info": "16. Runde"
+    },
+    {
+      "liga": "EL",
+      "zeit": "2026-12-11T20:30:00+01:00",
+      "heim": "VIR",
+      "gast": "MTA",
+      "info": "16. Runde"
+    },
+    {
+      "liga": "EL",
+      "zeit": "2026-12-11T20:45:00+01:00",
+      "heim": "PAR",
+      "gast": "BAR",
+      "info": "16. Runde"
     }
   ],
   "tabellen": {
     "nbaWest": {
       "name": "NBA West",
-      "stand": "Stand: 04.12., 16:15 Uhr · nach allen Spielen vom 03.12. (US-Zeit)",
+      "stand": "Stand: 05.12., 06:30 Uhr · nach allen beendeten Spielen vom 04.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2166,7 +1994,7 @@
     },
     "nbaOst": {
       "name": "NBA Ost",
-      "stand": "Stand: 04.12., 16:15 Uhr · nach allen Spielen vom 03.12. (US-Zeit)",
+      "stand": "Stand: 05.12., 06:30 Uhr · nach allen beendeten Spielen vom 04.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2186,7 +2014,7 @@
         {
           "team": "PHI",
           "s": 18,
-          "n": 5
+          "n": 6
         },
         {
           "team": "MIA",
@@ -2199,13 +2027,13 @@
           "n": 7
         },
         {
-          "team": "BOS",
+          "team": "ATL",
           "s": 14,
           "n": 8
         },
         {
-          "team": "ATL",
-          "s": 13,
+          "team": "BOS",
+          "s": 14,
           "n": 8
         },
         {
@@ -2379,7 +2207,7 @@
     },
     "euroleague": {
       "name": "Euroleague",
-      "stand": "Stand: nach den Spielen vom 03.12. · heute endet die 15. Runde",
+      "stand": "Stand: nach der 15. Runde (04.12.) · weiter am 10.12.",
       "zonen": [
         {
           "von": 1,
@@ -2398,17 +2226,17 @@
       "zeilen": [
         {
           "team": "OLY",
-          "s": 11,
+          "s": 12,
           "n": 3
         },
         {
-          "team": "VAL",
+          "team": "PAO",
           "s": 11,
           "n": 4
         },
         {
-          "team": "PAO",
-          "s": 10,
+          "team": "VAL",
+          "s": 11,
           "n": 4
         },
         {
@@ -2418,7 +2246,7 @@
         },
         {
           "team": "DUB",
-          "s": 9,
+          "s": 10,
           "n": 5
         },
         {
@@ -2437,11 +2265,6 @@
           "n": 6
         },
         {
-          "team": "ZAL",
-          "s": 8,
-          "n": 6
-        },
-        {
           "team": "CZV",
           "s": 8,
           "n": 7
@@ -2452,13 +2275,13 @@
           "n": 7
         },
         {
-          "team": "HTA",
-          "s": 7,
-          "n": 8
+          "team": "ZAL",
+          "s": 8,
+          "n": 7
         },
         {
-          "team": "BES",
-          "s": 6,
+          "team": "HTA",
+          "s": 7,
           "n": 8
         },
         {
@@ -2472,13 +2295,13 @@
           "n": 9
         },
         {
-          "team": "EA7",
-          "s": 5,
-          "n": 10
+          "team": "BES",
+          "s": 6,
+          "n": 9
         },
         {
-          "team": "ASV",
-          "s": 4,
+          "team": "EA7",
+          "s": 5,
           "n": 10
         },
         {
@@ -2488,6 +2311,11 @@
         },
         {
           "team": "MTA",
+          "s": 4,
+          "n": 11
+        },
+        {
+          "team": "ASV",
           "s": 4,
           "n": 11
         },
@@ -2889,7 +2717,7 @@
         "reb": 6.9,
         "ast": 6.8
       },
-      "notiz": "20 Punkte (9 von 12 Würfen), 7 Rebounds und 7 Assists beim 103:97 gegen Memphis. Philadelphia ist mit 17:5 Siegen das beste Team im Osten."
+      "notiz": "28 Punkte und 5 von 7 Dreiern im NBA-Cup-Viertelfinale – doch Philadelphia verlor 98:107 in Atlanta."
     },
     {
       "name": "Jalen Brunson",
@@ -2995,131 +2823,131 @@
   "quiz": [
     {
       "liga": "NBA",
-      "frage": "Klay Thompson hat Ray Allen überholt. Auf welchem Platz der ewigen Dreier-Bestenliste steht er jetzt?",
+      "frage": "Atlanta besiegte Philadelphia im Viertelfinale des NBA Cups. Wer machte alle seine 18 Punkte im letzten Viertel?",
       "antworten": [
-        "Platz 1",
-        "Platz 5",
-        "Platz 3",
-        "Platz 2"
-      ],
-      "richtig": 2,
-      "erklaerung": "Klay ist jetzt Dritter. Nur Stephen Curry und James Harden haben in der NBA mehr Dreier getroffen."
-    },
-    {
-      "liga": "BBL",
-      "frage": "Der FC Bayern verlor in der Euroleague 77:87 gegen Paris. Wer war mit 14 Punkten bester Münchner Werfer?",
-      "antworten": [
-        "Austin Wiley",
-        "Andreas Obst",
-        "Justinian Jessup",
-        "Miles Norris"
+        "Jalen Johnson",
+        "Aaron Wiggins",
+        "Dyson Daniels",
+        "Trae Young"
       ],
       "richtig": 1,
-      "erklaerung": "Andreas Obst machte 14 Punkte. Wiley und Jessup kamen auf je 12."
-    },
-    {
-      "liga": "NBA",
-      "art": "legacy",
-      "jahr": "1970er",
-      "frage": "Julius Erving war berühmt für seine spektakulären Dunks. Wie lautete sein Spitzname?",
-      "antworten": [
-        "The Mailman",
-        "Dr. J",
-        "Magic",
-        "The Answer"
-      ],
-      "richtig": 1,
-      "erklaerung": "Julius Erving hieß überall nur „Dr. J“. „The Mailman“ war Karl Malone, „Magic“ Earvin Johnson und „The Answer“ Allen Iverson."
+      "erklaerung": "Aaron Wiggins hatte nach drei Vierteln noch keinen Punkt. Im Schlussviertel traf er dann 18 Punkte."
     },
     {
       "liga": "BBL",
-      "art": "legacy",
-      "jahr": "1846",
-      "frage": "Wofür steht die Zahl in „Gießen 46ers“?",
-      "antworten": [
-        "Für das Gründungsjahr 1846 des Vereins MTV 1846 Gießen",
-        "Für 46 Meistertitel",
-        "Für die Rückennummer des ersten Stars",
-        "Für 46 Spieler im ersten Kader"
-      ],
-      "richtig": 0,
-      "erklaerung": "Der Basketball in Gießen kommt aus dem Turnverein MTV 1846 Gießen. Daher die 46 im Namen."
-    },
-    {
-      "liga": "NBA",
-      "frage": "Miami gewann 125:121 gegen Washington. Mit wie vielen Punkten lag Miami im dritten Viertel zurück?",
-      "antworten": [
-        "16",
-        "8",
-        "12",
-        "25"
-      ],
-      "richtig": 0,
-      "erklaerung": "Washington führte 67:51 – also 16 Punkte. Trotzdem holte Miami den Rückstand noch auf."
-    },
-    {
-      "liga": "BBL",
-      "frage": "Wie ging das Bundesliga-Spiel Frankfurt gegen Würzburg am Donnerstag aus?",
-      "antworten": [
-        "79:90",
-        "84:90",
-        "95:85",
-        "90:84"
-      ],
-      "richtig": 3,
-      "erklaerung": "Frankfurt gewann zu Hause 90:84, obwohl Würzburg im dritten Viertel noch einmal herankam."
-    },
-    {
-      "liga": "NBA",
-      "frage": "James Harden hat jetzt mehr als 9.000 Assists. Was ist ein Assist?",
-      "antworten": [
-        "Ein abgefangener Ball",
-        "Ein geblockter Wurf",
-        "Ein Korb nach einem Abpraller",
-        "Ein Pass, nach dem ein Mitspieler direkt trifft"
-      ],
-      "richtig": 3,
-      "erklaerung": "Ein Assist ist eine Vorlage: ein Pass, nach dem der Mitspieler direkt einen Korb macht."
-    },
-    {
-      "liga": "BBL",
-      "art": "legacy",
-      "jahr": "1990er",
-      "frage": "Wie werden die Spieler von ALBA Berlin oft genannt?",
-      "antworten": [
-        "Adler",
-        "Möwen",
-        "Albatrosse",
-        "Eisbären"
-      ],
-      "richtig": 2,
-      "erklaerung": "ALBA heißt auf Spanisch und Italienisch „Morgendämmerung“, aber in Berlin nennt man die Spieler gern die „Albatrosse“."
-    },
-    {
-      "liga": "NBA",
-      "art": "legacy",
-      "jahr": "2005",
-      "frage": "Steve Nash wurde 2005 und 2006 zum MVP gewählt. Für welches Team spielte er damals?",
-      "antworten": [
-        "Dallas Mavericks",
-        "Phoenix Suns",
-        "Los Angeles Lakers",
-        "Toronto Raptors"
-      ],
-      "richtig": 1,
-      "erklaerung": "Nash war der Spielmacher der schnellen Phoenix Suns und wurde zweimal hintereinander wertvollster Spieler."
-    },
-    {
-      "liga": "BBL",
-      "frage": "Welches Team steht in der Bundesliga-Tabelle ganz oben?",
+      "frage": "Gegen welches Team spielt der FC Bayern am Sonntag im Top-Spiel der BBL?",
       "antworten": [
         "ALBA Berlin",
         "Telekom Baskets Bonn",
-        "FC Bayern München",
-        "Gladiators Trier"
+        "Rasta Vechta",
+        "ratiopharm Ulm"
+      ],
+      "richtig": 1,
+      "erklaerung": "Der FC Bayern empfängt am Sonntag um 18 Uhr die Telekom Baskets Bonn. Bayern ist Tabellenführer, Bonn steht weit oben."
+    },
+    {
+      "liga": "NBA",
+      "frage": "Die Atlanta Hawks wurden 1958 NBA-Meister. In welcher Stadt spielten sie damals?",
+      "antworten": [
+        "Atlanta",
+        "Chicago",
+        "St. Louis",
+        "Seattle"
       ],
       "richtig": 2,
-      "erklaerung": "Der FC Bayern hat 9 von 10 Spielen gewonnen und ist Tabellenführer."
+      "art": "legacy",
+      "jahr": "1958",
+      "erklaerung": "Damals hießen sie St. Louis Hawks. Im Finale schlugen sie die Boston Celtics. Erst 1968 zogen sie nach Atlanta."
+    },
+    {
+      "liga": "BBL",
+      "frage": "Wo holte Deutschland bei der Europameisterschaft 2022 die Bronzemedaille – vor eigenen Fans?",
+      "antworten": [
+        "In Berlin",
+        "In München",
+        "In Köln",
+        "In Hamburg"
+      ],
+      "richtig": 0,
+      "art": "legacy",
+      "jahr": "2022",
+      "erklaerung": "Die Finalrunde der EM 2022 fand in Berlin statt. Im Spiel um Platz 3 besiegte Deutschland Polen."
+    },
+    {
+      "liga": "NBA",
+      "frage": "LeBron James traf gegen Atlanta 5 Dreier. Wie viele Versuche brauchte er dafür?",
+      "antworten": [
+        "5",
+        "7",
+        "12",
+        "16"
+      ],
+      "richtig": 1,
+      "erklaerung": "Er traf 5 von 7 Dreiern und machte insgesamt 28 Punkte. Philadelphia verlor trotzdem 98:107."
+    },
+    {
+      "liga": "BBL",
+      "frage": "Wie viele ihrer 15 Euroleague-Spiele hat der FC Bayern bisher gewonnen?",
+      "antworten": [
+        "4",
+        "6",
+        "9",
+        "11"
+      ],
+      "richtig": 0,
+      "erklaerung": "Bayern hat 4 Siege und 11 Niederlagen. Am Donnerstag geht es nach Mailand."
+    },
+    {
+      "liga": "NBA",
+      "frage": "Welcher Hawks-Star der 1980er hatte den Spitznamen „The Human Highlight Film“?",
+      "antworten": [
+        "Dominique Wilkins",
+        "Moses Malone",
+        "Spud Webb",
+        "Kevin Willis"
+      ],
+      "richtig": 0,
+      "art": "legacy",
+      "jahr": "1980er",
+      "erklaerung": "Dominique Wilkins war berühmt für seine spektakulären Dunks – fast jede Aktion sah aus wie eine Szene aus einem Highlight-Film."
+    },
+    {
+      "liga": "BBL",
+      "frage": "Bei welchem Team spielt ALBA Berlin am Sonntag in der BBL?",
+      "antworten": [
+        "Bei den Hamburg Towers",
+        "Beim Mitteldeutschen BC",
+        "Bei den Rostock Seawolves",
+        "Bei den Niners Chemnitz"
+      ],
+      "richtig": 1,
+      "erklaerung": "ALBA spielt am Sonntag um 15 Uhr in Weißenfels beim Mitteldeutschen BC. Am Dienstag geht es in der Champions League nach Igokea."
+    },
+    {
+      "liga": "BBL",
+      "frage": "Welcher deutsche Spieler wurde bei der WM 2023 zum besten Spieler des Turniers (MVP) gewählt?",
+      "antworten": [
+        "Franz Wagner",
+        "Daniel Theis",
+        "Johannes Voigtmann",
+        "Dennis Schröder"
+      ],
+      "richtig": 3,
+      "art": "legacy",
+      "jahr": "2023",
+      "erklaerung": "Dennis Schröder führte Deutschland zum WM-Titel und wurde zum MVP des Turniers gewählt."
+    },
+    {
+      "liga": "NBA",
+      "frage": "Ein Spieler tippt einen verfehlten Wurf direkt in den Korb. Wie nennt man das?",
+      "antworten": [
+        "Airball",
+        "Fadeaway",
+        "Tip-in",
+        "Step-back"
+      ],
+      "richtig": 2,
+      "erklaerung": "Beim Tip-in springt ein Spieler zum Abpraller hoch und tippt den Ball sofort wieder in den Korb – so wie Aaron Wiggins kurz vor Schluss gegen Philadelphia."
     }
   ],
   "lexikon": [
@@ -3570,6 +3398,11 @@
       "begriff": "Finals-MVP",
       "en": "Finals MVP",
       "erklaerung": "Der beste Spieler der NBA-Finals. Er bekommt die Bill-Russell-Trophäe."
+    },
+    {
+      "begriff": "Schlussviertel",
+      "en": "fourth quarter",
+      "erklaerung": "Das letzte der vier Viertel eines Spiels. Hier fällt oft die Entscheidung."
     }
   ],
   "teams": {
@@ -4202,65 +4035,59 @@
     {
       "art": "spieler",
       "liga": "NBA",
+      "datum": "2026-12-04",
+      "titel": "Aaron Wiggins",
+      "team": "ATL",
+      "wert": "18 Punkte im 4. Viertel",
+      "grund": "Nach drei Vierteln hatte er noch null Punkte. Dann traf er im Schlussviertel Schlag auf Schlag und schoss Atlanta ins Halbfinale des NBA Cups.",
+      "newsId": "2026-12-05-hawks-schlagen-sixers"
+    },
+    {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-12-04",
+      "titel": "LeBron James",
+      "team": "PHI",
+      "wert": "5 von 7 Dreiern",
+      "grund": "Mit 41 Jahren war er der beste Werfer auf dem Feld: 28 Punkte bei 10 von 16 Würfen. Für den Sieg reichte es trotzdem nicht.",
+      "newsId": "2026-12-05-hawks-schlagen-sixers"
+    },
+    {
+      "art": "spiel",
+      "liga": "EL",
+      "datum": "2026-12-04",
+      "heim": "ZAL",
+      "gast": "DUB",
+      "wert": "57:32 zur Pause",
+      "grund": "In Kaunas vor fast 15.000 Fans zu gewinnen, ist schwer. Dubai führte zur Halbzeit schon mit 25 Punkten und siegte 109:90.",
+      "newsId": "2026-12-05-dubai-gewinnt-in-kaunas"
+    },
+    {
+      "art": "spiel",
+      "liga": "EL",
+      "datum": "2026-12-04",
+      "heim": "OLY",
+      "gast": "ASV",
+      "wert": "35 Punkte in einem Viertel",
+      "grund": "Im dritten Viertel machte Olympiacos 35 Punkte und ließ nur 16 zu. Damit bleibt das Team aus Piräus Tabellenführer der Euroleague.",
+      "newsId": "2026-12-05-dubai-gewinnt-in-kaunas"
+    },
+    {
+      "art": "spieler",
+      "liga": "NBA",
       "datum": "2026-12-03",
       "titel": "Klay Thompson",
       "team": "MIA",
       "wert": "Platz 3 bei den Dreiern",
       "grund": "Mit drei Dreiern gegen Washington zog er an Ray Allen vorbei. In der ganzen NBA-Geschichte haben nur Stephen Curry und James Harden mehr Dreier getroffen.",
       "newsId": "2026-12-04-klay-ueberholt-ray-allen"
-    },
-    {
-      "art": "spiel",
-      "liga": "NBA",
-      "datum": "2026-12-03",
-      "heim": "MIA",
-      "gast": "WAS",
-      "wert": "16 Punkte aufgeholt",
-      "grund": "Washington führte im dritten Viertel schon 67:51. Miami kämpfte sich zurück und gewann noch 125:121 – Ryan Conwell machte alle seine 12 Punkte im Schlussviertel.",
-      "newsId": "2026-12-04-klay-ueberholt-ray-allen"
-    },
-    {
-      "art": "spiel",
-      "liga": "NBA",
-      "datum": "2026-12-03",
-      "heim": "POR",
-      "gast": "UTA",
-      "wert": "0 von 13 Dreiern",
-      "grund": "Im ersten Viertel traf Portland keinen einzigen von 13 Dreiern und lag zehn Punkte hinten. Mit 40 Punkten im zweiten Viertel drehten die Blazers das Spiel und gewannen 118:109.",
-      "newsId": "2026-12-04-blazers-schlagen-jazz"
-    },
-    {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-12-03",
-      "titel": "James Harden",
-      "team": "CLE",
-      "wert": "9.001 Assists",
-      "grund": "Mit 9 Vorlagen in Chicago knackte er die Marke von 9.000 Assists in seiner Karriere. Cleveland gewann 116:104 und beendete eine Niederlagenserie.",
-      "newsId": "2026-12-04-harden-9000-assists"
-    },
-    {
-      "art": "spiel",
-      "liga": "EL",
-      "datum": "2026-12-03",
-      "heim": "EFS",
-      "gast": "VAL",
-      "wert": "Nur 1 Punkt!",
-      "grund": "Valencia gewann in Istanbul 79:78. Nach drei Vierteln stand es 63:62 – bis zum Schluss war das Spiel völlig offen.",
-      "newsId": "2026-12-04-euroleague-clasico-valencia"
-    },
-    {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-12-02",
-      "titel": "Tristan da Silva",
-      "team": "ORL",
-      "wert": "7 von 7 Dreiern",
-      "grund": "Kein Spieler der Orlando Magic hat je so viele Dreier ohne Fehlwurf getroffen – der alte Rekord war 6 von 6. Damit drehte Orlando in Dallas einen 17-Punkte-Rückstand.",
-      "newsId": "2026-12-03-da-silva-sieben-dreier"
     }
   ],
   "legacyGestellt": [
+    "Hawks Titel in St. Louis (1958)",
+    "Deutschland EM-Bronze in Berlin (2022)",
+    "Dominique Wilkins Human Highlight Film (1980er)",
+    "Schröder WM-MVP (2023)",
     "Julius Erving Spitzname Dr. J (1970er)",
     "Gießen 46ers Name aus Gründungsjahr 1846",
     "ALBA Spitzname Albatrosse",
@@ -4836,22 +4663,23 @@
     }
   ],
   "schiri": {
-    "id": "2026-12-04",
-    "titel": "Wer darf die Auszeit nehmen?",
+    "id": "2026-12-05",
+    "titel": "Der Ball klemmt fest",
     "regel": "FIBA",
-    "situation": "Team Blau wird an der Seitenlinie eng gedeckt. Die Nummer 6 hat den Ball und kommt nicht weiter. Sie formt mit den Händen ein T und ruft laut: „Auszeit!“ Die Trainerin von Team Blau hat keine Auszeit angemeldet.",
+    "situation": "Die Nummer 9 von Team Grün wirft aus der Nähe. Der Ball springt hoch und bleibt zwischen Ring und Brett stecken. Er fällt nicht mehr herunter. Der Wechselpfeil am Kampfgericht zeigt gerade auf Team Rot.",
     "frage": "Was pfeifst du?",
     "antworten": [
-      "Auszeit für Team Blau",
-      "Nichts – weiterspielen, nur die Trainerin darf eine Auszeit beantragen",
-      "Technisches Foul gegen die Nummer 6",
-      "Sprungball bzw. Wechselpfeil"
+      "Zwei Punkte für Team Grün",
+      "Sprungball im Mittelkreis",
+      "Einwurf für Team Rot – der Wechselpfeil entscheidet",
+      "Einwurf für Team Grün, weil es zuletzt geworfen hat"
     ],
-    "richtig": 1,
-    "erklaerung": "Nach den FIBA-Regeln darf nur der Trainer oder die Trainerin (oder der erste Assistent) eine Auszeit beantragen – beim Kampfgericht. Eine Spielerin auf dem Feld kann das nicht. Also läuft das Spiel einfach weiter.",
-    "unterschied": "In der NBA ist das anders: Dort dürfen auch die Spieler auf dem Feld eine Auszeit nehmen, wenn ihr Team den Ball sicher hat."
+    "richtig": 2,
+    "erklaerung": "Bleibt der Ball zwischen Ring und Brett stecken, ist das nach den FIBA-Regeln eine Sprungball-Situation. Es wird aber nicht hochgeworfen: Den Ball bekommt das Team, auf das der Wechselpfeil zeigt – hier also Team Rot.",
+    "unterschied": "In der NBA gibt es keinen Wechselpfeil. Dort gibt es in diesem Fall einen echten Sprungball."
   },
   "schiriGestellt": [
+    "Ball klemmt zwischen Ring und Brett (Wechselpfeil)",
     "Spieler ruft selbst Auszeit (FIBA: nur Trainer)",
     "Verteidiger läuft unter landenden Werfer (Foul der Verteidigung)",
     "Ball aus Versehen in den eigenen Korb (Punkte für den Gegner)",
@@ -4891,62 +4719,58 @@
     "Zwei Schritte nach dem Fangen (Schrittfehler)"
   ],
   "comic": {
-    "datum": "2026-12-03",
+    "datum": "2026-12-04",
     "liga": "NBA",
-    "heim": "MIA",
-    "gast": "WAS",
-    "newsId": "2026-12-04-klay-ueberholt-ray-allen",
-    "titel": "Klay schreibt Geschichte",
-    "untertitel": "Heat – Wizards · NBA · Donnerstag, 3. Dezember",
-    "erklaerung": "Klay Thompson traf gegen Washington drei Dreier und überholte damit Ray Allen – jetzt ist er Dritter der ewigen Dreier-Bestenliste. Miami lag zwischendurch 16 Punkte hinten und gewann trotzdem 125:121.",
+    "heim": "ATL",
+    "gast": "PHI",
+    "newsId": "2026-12-05-hawks-schlagen-sixers",
+    "titel": "Das Wiggins-Viertel",
+    "untertitel": "Hawks – 76ers · NBA Cup, Viertelfinale · Freitag, 4. Dezember",
+    "erklaerung": "Aaron Wiggins hatte nach drei Vierteln noch keinen Punkt. Im Schlussviertel machte er 18 Punkte, Atlanta gewann das Viertel 30:16 und das Spiel 107:98. Die Hawks spielen jetzt im Halbfinale in Las Vegas.",
     "bilder": [
       {
         "szene": "ankunft",
-        "text": "Miami, Donnerstagabend: Klay fehlen zwei Dreier, um Ray Allen zu überholen.",
+        "text": "Atlanta, Viertelfinale im NBA Cup: Aaron Wiggins kommt in die Halle.",
         "spieler": {
-          "name": "Klay Thompson",
-          "team": "MIA",
-          "nr": "11"
+          "name": "Aaron Wiggins",
+          "team": "ATL"
         }
       },
       {
         "szene": "anzeige",
-        "text": "Doch erst einmal läuft es schlecht: Washington führt mit 16 Punkten.",
-        "tafel": "WIZARDS 67 : 51 HEAT",
-        "label": "3. VIERTEL"
+        "text": "Nach drei Vierteln liegt Atlanta hinten – und Wiggins hat noch null Punkte.",
+        "tafel": "SIXERS 82 : 77 HAWKS",
+        "label": "NACH 3 VIERTELN"
+      },
+      {
+        "szene": "duell",
+        "text": "Dann legt er los: Korbleger, Sprungwurf, Freiwürfe.",
+        "spieler": {
+          "name": "Aaron Wiggins",
+          "team": "ATL"
+        },
+        "gegner": "PHI"
       },
       {
         "szene": "wurf",
-        "text": "Klay zielt von der Dreierlinie – und zieht an Ray Allen vorbei!",
+        "text": "Zwei Dreier hintereinander – plötzlich führt Atlanta mit neun Punkten.",
         "sfx": "SWISH!",
         "spieler": {
-          "name": "Klay Thompson",
-          "team": "MIA",
-          "nr": "11"
+          "name": "Aaron Wiggins",
+          "team": "ATL"
         },
-        "gegner": "WAS"
+        "gegner": "PHI"
       },
       {
         "szene": "halle",
-        "text": "Die Fans spüren es: Miami kommt zurück.",
-        "label": "LET'S GO HEAT"
-      },
-      {
-        "szene": "wurf",
-        "text": "Ryan Conwell trifft im letzten Viertel – dreimal gleicht er aus.",
-        "sfx": "BAMM!",
-        "spieler": {
-          "name": "Ryan Conwell",
-          "team": "MIA",
-          "nr": "4"
-        },
-        "gegner": "WAS"
+        "text": "Die Fans in Atlanta stehen. Die Hawks gewinnen 107:98.",
+        "label": "HALBFINALE!"
       },
       {
         "szene": "zahl",
-        "text": "Endstand 125:121 – und Klay ist die neue Nummer 3 aller Zeiten.",
-        "zahl": "3",
-        "label": "PLATZ 3 BEI DEN DREIERN"
+        "text": "18 Punkte – alle im letzten Viertel. Ab nach Las Vegas!",
+        "zahl": "18",
+        "label": "PUNKTE IM 4. VIERTEL"
       }
     ]
   }

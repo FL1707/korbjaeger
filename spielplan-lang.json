@@ -1,9 +1,4 @@
-{"hinweis": "Kommende Spiele der nächsten 3 Monate für den Tab Upcoming. NBA und EL schreibt werkzeuge/spielplan.py, BBL, BCL und DBB die Update-Routine. Die nahen Spiele mit TV/Info stehen in data.json → spielplan.", "stand": "2026-12-04T16:14:19+01:00", "bis": "2027-03-06","spiele":[
-{"liga": "EL", "zeit": "2026-12-04T18:00:00+01:00", "heim": "BES", "gast": "PAO"},
-{"liga": "EL", "zeit": "2026-12-04T19:00:00+01:00", "heim": "ZAL", "gast": "DUB"},
-{"liga": "EL", "zeit": "2026-12-04T20:15:00+01:00", "heim": "OLY", "gast": "ASV"},
-{"liga": "NBA", "zeit": "2026-12-05T01:00:00+01:00", "heim": "ATL", "gast": "PHI"},
-{"liga": "NBA", "zeit": "2026-12-05T03:30:00+01:00", "heim": "DAL", "gast": "SAS"},
+{"hinweis": "Kommende Spiele der nächsten 3 Monate für den Tab Upcoming. NBA und EL schreibt werkzeuge/spielplan.py, BBL, BCL und DBB die Update-Routine. Die nahen Spiele mit TV/Info stehen in data.json → spielplan.", "stand": "2026-12-05T06:20:22+01:00", "bis": "2027-03-07","spiele":[
 {"liga": "BBL", "zeit": "2026-12-05T16:00:00+01:00", "heim": "CHE", "gast": "ROS", "tv": "DYN"},
 {"liga": "BBL", "zeit": "2026-12-05T18:30:00+01:00", "heim": "LUD", "gast": "WUE", "tv": "DYN"},
 {"liga": "BBL", "zeit": "2026-12-05T20:00:00+01:00", "heim": "VEC", "gast": "HAM", "tv": "DYN"},
@@ -878,5 +873,12 @@
 {"liga": "NBA", "zeit": "2027-03-06T01:30:00+01:00", "heim": "TOR", "gast": "POR"},
 {"liga": "NBA", "zeit": "2027-03-06T02:00:00+01:00", "heim": "NOP", "gast": "MIL"},
 {"liga": "NBA", "zeit": "2027-03-06T03:00:00+01:00", "heim": "PHX", "gast": "MIN"},
-{"liga": "NBA", "zeit": "2027-03-06T03:30:00+01:00", "heim": "HOU", "gast": "SAS"}
+{"liga": "NBA", "zeit": "2027-03-06T03:30:00+01:00", "heim": "HOU", "gast": "SAS"},
+{"liga": "NBA", "zeit": "2027-03-06T21:00:00+01:00", "heim": "MIA", "gast": "IND"},
+{"liga": "NBA", "zeit": "2027-03-06T23:00:00+01:00", "heim": "CHI", "gast": "CHA"},
+{"liga": "NBA", "zeit": "2027-03-06T23:30:00+01:00", "heim": "CLE", "gast": "ATL"},
+{"liga": "NBA", "zeit": "2027-03-07T01:00:00+01:00", "heim": "WAS", "gast": "UTA"},
+{"liga": "NBA", "zeit": "2027-03-07T02:00:00+01:00", "heim": "MEM", "gast": "NOP"},
+{"liga": "NBA", "zeit": "2027-03-07T02:30:00+01:00", "heim": "LAL", "gast": "OKC"},
+{"liga": "NBA", "zeit": "2027-03-07T04:00:00+01:00", "heim": "SAC", "gast": "LAC"}
 ]}
