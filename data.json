@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-12-06T06:23:00+01:00",
-  "ausgabe": "Morgenausgabe",
-  "gruss": "Guten Morgen! TJ Crockett Jr. hat Rostock in der letzten Sekunde zum Sieg in Chemnitz geworfen. Im NBA Cup stehen jetzt Boston, Atlanta, Memphis und San Antonio im Halbfinale. Heute um 15 Uhr spielt ALBA beim MBC, um 18 Uhr empfängt der FC Bayern die Telekom Baskets Bonn.",
+  "aktualisiert": "2026-12-06T16:40:00+01:00",
+  "ausgabe": "Nachmittagsausgabe",
+  "gruss": "Hallo! In der BBL läuft gerade der Sonntag: ALBA spielt beim MBC, um 18 Uhr empfängt der FC Bayern die Telekom Baskets Bonn. Heute Nacht um 1 Uhr treffen die Oklahoma City Thunder mit Isaiah Hartenstein auf die Lakers mit Luka Dončić.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
   "quizId": "2026-12-06",
   "zahlDesTages": {
-    "zahl": "32",
-    "text": "So viele Punkte machte TJ Crockett Jr. beim 88:87 der Rostock Seawolves in Chemnitz – sein Bestwert in der BBL. Die letzten zwei Punkte traf er mit der Schlusssirene."
+    "zahl": "36,3",
+    "text": "So viele Punkte macht Luka Dončić von den Lakers im Schnitt pro Spiel. Heute Nacht spielt er mit Los Angeles bei den Oklahoma City Thunder."
   },
   "spielerDerWoche": {
     "name": "Franz Wagner",
@@ -543,6 +543,45 @@
       "spieler": []
     },
     {
+      "id": "2026-12-06-okc-gegen-lakers-vorschau",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-06",
+      "tags": [],
+      "titel": "Heute Nacht: Thunder empfangen die starken Lakers",
+      "teaser": "Oklahoma City braucht nach vier Niederlagen in fünf Spielen einen Sieg. Doch die Lakers sind auswärts sehr stark.",
+      "text": [
+        "In der Nacht auf Montag spielen die Oklahoma City Thunder zu Hause gegen die Los Angeles Lakers. Anwurf ist um 1 Uhr deutscher Zeit.",
+        "Für den Meister von 2025 läuft es gerade nicht rund. OKC hat 11 Spiele gewonnen und 11 verloren. Von den letzten fünf Spielen gingen vier verloren, zuletzt ein 111:119 gegen die Brooklyn Nets. In der Tabelle des Westens steht OKC nur auf Platz 10.",
+        "Zu Hause sind die Thunder aber besser: Dort haben sie 6 von 9 Spielen gewonnen. Ihr bester Werfer ist Shai Gilgeous-Alexander mit 32 Punkten pro Spiel. Der deutsche Center Isaiah Hartenstein holt im Schnitt 11 Rebounds – so viele wie kein anderer Thunder-Spieler.",
+        "Die Lakers stehen mit 17 Siegen und 5 Niederlagen auf Platz 3 im Westen. Auswärts haben sie schon 9 von 12 Spielen gewonnen. Luka Dončić ist mit 36,3 Punkten pro Spiel einer der besten Werfer der ganzen Liga. Austin Reaves kommt auf fast 24 Punkte.",
+        "Es ist das erste von vier Duellen der beiden Teams in dieser Saison."
+      ],
+      "fakten": [
+        "Anwurf: Montag, 1 Uhr deutscher Zeit, in Oklahoma City",
+        "Thunder: 11 Siege, 11 Niederlagen (zu Hause 6–3)",
+        "Lakers: 17 Siege, 5 Niederlagen (auswärts 9–3)",
+        "Shai Gilgeous-Alexander: 32,0 Punkte pro Spiel",
+        "Isaiah Hartenstein: 11,0 Rebounds pro Spiel",
+        "Luka Dončić: 36,3 Punkte pro Spiel"
+      ],
+      "quellen": [
+        "ESPN"
+      ],
+      "teams": [
+        "OKC",
+        "LAL",
+        "BKN"
+      ],
+      "spieler": [
+        "Shai Gilgeous-Alexander",
+        "Isaiah Hartenstein",
+        "Luka Dončić",
+        "Austin Reaves"
+      ]
+    },
+    {
       "id": "2026-12-05-wembanyama-40-spurs-halbfinale",
       "liga": "NBA",
       "lang": "de",
@@ -950,39 +989,6 @@
         "WUE",
         "BRA",
         "LUD"
-      ],
-      "spieler": []
-    },
-    {
-      "id": "2026-12-04-alba-vorschau-mbc-igokea",
-      "liga": "BBL",
-      "lang": "de",
-      "motiv": "korb",
-      "datum": "2026-12-04",
-      "tags": [],
-      "titel": "ALBA vor zwei Auswärtsspielen",
-      "teaser": "Nach der Länderspielpause muss ALBA zweimal auswärts ran: Am Sonntag in Weißenfels beim MBC, am Dienstag in der Champions League bei Igokea.",
-      "text": [
-        "Für ALBA Berlin geht es nach der Länderspielpause wieder los. In der Bundesliga haben die Berliner bisher 5 Siege und 5 Niederlagen. Damit stehen sie auf Platz 9. Das letzte Spiel vor der Pause verloren sie zu Hause gegen den FC Bayern 79:90.",
-        "Am Sonntag um 15 Uhr spielt ALBA beim Mitteldeutschen BC (MBC). Der MBC hat einen Sieg mehr als ALBA und steht auf Platz 7. Ein Sieg wäre also wichtig.",
-        "Am Dienstag um 20 Uhr folgt die Champions League. ALBA spielt bei Igokea in Bosnien-Herzegowina. In Gruppe G haben ALBA und Bilbao je 3 Siege und 1 Niederlage. Nur der Gruppenerste kommt direkt ins Achtelfinale."
-      ],
-      "fakten": [
-        "So., 15:00 Uhr: MBC – ALBA (BBL)",
-        "Di., 20:00 Uhr: Igokea – ALBA (Champions League, Gruppe G)",
-        "ALBA in der BBL: 5 Siege, 5 Niederlagen, Platz 9",
-        "Gruppe G: Bilbao 3-1, ALBA 3-1, Igokea 2-2, Slavia Prag 0-4"
-      ],
-      "quellen": [
-        "easyCredit BBL",
-        "Basketball Champions League"
-      ],
-      "teams": [
-        "ALBA",
-        "MBC",
-        "IGO",
-        "BIL",
-        "FCB"
       ],
       "spieler": []
     }
@@ -1937,7 +1943,7 @@
   "tabellen": {
     "nbaWest": {
       "name": "NBA West",
-      "stand": "Stand: 06.12., 06:23 Uhr · nach allen Spielen vom 05.12. (US-Zeit)",
+      "stand": "Stand: 06.12., 16:40 Uhr · nach allen Spielen vom 05.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2033,7 +2039,7 @@
     },
     "nbaOst": {
       "name": "NBA Ost",
-      "stand": "Stand: 06.12., 06:23 Uhr · nach allen Spielen vom 05.12. (US-Zeit)",
+      "stand": "Stand: 06.12., 16:40 Uhr · nach allen Spielen vom 05.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2129,7 +2135,7 @@
     },
     "bbl": {
       "name": "BBL",
-      "stand": "nach den Spielen vom 05.12. · heute geht der 11. Spieltag weiter",
+      "stand": "nach den Spielen vom 05.12. · der 11. Spieltag läuft gerade",
       "zonen": [
         {
           "von": 1,
