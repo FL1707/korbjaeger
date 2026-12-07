@@ -1,7 +1,7 @@
 {
-  "aktualisiert": "2026-12-07T06:22:00+01:00",
-  "ausgabe": "Morgenausgabe",
-  "gruss": "Guten Morgen! Franz Wagner war in Cleveland nicht zu stoppen: 37 Punkte, 21 davon im letzten Viertel. ALBA drehte in Weißenfels mit einem 17:0-Lauf das Spiel, und Phoenix Hagen gewann mit einem Dreier in der letzten Sekunde. Am Dienstag spielt ALBA in der Champions League bei Igokea, in der Nacht danach steigen die Halbfinals im NBA Cup.",
+  "aktualisiert": "2026-12-07T16:15:00+01:00",
+  "ausgabe": "Nachmittagsausgabe",
+  "gruss": "Hallo! Heute Abend spielt Ulm gegen Bamberg in der Bundesliga. Am Dienstag geht es in der Champions League weiter: ALBA spielt in Igokea und kämpft um Platz 1 in Gruppe G, Vechta empfängt Cholet. In der Nacht zu Mittwoch steigen die Halbfinals im NBA Cup: Atlanta gegen Boston und Memphis gegen San Antonio.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
@@ -418,6 +418,74 @@
     "Evan Fournier"
   ],
   "news": [
+    {
+      "id": "2026-12-07-bcl-woche-alba-igokea",
+      "liga": "BCL",
+      "lang": "de",
+      "motiv": "korb",
+      "datum": "2026-12-07",
+      "tags": [],
+      "titel": "Champions League: ALBA kämpft in Igokea um Platz 1",
+      "teaser": "Drei deutsche Teams spielen am Dienstag und Mittwoch in der Champions League. Für ALBA geht es um die Spitze in Gruppe G.",
+      "text": [
+        "In der Basketball Champions League beginnt diese Woche der vorletzte Spieltag der Gruppenphase. Jedes Team hat schon vier Spiele hinter sich. Nur der Gruppensieger kommt direkt ins Achtelfinale. Platz 2 und 3 müssen in den Play-In.",
+        "ALBA Berlin spielt am Dienstag um 20 Uhr bei Igokea. In Gruppe G haben Bilbao und ALBA je 3 Siege und 1 Niederlage. Igokea hat 2 Siege. Mit einem Sieg bleibt ALBA im Rennen um Platz 1. Zuletzt hatte ALBA in der Bundesliga in Weißenfels mit einem 17:0-Lauf gewonnen.",
+        "Auch RASTA Vechta ist am Dienstag dran: Um 19 Uhr kommt Cholet Basket aus Frankreich. Vechta hat in Gruppe F bisher 1 Sieg und 3 Niederlagen. Die Bamberg Baskets spielen am Mittwoch um 20 Uhr in Varese. Bamberg wartet in Gruppe D noch auf den ersten Sieg."
+      ],
+      "fakten": [
+        "ALBA: 3 Siege, 1 Niederlage (Gruppe G)",
+        "Igokea – ALBA: Dienstag, 20 Uhr",
+        "Vechta – Cholet: Dienstag, 19 Uhr",
+        "Varese – Bamberg: Mittwoch, 20 Uhr",
+        "Nur Platz 1 geht direkt ins Achtelfinale"
+      ],
+      "quellen": [
+        "championsleague.basketball"
+      ],
+      "teams": [
+        "ALBA",
+        "IGO",
+        "BIL",
+        "VEC",
+        "CHO",
+        "BAM",
+        "VAR"
+      ],
+      "spieler": []
+    },
+    {
+      "id": "2026-12-07-nba-cup-halbfinals-vorschau",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "pokal",
+      "datum": "2026-12-07",
+      "tags": [],
+      "titel": "Vier Teams, zwei Spiele: Die Halbfinals im NBA Cup",
+      "teaser": "In der Nacht zu Mittwoch spielen Atlanta gegen Boston und Memphis gegen San Antonio. Prime Video zeigt beide Spiele.",
+      "text": [
+        "Im NBA Cup sind nur noch vier Teams übrig. In der Nacht von Dienstag auf Mittwoch (deutsche Zeit) steigen die beiden Halbfinals. Beide Spiele finden in den Hallen der Heimteams statt.",
+        "Um 1 Uhr empfangen die Atlanta Hawks die Boston Celtics. Die Hawks haben 14 Siege und 8 Niederlagen, Boston hat 15 Siege und 8 Niederlagen. Beide Teams sind also fast gleich stark. Atlanta hatte im Viertelfinale Philadelphia geschlagen, Boston drehte ein Spiel in Detroit.",
+        "Um 3:30 Uhr spielen die Memphis Grizzlies gegen die San Antonio Spurs. Die Spurs sind mit 19 Siegen und nur 5 Niederlagen eines der besten Teams im Westen. Victor Wembanyama machte im Viertelfinale 40 Punkte. Memphis hat 16 Siege und 8 Niederlagen. Beide Halbfinals laufen bei Prime Video."
+      ],
+      "fakten": [
+        "Hawks – Celtics: Mittwoch, 1 Uhr (deutsche Zeit)",
+        "Grizzlies – Spurs: Mittwoch, 3:30 Uhr",
+        "Spurs-Bilanz: 19 Siege, 5 Niederlagen",
+        "Beide Spiele bei Prime Video"
+      ],
+      "quellen": [
+        "ESPN"
+      ],
+      "teams": [
+        "ATL",
+        "BOS",
+        "MEM",
+        "SAS"
+      ],
+      "spieler": [
+        "Victor Wembanyama"
+      ]
+    },
     {
       "id": "2026-12-07-franz-wagner-37-cleveland",
       "liga": "NBA",
@@ -933,50 +1001,6 @@
         "CHE"
       ],
       "spieler": []
-    },
-    {
-      "id": "2026-12-05-wembanyama-40-spurs-halbfinale",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "pokal",
-      "datum": "2026-12-05",
-      "tags": [],
-      "titel": "40 Punkte von Wembanyama: Spurs stürmen ins Cup-Halbfinale",
-      "teaser": "Victor Wembanyama war in Dallas nicht zu stoppen. Die San Antonio Spurs gewinnen 129:122 und fahren nach Las Vegas.",
-      "text": [
-        "Im Viertelfinale des NBA Cups spielten die San Antonio Spurs bei den Dallas Mavericks. Es ging um ein Ticket für das Halbfinale in Las Vegas.",
-        "Schon zur Pause führten die Spurs mit 63:48. Im zweiten Viertel ließen sie nur 15 Punkte zu. Doch Dallas gab nicht auf und kam im letzten Viertel noch einmal heran.",
-        "Victor Wembanyama machte 40 Punkte. Er traf 13 von 21 Würfen und dazu 11 Freiwürfe. Kurz vor Schluss traf er einen wichtigen Dreier und blockte einen Dreierversuch von P.J. Washington. Der junge Dylan Harper kam auf 31 Punkte, De'Aaron Fox verteilte 13 Assists.",
-        "Bei Dallas war Cooper Flagg mit 38 Punkten der Topscorer. Er traf alle 10 Freiwürfe. Daniel Gafford machte 32 Punkte und traf sogar alle 3 Dreier. Am Ende gewann San Antonio 129:122. Im Halbfinale in Las Vegas wartet der Sieger aus Portland gegen Memphis."
-      ],
-      "fakten": [
-        "Endstand: Mavericks 122, Spurs 129",
-        "Victor Wembanyama: 40 Punkte, 6 Rebounds, 2 Blocks",
-        "Dylan Harper: 31 Punkte",
-        "De'Aaron Fox: 19 Punkte, 10 Rebounds, 13 Assists",
-        "Cooper Flagg (DAL): 38 Punkte, 10 von 10 Freiwürfen",
-        "Daniel Gafford (DAL): 32 Punkte, 11 Rebounds"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "SAS",
-        "DAL",
-        "POR",
-        "MEM"
-      ],
-      "spieler": [
-        "Victor Wembanyama",
-        "Dylan Harper",
-        "De'Aaron Fox",
-        "Stephon Castle",
-        "Cooper Flagg",
-        "Daniel Gafford",
-        "P.J. Washington",
-        "Kyrie Irving"
-      ]
     }
   ],
   "ergebnisse": [
@@ -1945,7 +1969,7 @@
   "tabellen": {
     "nbaWest": {
       "name": "NBA West",
-      "stand": "Stand: 07.12., 6:30 Uhr · nach allen Spielen vom 06.12. (US-Zeit)",
+      "stand": "Stand: 07.12., 16:30 Uhr · nach allen Spielen vom 06.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2041,7 +2065,7 @@
     },
     "nbaOst": {
       "name": "NBA Ost",
-      "stand": "Stand: 07.12., 6:30 Uhr · nach allen Spielen vom 06.12. (US-Zeit)",
+      "stand": "Stand: 07.12., 16:30 Uhr · nach allen Spielen vom 06.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,

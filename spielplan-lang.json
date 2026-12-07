@@ -1,4 +1,4 @@
-{"hinweis": "Kommende Spiele der nächsten 3 Monate für den Tab Upcoming. NBA und EL schreibt werkzeuge/spielplan.py, BBL, BCL und DBB die Update-Routine. Die nahen Spiele mit TV/Info stehen in data.json → spielplan.", "stand": "2026-12-07T06:22:23+01:00", "bis": "2027-03-09","spiele":[
+{"hinweis": "Kommende Spiele der nächsten 3 Monate für den Tab Upcoming. NBA und EL schreibt werkzeuge/spielplan.py, BBL, BCL und DBB die Update-Routine. Die nahen Spiele mit TV/Info stehen in data.json → spielplan.", "stand": "2026-12-07T16:14:24+01:00", "bis": "2027-03-09","spiele":[
 {"liga": "BBL", "zeit": "2026-12-07T20:00:00+01:00", "heim": "ULM", "gast": "BAM", "tv": "DYN"},
 {"liga": "NBA", "zeit": "2026-12-08T01:00:00+01:00", "heim": "IND", "gast": "MIA"},
 {"liga": "NBA", "zeit": "2026-12-08T01:30:00+01:00", "heim": "TOR", "gast": "CHA"},
@@ -397,7 +397,7 @@
 {"liga": "EL", "zeit": "2027-01-12T18:00:00+01:00", "heim": "HTA", "gast": "PBB"},
 {"liga": "EL", "zeit": "2027-01-12T20:00:00+01:00", "heim": "ASV", "gast": "ZAL"},
 {"liga": "EL", "zeit": "2027-01-12T20:00:00+01:00", "heim": "CZV", "gast": "RMA"},
-{"liga": "EL", "zeit": "2027-01-12T20:05:00+01:00", "heim": "MTA", "gast": "FCB"},
+{"liga": "EL", "zeit": "2027-01-12T20:15:00+01:00", "heim": "MTA", "gast": "FCB"},
 {"liga": "EL", "zeit": "2027-01-12T20:15:00+01:00", "heim": "PAO", "gast": "VAL"},
 {"liga": "EL", "zeit": "2027-01-12T20:30:00+01:00", "heim": "BAR", "gast": "EA7"},
 {"liga": "EL", "zeit": "2027-01-12T20:30:00+01:00", "heim": "VIR", "gast": "EFS"},
