@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-12-09T06:20:21+01:00",
-  "ausgabe": "Morgenausgabe",
-  "gruss": "Guten Morgen! ALBA hat in der Champions League in Bosnien gewonnen: 98:84 bei Igokea. Jack Kayil machte 27 Punkte, so viele wie noch nie für ALBA. In der Nacht hat Jayson Tatum die Boston Celtics mit 33 Punkten ins Cup-Finale geschossen. Boston steht im Finale des NBA Cup – in der Nacht zu Samstag geht es um den Pokal. Heute Abend um 20 Uhr spielt Bamberg in der Champions League in Varese, am Donnerstag ist der FC Bayern in der Euroleague in Mailand.",
+  "aktualisiert": "2026-12-09T16:15:35+01:00",
+  "ausgabe": "Nachmittagsausgabe",
+  "gruss": "Hallo am Nachmittag! Das Finale im NBA Cup steht fest: Die San Antonio Spurs gewannen in Memphis mit 109:91. Victor Wembanyama machte 35 Punkte, 20 davon schon im ersten Viertel. In der Nacht zu Samstag um 2 Uhr spielen die Spurs gegen die Boston Celtics um den Pokal. Heute Abend um 20 Uhr spielt Bamberg in der Champions League in Varese, am Donnerstag ist der FC Bayern in der Euroleague in Mailand.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
   "quizId": "2026-12-09",
   "zahlDesTages": {
-    "zahl": "27",
-    "text": "So viele Punkte machte Jack Kayil beim 98:84 von ALBA in Igokea. Das ist seine Bestleistung im ALBA-Trikot."
+    "zahl": "20",
+    "text": "So viele Punkte machte Victor Wembanyama allein im ersten Viertel beim 109:91 der Spurs in Memphis. Am Ende waren es 35."
   },
   "spielerDerWoche": {
     "name": "Victor Wembanyama",
@@ -418,6 +418,46 @@
     "Chris Paul"
   ],
   "news": [
+    {
+      "id": "2026-12-09-wembanyama-spurs-cup-finale",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "pokal",
+      "datum": "2026-12-09",
+      "tags": [],
+      "titel": "35 Punkte: Wembanyama bringt die Spurs ins Cup-Finale",
+      "teaser": "San Antonio gewinnt das zweite Halbfinale in Memphis mit 109:91. Im Finale wartet Boston.",
+      "text": [
+        "Das Finale im NBA Cup steht fest: Die San Antonio Spurs gewannen ihr Halbfinale bei den Memphis Grizzlies mit 109:91. Am Freitag spielen sie in Indianapolis gegen die Boston Celtics um den Pokal.",
+        "Victor Wembanyama legte los wie ein Wirbelwind. Schon im ersten Viertel machte er 20 Punkte, viele davon mit Würfen von weit draußen. Am Ende hatte er 35 Punkte und 14 Rebounds – ein Double-Double. Stephon Castle kam auf 20 Punkte, Devin Vassell auf 16.",
+        "San Antonio lag vom Anfang bis zum Ende vorne. Das nennt man einen Start-Ziel-Sieg. Im Schlussviertel kam Memphis noch einmal auf 89:98 heran. Doch dann machten die Spurs die nächsten acht Punkte. Bester Werfer bei Memphis war Cedric Coward mit 17 Punkten.",
+        "Für die Spurs ist es schon das zweite Cup-Finale hintereinander. Im letzten Jahr verloren sie das Endspiel gegen die New York Knicks. Diesmal wollen sie den Pokal selbst holen. Das Finale beginnt in der Nacht zu Samstag um 2 Uhr deutscher Zeit."
+      ],
+      "fakten": [
+        "Endstand: Memphis 91, San Antonio 109",
+        "Victor Wembanyama: 35 Punkte, 14 Rebounds",
+        "Stephon Castle: 20 Punkte",
+        "Cedric Coward (MEM): 17 Punkte",
+        "Finale gegen Boston: Nacht zu Samstag, 2 Uhr deutscher Zeit"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "teams": [
+        "SAS",
+        "MEM",
+        "BOS"
+      ],
+      "spieler": [
+        "Victor Wembanyama",
+        "Stephon Castle",
+        "Devin Vassell",
+        "De'Aaron Fox",
+        "Cedric Coward",
+        "Cam Spencer"
+      ]
+    },
     {
       "id": "2026-12-09-nba-cup-finale",
       "liga": "NBA",
@@ -927,6 +967,28 @@
       }
     },
     {
+      "liga": "NBA",
+      "datum": "2026-12-08",
+      "runde": "NBA Cup · Halbfinale",
+      "heim": "MEM",
+      "gast": "SAS",
+      "heimPkt": 91,
+      "gastPkt": 109,
+      "newsId": "2026-12-09-wembanyama-spurs-cup-finale",
+      "bericht": {
+        "text": [
+          "Die Spurs führten vom ersten bis zum letzten Moment. Victor Wembanyama traf gleich zu Beginn viele Würfe und hatte nach dem ersten Viertel schon 20 Punkte.",
+          "Memphis kam im Schlussviertel noch auf neun Punkte heran, aber San Antonio antwortete mit acht Punkten am Stück. Im Finale treffen die Spurs auf Boston."
+        ],
+        "highlights": [
+          "Victor Wembanyama: 35 Punkte, 14 Rebounds",
+          "Stephon Castle: 20 Punkte",
+          "Halbzeit: 62:49 für San Antonio",
+          "Cedric Coward (MEM): 17 Punkte"
+        ]
+      }
+    },
+    {
       "liga": "BCL",
       "datum": "2026-12-08",
       "runde": "Champions League · Gruppe G",
@@ -1375,14 +1437,6 @@
   ],
   "spielplan": [
     {
-      "liga": "NBA",
-      "zeit": "2026-12-09T03:30:00+01:00",
-      "heim": "MEM",
-      "gast": "SAS",
-      "info": "NBA Cup · Halbfinale",
-      "tv": "PRIME"
-    },
-    {
       "liga": "BCL",
       "zeit": "2026-12-09T18:00:00+01:00",
       "heim": "TS",
@@ -1561,6 +1615,14 @@
       "heim": "PAR",
       "gast": "BAR",
       "info": "16. Runde"
+    },
+    {
+      "liga": "NBA",
+      "zeit": "2026-12-12T02:00:00+01:00",
+      "heim": "BOS",
+      "gast": "SAS",
+      "info": "NBA Cup · Finale",
+      "tv": "PRIME"
     },
     {
       "liga": "BBL",
@@ -1901,7 +1963,7 @@
   "tabellen": {
     "nbaWest": {
       "name": "NBA West",
-      "stand": "Stand: 09.12., 06:20 Uhr · nach allen Spielen vom 07.12. (US-Zeit), NBA-Cup-Halbfinals noch nicht eingerechnet",
+      "stand": "Stand: 09.12., 16:15 Uhr · nach allen Spielen vom 08.12. (US-Zeit), inkl. NBA-Cup-Halbfinals",
       "zonen": [
         {
           "von": 1,
@@ -1920,7 +1982,7 @@
       "zeilen": [
         {
           "team": "SAS",
-          "s": 19,
+          "s": 20,
           "n": 5
         },
         {
@@ -1939,14 +2001,14 @@
           "n": 6
         },
         {
-          "team": "MEM",
-          "s": 16,
-          "n": 8
-        },
-        {
           "team": "POR",
           "s": 15,
           "n": 8
+        },
+        {
+          "team": "MEM",
+          "s": 16,
+          "n": 9
         },
         {
           "team": "DEN",
@@ -1997,7 +2059,7 @@
     },
     "nbaOst": {
       "name": "NBA Ost",
-      "stand": "Stand: 09.12., 06:20 Uhr · nach allen Spielen vom 07.12. (US-Zeit), NBA-Cup-Halbfinals noch nicht eingerechnet",
+      "stand": "Stand: 09.12., 16:15 Uhr · nach allen Spielen vom 08.12. (US-Zeit), inkl. NBA-Cup-Halbfinals",
       "zonen": [
         {
           "von": 1,
@@ -2780,12 +2842,12 @@
       "nummer": "1",
       "position": "Center",
       "stats": {
-        "spiele": 22,
-        "pkt": 31.4,
-        "reb": 12.2,
-        "ast": 3.1
+        "spiele": 23,
+        "pkt": 31.6,
+        "reb": 12.3,
+        "ast": 3.0
       },
-      "notiz": "40 Punkte beim 129:122 in Dallas – die Spurs stehen im Halbfinale des NBA Cups."
+      "notiz": "35 Punkte und 14 Rebounds beim 109:91 in Memphis – die Spurs stehen im Finale des NBA Cups gegen Boston."
     },
     {
       "name": "Damian Lillard",
@@ -3416,6 +3478,11 @@
       "begriff": "Halbfinale",
       "en": "semifinal",
       "erklaerung": "Die Runde vor dem Finale. Wer das Halbfinale gewinnt, spielt im Finale um den Titel."
+    },
+    {
+      "begriff": "Start-Ziel-Sieg",
+      "en": "wire-to-wire win",
+      "erklaerung": "Ein Sieg, bei dem ein Team vom Anfang bis zum Ende des Spiels immer vorne liegt."
     }
   ],
   "teams": {
@@ -4045,6 +4112,16 @@
     }
   },
   "auffaellig": [
+    {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-12-08",
+      "titel": "Victor Wembanyama",
+      "team": "SAS",
+      "wert": "35 Punkte",
+      "grund": "Schon nach dem ersten Viertel hatte er 20 Punkte. Mit 35 Punkten und 14 Rebounds schoss er die Spurs ins Finale des NBA Cups.",
+      "newsId": "2026-12-09-wembanyama-spurs-cup-finale"
+    },
     {
       "art": "spieler",
       "liga": "BCL",
