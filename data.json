@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-12-09T16:15:35+01:00",
-  "ausgabe": "Nachmittagsausgabe",
-  "gruss": "Hallo am Nachmittag! Das Finale im NBA Cup steht fest: Die San Antonio Spurs gewannen in Memphis mit 109:91. Victor Wembanyama machte 35 Punkte, 20 davon schon im ersten Viertel. In der Nacht zu Samstag um 2 Uhr spielen die Spurs gegen die Boston Celtics um den Pokal. Heute Abend um 20 Uhr spielt Bamberg in der Champions League in Varese, am Donnerstag ist der FC Bayern in der Euroleague in Mailand.",
+  "aktualisiert": "2026-12-10T06:23:00+01:00",
+  "ausgabe": "Morgenausgabe",
+  "gruss": "Guten Morgen! Schlechte Nachricht für Bamberg: Nach dem 70:79 in Varese ist die Champions League für die Franken vorbei. Zur Pause hatte Bamberg noch geführt. Rytas Vilnius gewann nach einer tollen Aufholjagd und ist Gruppensieger. Knicks-Star Jalen Brunson ist Sportler des Jahres beim Magazin Time. Heute Abend um 20:30 Uhr spielt der FC Bayern in der Euroleague in Mailand, und in der Nacht spielt OKC mit Isaiah Hartenstein in Phoenix.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
-  "quizId": "2026-12-09",
+  "quizId": "2026-12-10",
   "zahlDesTages": {
-    "zahl": "20",
-    "text": "So viele Punkte machte Victor Wembanyama allein im ersten Viertel beim 109:91 der Spurs in Memphis. Am Ende waren es 35."
+    "zahl": "53",
+    "text": "So viele Jahre mussten die New York Knicks auf ihren nächsten Meistertitel warten. 2026 holte Jalen Brunson ihn – jetzt ist er Time-Sportler des Jahres."
   },
   "spielerDerWoche": {
     "name": "Victor Wembanyama",
@@ -91,131 +91,139 @@
     }
   },
   "werIst": {
-    "id": "2026-12-09",
+    "id": "2026-12-10",
     "fragen": [
       {
-        "liga": "BBL",
+        "liga": "NBA",
         "hinweise": [
-          "Am 8. Dezember 2026 traf er in Bosnien 6 von 10 Dreiern.",
-          "Mit 27 Punkten stellte er dabei eine neue Bestleistung für seinen Club auf.",
-          "Er spielt als Guard für ALBA BERLIN."
+          "Am College spielte er für UConn und gewann dort 2024 die Meisterschaft.",
+          "2025 wurde er zum besten Rookie der NBA gewählt.",
+          "Im Halbfinale des NBA Cups 2026 machte er 20 Punkte neben Victor Wembanyama."
         ],
         "antworten": [
-          "Martin Hermannsson",
-          "Jonas Mattisseck",
-          "Jack Kayil"
+          "Dylan Harper",
+          "Stephon Castle",
+          "Devin Vassell"
         ],
-        "richtig": 2,
-        "erklaerung": "Jack Kayil machte beim 98:84 in Igokea 27 Punkte – seine Bestleistung für ALBA."
+        "richtig": 1,
+        "erklaerung": "Stephon Castle spielt für die San Antonio Spurs und war 2025 Rookie des Jahres."
       },
       {
         "liga": "NBA-Legende",
         "hinweise": [
-          "Er spielte für Philadelphia, Phoenix und Houston.",
-          "1993 wurde er mit den Phoenix Suns zum MVP gewählt.",
-          "1992 gewann er mit dem Dream Team Olympia-Gold. Sein Spitzname war „Sir Charles“."
+          "Sein Spitzname war „Flash“, er trug die Nummer 3.",
+          "2006 wurde er zum besten Spieler der Finals gewählt.",
+          "Er gewann drei Titel mit den Miami Heat, zwei davon zusammen mit LeBron James."
         ],
         "antworten": [
-          "Karl Malone",
-          "Charles Barkley",
-          "Shawn Kemp"
+          "Dwyane Wade",
+          "Ray Allen",
+          "Vince Carter"
         ],
-        "richtig": 1,
-        "erklaerung": "Charles Barkley war trotz nur 1,98 Meter Größe einer der besten Rebounder der NBA."
+        "richtig": 0,
+        "erklaerung": "Dwyane Wade ist eine Legende der Miami Heat und holte dort drei Meistertitel."
+      },
+      {
+        "liga": "NBA-Legende",
+        "hinweise": [
+          "1992 spielte er im Dream Team bei Olympia.",
+          "Bei den Chicago Bulls trug er die Nummer 33.",
+          "Er gewann sechs NBA-Titel – alle zusammen mit Michael Jordan."
+        ],
+        "antworten": [
+          "Horace Grant",
+          "Dennis Rodman",
+          "Scottie Pippen"
+        ],
+        "richtig": 2,
+        "erklaerung": "Scottie Pippen war der wichtigste Partner von Michael Jordan bei allen sechs Titeln der Bulls."
       },
       {
         "liga": "NBA",
         "hinweise": [
-          "Er spielte am College für Kentucky.",
-          "2015 wurde er an Nummer 13 gedraftet, von den Phoenix Suns.",
-          "Mit erst 20 Jahren machte er 2017 70 Punkte in einem Spiel gegen Boston."
+          "Am College spielte er für USC in Los Angeles.",
+          "2025 wurde er zum besten Verteidiger der NBA gewählt.",
+          "Der lange Center spielt seit 2021 für die Cleveland Cavaliers."
         ],
         "antworten": [
-          "Devin Booker",
-          "Zach LaVine",
-          "Donovan Mitchell"
+          "Jarrett Allen",
+          "Evan Mobley",
+          "Jaren Jackson Jr."
         ],
-        "richtig": 0,
-        "erklaerung": "Devin Booker ist einer von wenigen Spielern, die in einem NBA-Spiel 70 Punkte gemacht haben."
+        "richtig": 1,
+        "erklaerung": "Evan Mobley ist für seine Blocks und seine Verteidigung bekannt."
+      },
+      {
+        "liga": "NBA",
+        "hinweise": [
+          "Am College spielte er für Oklahoma State.",
+          "2021 wurde er im Draft an Nummer 1 ausgewählt.",
+          "Er ist der Spielmacher der Detroit Pistons."
+        ],
+        "antworten": [
+          "Jalen Green",
+          "Jalen Suggs",
+          "Cade Cunningham"
+        ],
+        "richtig": 2,
+        "erklaerung": "Cade Cunningham war 2021 der Nummer-1-Pick und führt seitdem die Pistons an."
       },
       {
         "liga": "Deutschland",
         "hinweise": [
-          "2020 wurde sie im WNBA-Draft an Nummer 2 ausgewählt.",
-          "Ihre jüngere Schwester spielt ebenfalls in der WNBA.",
-          "Sie wuchs in Berlin auf und spielt für die deutsche Nationalmannschaft."
+          "Er wurde in Eisenach in Thüringen geboren.",
+          "In der Bundesliga spielte er für die Skyliners Frankfurt, danach unter anderem für Baskonia und ZSKA Moskau.",
+          "2023 wurde er mit Deutschland Weltmeister – als großer Spieler, der auch Dreier trifft."
         ],
         "antworten": [
-          "Leonie Fiebich",
-          "Satou Sabally",
-          "Marie Gülich"
-        ],
-        "richtig": 1,
-        "erklaerung": "Satou Sabally ist eine der besten deutschen Basketballerinnen. Ihre Schwester heißt Nyara."
-      },
-      {
-        "liga": "NBA-Legende",
-        "hinweise": [
-          "Er spielte 21 Jahre in der NBA – so viele Spiele wie er hat kaum jemand gemacht.",
-          "Sein Spitzname war „The Chief“.",
-          "Mit Larry Bird und Kevin McHale gewann er in den 1980ern drei Titel mit Boston."
-        ],
-        "antworten": [
-          "Bill Laimbeer",
-          "Kevin McHale",
-          "Robert Parish"
+          "Johannes Thiemann",
+          "Daniel Theis",
+          "Johannes Voigtmann"
         ],
         "richtig": 2,
-        "erklaerung": "Robert Parish war der Center der berühmten Celtics der 1980er Jahre. Er trug die Nummer 00."
+        "erklaerung": "Johannes Voigtmann gehörte zum deutschen Team, das 2023 Weltmeister wurde."
       },
       {
-        "liga": "NBA",
+        "liga": "Europa-Legende",
         "hinweise": [
-          "Er spielte am College für Oklahoma.",
-          "Am Draft-Abend 2018 wurde er gegen Luka Dončić getauscht.",
-          "Sein Spitzname ist „Ice Trae“."
+          "Mit 14 Jahren spielte er schon in der ersten spanischen Liga.",
+          "Mit 17 Jahren gewann er 2008 mit Spanien Olympia-Silber.",
+          "2019 wurde er mit Spanien Weltmeister und zum besten Spieler der WM gewählt."
         ],
         "antworten": [
-          "Ja Morant",
-          "Trae Young",
-          "Tyrese Haliburton"
-        ],
-        "richtig": 1,
-        "erklaerung": "Trae Young ist bekannt für seine weiten Dreier und viele Assists."
-      },
-      {
-        "liga": "NBA",
-        "hinweise": [
-          "Er kommt aus den USA, spielt aber für die Nationalmannschaft der Dominikanischen Republik.",
-          "2022 gewann er als Center den Dreier-Wettbewerb beim All-Star-Wochenende.",
-          "2015 wurde er von Minnesota an Nummer 1 gedraftet."
-        ],
-        "antworten": [
-          "Joel Embiid",
-          "Karl-Anthony Towns",
-          "Nikola Vučević"
-        ],
-        "richtig": 1,
-        "erklaerung": "Karl-Anthony Towns ist ein großer Center, der richtig gut von der Dreierlinie trifft."
-      },
-      {
-        "liga": "BBL",
-        "hinweise": [
-          "Am College spielte er für Missouri.",
-          "2009 wurde er mit seinem Team zum ersten Mal Deutscher Meister.",
-          "Er spielte 15 Jahre lang für die EWE Baskets Oldenburg."
-        ],
-        "antworten": [
-          "Rickey Paulding",
-          "Tyrese Rice",
-          "Chris Kramer"
+          "Ricky Rubio",
+          "Sergio Llull",
+          "Juan Carlos Navarro"
         ],
         "richtig": 0,
-        "erklaerung": "Rickey Paulding ist eine Legende in Oldenburg und spielte dort von 2007 bis 2022."
+        "erklaerung": "Ricky Rubio war schon als Jugendlicher ein Star und spielte später viele Jahre in der NBA."
+      },
+      {
+        "liga": "NBA",
+        "hinweise": [
+          "Am College spielte er für Rutgers.",
+          "Im Draft 2025 wurde er an Nummer 2 ausgewählt, direkt nach Cooper Flagg.",
+          "In der neuen ESPN-Liste der besten Spieler unter 25 steht er auf Platz 3."
+        ],
+        "antworten": [
+          "VJ Edgecombe",
+          "Dylan Harper",
+          "Ace Bailey"
+        ],
+        "richtig": 1,
+        "erklaerung": "Dylan Harper spielt bei den San Antonio Spurs zusammen mit Victor Wembanyama."
       }
     ]
   },
   "werGestellt": [
+    "Stephon Castle",
+    "Dwyane Wade",
+    "Scottie Pippen",
+    "Evan Mobley",
+    "Cade Cunningham",
+    "Johannes Voigtmann",
+    "Ricky Rubio",
+    "Dylan Harper",
     "Jack Kayil",
     "Charles Barkley",
     "Devin Booker",
@@ -407,17 +415,276 @@
     "Vince Carter",
     "Oscar da Silva",
     "Justin Simon",
-    "Jaylen Brown",
-    "Tyrese Proctor",
-    "Wilt Chamberlain",
-    "Martin Hermannsson",
-    "Klay Thompson",
-    "Maodo Lô",
-    "Tony Parker",
-    "Dikembe Mutombo",
-    "Chris Paul"
+    "Jaylen Brown"
   ],
   "news": [
+    {
+      "id": "2026-12-10-bamberg-aus-in-varese",
+      "liga": "BCL",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-10",
+      "tags": [],
+      "titel": "Aus in Varese: Für Bamberg ist die Champions League vorbei",
+      "teaser": "Zur Pause führte Bamberg noch mit 42:35. Doch im letzten Viertel drehte Varese das Spiel und gewann 79:70.",
+      "text": [
+        "Die Bamberg Baskets haben am Mittwochabend in Italien bei Pallacanestro Varese mit 70:79 verloren. Damit steht fest: Nach der Gruppenphase ist für Bamberg in der Champions League Schluss.",
+        "Dabei sah es lange gut aus. Zur Halbzeit führte Bamberg mit 42:35. Auch nach drei Vierteln lagen die Gäste noch knapp vorne, mit 59:57. Doch im Schlussviertel traf Varese viel besser. Die Italiener gewannen das letzte Viertel mit 22:11.",
+        "Bester Werfer des Spiels war Hunter Hale von Varese mit 20 Punkten. Bei Bamberg kamen Jordan Wright auf 14 und Richard Balint auf 13 Punkte. Mylik Wilson holte 12 Rebounds.",
+        "Bamberg hat in Gruppe D nach fünf Spielen noch keinen Sieg. Auch mit einem Sieg im letzten Spiel gegen Peristeri am 22. Dezember kann das Team nicht mehr Dritter werden. In der Bundesliga läuft es besser: Dort gewann Bamberg am Montag mit 105:84 in Ulm."
+      ],
+      "fakten": [
+        "Endstand: Varese 79, Bamberg 70",
+        "Halbzeit: 35:42",
+        "Letztes Viertel: 22:11 für Varese",
+        "Hunter Hale (Varese): 20 Punkte",
+        "Jordan Wright (Bamberg): 14 Punkte",
+        "Mylik Wilson (Bamberg): 12 Rebounds"
+      ],
+      "quellen": [
+        "championsleague.basketball"
+      ],
+      "teams": [
+        "BAM",
+        "VAR",
+        "PERI",
+        "UCAM"
+      ],
+      "spieler": []
+    },
+    {
+      "id": "2026-12-10-bcl-rytas-spartak-gruppensieger",
+      "liga": "BCL",
+      "lang": "de",
+      "motiv": "jubel",
+      "datum": "2026-12-10",
+      "tags": [],
+      "titel": "Aufholjagd: Rytas und Spartak sind Gruppensieger",
+      "teaser": "Rytas Vilnius lag bei Trabzonspor zur Pause mit 11 Punkten hinten – und gewann noch 84:81. Auch Spartak Subotica ist durch.",
+      "text": [
+        "In der Champions League stehen zwei weitere Gruppensieger fest: Rytas Vilnius aus Litauen und Spartak Subotica aus Serbien. Beide können vom ersten Platz nicht mehr verdrängt werden. Damit sind sie direkt im Achtelfinale.",
+        "Rytas musste dafür richtig kämpfen. Bei Trabzonspor lagen die Litauer zur Pause mit 36:47 hinten. Nach der Halbzeit holten sie Punkt für Punkt auf und gewannen am Ende mit 84:81. Augustas Marciulionis machte 14 Punkte und verteilte 10 Assists – ein Double-Double.",
+        "Bei Trabzonspor hatte Yigit Arslan einen tollen Abend: Er traf 7 von 9 Dreiern und machte 23 Punkte. Zum Sieg reichte es trotzdem nicht.",
+        "Spartak Subotica gewann bei Hapoel Holon mit 75:69. Center Alen Omic holte 16 Punkte und 12 Rebounds. In Gruppe A gewann außerdem Nanterre knapp mit 84:81 gegen Sabah Baku. Xavier Castaneda machte 23 Punkte für die Franzosen."
+      ],
+      "fakten": [
+        "Trabzonspor – Rytas 81:84 (Halbzeit 47:36)",
+        "Augustas Marciulionis: 14 Punkte, 10 Assists",
+        "Yigit Arslan (Trabzonspor): 23 Punkte, 7 von 9 Dreiern",
+        "Hapoel Holon – Spartak Subotica 69:75",
+        "Alen Omic: 16 Punkte, 12 Rebounds",
+        "Nanterre – Sabah Baku 84:81"
+      ],
+      "quellen": [
+        "championsleague.basketball"
+      ],
+      "teams": [
+        "RYT",
+        "TS",
+        "SPA",
+        "HOL",
+        "NTR",
+        "SAB"
+      ],
+      "spieler": []
+    },
+    {
+      "id": "2026-12-10-brunson-athlete-of-the-year",
+      "liga": "NBA",
+      "lang": "en",
+      "motiv": "pokal",
+      "datum": "2026-12-10",
+      "tags": [],
+      "titel": "Jalen Brunson is the Athlete of the Year",
+      "teaser": "Time magazine picks the Knicks star. Last season he won the NBA Cup and the NBA title.",
+      "text": [
+        "Jalen Brunson plays for the New York Knicks. On Wednesday, Time magazine named him its Athlete of the Year 2026.",
+        "Last season was very special for Brunson. First the Knicks won the NBA Cup. Then they won the NBA title – their first title in 53 years! In the Finals they beat Victor Wembanyama and the San Antonio Spurs in five games.",
+        "Brunson scored 32.6 points per game in the Finals. In Game 5 he scored 45 points. New York won 94:90, and Brunson was named Finals MVP.",
+        "Brunson is not the tallest or the fastest player. But he believes in himself, and he knows how to win. This season he scores 25.8 points per game."
+      ],
+      "fakten": [
+        "Time Athlete of the Year 2026: Jalen Brunson",
+        "Knicks: first NBA title in 53 years",
+        "Finals: 4 wins, 1 loss against the Spurs",
+        "Brunson in the Finals: 32.6 points per game",
+        "Game 5: 45 points, Knicks win 94:90"
+      ],
+      "vokabeln": [
+        {
+          "en": "athlete",
+          "de": "Sportler"
+        },
+        {
+          "en": "magazine",
+          "de": "Zeitschrift"
+        },
+        {
+          "en": "to believe in yourself",
+          "de": "an sich selbst glauben"
+        },
+        {
+          "en": "per game",
+          "de": "pro Spiel"
+        }
+      ],
+      "quellen": [
+        "ESPN",
+        "Time"
+      ],
+      "teams": [
+        "NYK",
+        "SAS"
+      ],
+      "spieler": [
+        "Jalen Brunson",
+        "Victor Wembanyama"
+      ]
+    },
+    {
+      "id": "2026-12-10-25-under-25-wembanyama",
+      "liga": "NBA",
+      "lang": "en",
+      "motiv": "zahlen",
+      "datum": "2026-12-10",
+      "tags": [],
+      "titel": "Who is the best young star? Wembanyama is number 1",
+      "teaser": "ESPN ranks the 25 best NBA players under 25. Two Spurs players are in the top 3.",
+      "text": [
+        "ESPN made a new list. It shows the 25 best NBA players who are younger than 25. The experts asked one question: Who can become the best player in the future?",
+        "Number 1 is Victor Wembanyama from the San Antonio Spurs. Number 2 is Cooper Flagg from the Dallas Mavericks. Dylan Harper, also from the Spurs, is number 3. Cameron Boozer from Memphis and Alperen Sengun from Houston are numbers 4 and 5.",
+        "There are six rookies on the list. The best rookie is AJ Dybantsa from the Washington Wizards. He is number 9, right behind Chet Holmgren from Oklahoma City. Golden State rookie Yaxel Lendeborg is number 24.",
+        "Franz Wagner from Orlando is not on the list. He is 25 years old now – too old for this ranking!"
+      ],
+      "fakten": [
+        "1. Victor Wembanyama (Spurs)",
+        "2. Cooper Flagg (Mavericks)",
+        "3. Dylan Harper (Spurs)",
+        "4. Cameron Boozer (Grizzlies)",
+        "5. Alperen Sengun (Rockets)",
+        "8. Chet Holmgren (Thunder), 9. AJ Dybantsa (Wizards)"
+      ],
+      "vokabeln": [
+        {
+          "en": "list",
+          "de": "Liste"
+        },
+        {
+          "en": "future",
+          "de": "Zukunft"
+        },
+        {
+          "en": "younger than",
+          "de": "jünger als"
+        },
+        {
+          "en": "too old",
+          "de": "zu alt"
+        }
+      ],
+      "quellen": [
+        "ESPN"
+      ],
+      "teams": [
+        "SAS",
+        "DAL",
+        "MEM",
+        "HOU",
+        "WAS",
+        "OKC",
+        "GSW",
+        "ORL"
+      ],
+      "spieler": [
+        "Victor Wembanyama",
+        "Cooper Flagg",
+        "Dylan Harper",
+        "Cameron Boozer",
+        "Alperen Sengun",
+        "AJ Dybantsa",
+        "Chet Holmgren",
+        "Yaxel Lendeborg",
+        "Franz Wagner"
+      ]
+    },
+    {
+      "id": "2026-12-10-murray-suns-debuet-gegen-okc",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-10",
+      "tags": [],
+      "titel": "Neuer Partner für Booker: Murray spielt erstmals für Phoenix – gegen OKC",
+      "teaser": "In der Nacht zu Freitag gibt Dejounte Murray sein Debüt für die Suns. Gegner ist Oklahoma City mit Isaiah Hartenstein.",
+      "text": [
+        "In der Nacht zu Freitag um 3 Uhr deutscher Zeit empfangen die Phoenix Suns die Oklahoma City Thunder. Für Phoenix wird dann zum ersten Mal Dejounte Murray auflaufen.",
+        "Die Suns hatten Murray in der vergangenen Woche von den New Orleans Pelicans geholt. Im Tausch ging Jalen Green nach New Orleans. Murray hatte vier Wochen lang nicht gespielt und musste erst wieder fit werden.",
+        "Murray soll vor allem Devin Booker helfen. Booker macht in dieser Saison 24,8 Punkte pro Spiel. Die beiden kennen sich gut – sie haben schon oft gegeneinander gespielt. Booker sagt, er freue sich auf seinen neuen Partner.",
+        "Beide Teams brauchen Siege. OKC, der Meister von 2025, hat bisher 11 Siege und 12 Niederlagen. Phoenix steht mit 10:12 knapp dahinter. Bei OKC sammelt Isaiah Hartenstein im Schnitt mehr als 11 Rebounds pro Spiel."
+      ],
+      "fakten": [
+        "Anwurf: Nacht zu Freitag, 3 Uhr deutscher Zeit",
+        "Tausch: Murray nach Phoenix, Jalen Green nach New Orleans",
+        "Devin Booker: 24,8 Punkte pro Spiel",
+        "Bilanz OKC: 11 Siege, 12 Niederlagen",
+        "Bilanz Phoenix: 10 Siege, 12 Niederlagen"
+      ],
+      "quellen": [
+        "ESPN"
+      ],
+      "teams": [
+        "PHX",
+        "OKC",
+        "NOP"
+      ],
+      "spieler": [
+        "Dejounte Murray",
+        "Devin Booker",
+        "Jalen Green",
+        "Isaiah Hartenstein"
+      ]
+    },
+    {
+      "id": "2026-12-10-pokal-viertelfinale-alba-bayern",
+      "liga": "BBL",
+      "lang": "de",
+      "motiv": "pokal",
+      "datum": "2026-12-10",
+      "tags": [],
+      "titel": "Pokal-Wochenende: ALBA muss nach Hagen, Bayern nach Würzburg",
+      "teaser": "Im deutschen Pokal stehen vier Viertelfinals an. Titelverteidiger Bamberg ist nicht mehr dabei.",
+      "text": [
+        "Am Wochenende geht es im Pokal um viel: Vier Viertelfinals stehen an. Wer gewinnt, ist im Halbfinale. Im Pokal gibt es kein Rückspiel – wer verliert, ist raus.",
+        "Am Samstag spielen zuerst Bonn und Frankfurt gegeneinander (18:30 Uhr). Danach muss der FC Bayern in Würzburg ran (20:00 Uhr). Am Sonntag empfängt Chemnitz um 15:00 Uhr Vechta. Um 18:00 Uhr spielt ALBA BERLIN in Hagen.",
+        "In der Bundesliga sind die Rollen klar verteilt: Bayern ist mit 10 Siegen und nur 1 Niederlage Tabellenführer, Würzburg steht auf Platz 13. ALBA ist Neunter, Hagen Sechzehnter. Doch im Pokal ist alles möglich.",
+        "Den Pokal holte im Frühjahr 2026 Bamberg. Diesmal ist der Titelverteidiger nicht unter den letzten acht Teams. Für die Bayern ist es eine volle Woche: Heute Abend um 20:30 Uhr spielen sie in der Euroleague bei Olimpia Mailand. Mailand ist dort Sechzehnter, Bayern Siebzehnter."
+      ],
+      "fakten": [
+        "Sa., 18:30 Uhr: Bonn – Frankfurt",
+        "Sa., 20:00 Uhr: Würzburg – FC Bayern",
+        "So., 15:00 Uhr: Chemnitz – Vechta",
+        "So., 18:00 Uhr: Hagen – ALBA",
+        "Pokalsieger 2026: Bamberg",
+        "Alle Pokalspiele live bei DYN"
+      ],
+      "quellen": [
+        "easycredit-bbl.de",
+        "Wikipedia"
+      ],
+      "teams": [
+        "ALBA",
+        "HAG",
+        "FCB",
+        "WUE",
+        "BON",
+        "FRA",
+        "CHE",
+        "VEC",
+        "BAM",
+        "EA7"
+      ],
+      "spieler": []
+    },
     {
       "id": "2026-12-09-wembanyama-spurs-cup-finale",
       "liga": "NBA",
@@ -670,280 +937,94 @@
         "BAM"
       ],
       "spieler": []
-    },
-    {
-      "id": "2026-12-07-franz-wagner-37-cleveland",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "jubel",
-      "datum": "2026-12-07",
-      "tags": [],
-      "titel": "21 Punkte im letzten Viertel: Franz Wagner führt Orlando zum Sieg",
-      "teaser": "Franz Wagner macht 37 Punkte in Cleveland. Die Magic gewinnen 118:105 und haben jetzt mehr Siege als Niederlagen.",
-      "text": [
-        "Die Orlando Magic spielten am Sonntag bei den Cleveland Cavaliers. Lange war das Spiel eng. Nach drei Vierteln führte Orlando nur mit 78:72.",
-        "Dann kam das Schlussviertel von Franz Wagner. Der Berliner machte allein in diesem Viertel 21 Punkte. Mit neun Punkten am Stück brachte er Orlando mit 97:81 in Führung. Danach war das Spiel entschieden.",
-        "Am Ende hatte Franz Wagner 37 Punkte, 7 Rebounds und 7 Assists. Er traf 14 von 21 Würfen. Auch Tristan da Silva half mit: Er kam von der Bank und machte 14 Punkte mit 4 Dreiern.",
-        "Für Orlando ist der Sieg wichtig. Die Magic haben jetzt 11 Siege und 10 Niederlagen. Zum ersten Mal in dieser Saison haben sie mehr Siege als Niederlagen. Auswärts haben sie schon 10 von 14 Spielen gewonnen. Bei Cleveland war Donovan Mitchell mit 31 Punkten der beste Werfer."
-      ],
-      "fakten": [
-        "Endstand: Cavaliers 105, Magic 118",
-        "Franz Wagner: 37 Punkte (21 im 4. Viertel), 7 Rebounds, 7 Assists",
-        "Tristan da Silva: 14 Punkte, 4 Dreier",
-        "Desmond Bane: 20 Punkte",
-        "Donovan Mitchell (CLE): 31 Punkte, 8 Assists",
-        "Orlando: 11 Siege, 10 Niederlagen"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "ORL",
-        "CLE"
-      ],
-      "spieler": [
-        "Franz Wagner",
-        "Tristan da Silva",
-        "Desmond Bane",
-        "Wendell Carter Jr.",
-        "Jalen Suggs",
-        "Goga Bitadze",
-        "Donovan Mitchell",
-        "Peyton Watson",
-        "Jarrett Allen",
-        "James Harden"
-      ]
-    },
-    {
-      "id": "2026-12-07-lakers-gewinnen-in-okc",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "duell",
-      "datum": "2026-12-07",
-      "tags": [],
-      "titel": "Knapp verloren: Thunder unterliegen den Lakers 113:117",
-      "teaser": "Oklahoma City führt lange, doch am Ende gewinnen die Lakers. Isaiah Hartenstein holt 13 Rebounds.",
-      "text": [
-        "Es war das erste Duell seit den Playoffs im Mai. Damals hatte Oklahoma City die Lakers glatt besiegt. Diesmal gewann Los Angeles mit 117:113.",
-        "Die Thunder trafen am Anfang viele Dreier und führten nach dem ersten Viertel 38:34. Vor dem letzten Viertel lagen sie mit 86:84 vorne. Doch dann drehten die Lakers das Spiel. Austin Reaves machte 12 seiner 26 Punkte im Schlussviertel.",
-        "29 Sekunden vor Schluss traf Walker Kessler zur Führung der Lakers. Shai Gilgeous-Alexander hätte danach ausgleichen können, doch sein Wurf ging daneben. Er kam auf 23 Punkte und 13 Assists. Jared McCain machte 21 Punkte.",
-        "Isaiah Hartenstein spielte 30 Minuten. Er holte 13 Rebounds und machte 8 Punkte. Bei den Lakers war Luka Dončić mit 27 Punkten und 10 Rebounds der beste Werfer. OKC fehlen weiter drei Stammspieler, die verletzt ausfallen. Die Thunder haben jetzt 11 Siege und 12 Niederlagen."
-      ],
-      "fakten": [
-        "Endstand: Thunder 113, Lakers 117",
-        "Shai Gilgeous-Alexander: 23 Punkte, 13 Assists",
-        "Jared McCain: 21 Punkte, 4 Dreier",
-        "Isaiah Hartenstein: 8 Punkte, 13 Rebounds",
-        "Luka Dončić (LAL): 27 Punkte, 10 Rebounds, 8 Assists",
-        "Austin Reaves (LAL): 26 Punkte"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "OKC",
-        "LAL"
-      ],
-      "spieler": [
-        "Shai Gilgeous-Alexander",
-        "Jared McCain",
-        "Ajay Mitchell",
-        "Aday Mara",
-        "Isaiah Hartenstein",
-        "Alex Caruso",
-        "Kenrich Williams",
-        "Luka Dončić",
-        "Austin Reaves",
-        "Ziaire Williams",
-        "Walker Kessler"
-      ]
-    },
-    {
-      "id": "2026-12-07-davis-wizards-schlagen-knicks",
-      "liga": "NBA",
-      "lang": "en",
-      "motiv": "block",
-      "datum": "2026-12-07",
-      "tags": [],
-      "titel": "Anthony Davis is too strong for the Knicks",
-      "teaser": "Davis scores 37 points and gets 16 rebounds. The Wizards win 115:112 in New York.",
-      "text": [
-        "The Washington Wizards played at Madison Square Garden in New York on Sunday. The Knicks are the NBA champions, but Washington won 115:112.",
-        "Anthony Davis was the big star. He scored 25 points in the first half. At the end he had 37 points and 16 rebounds. Rookie AJ Dybantsa scored 22 points. He was the number one pick in the draft, and it was his first game in New York.",
-        "Jalen Brunson also scored 37 points for the Knicks. Karl-Anthony Towns had 20 points and 13 rebounds. But the Knicks lost for the fifth time in a row. For Washington, it was the first win against the Knicks in 13 games."
-      ],
-      "fakten": [
-        "Final score: Knicks 112, Wizards 115",
-        "Anthony Davis: 37 points, 16 rebounds",
-        "AJ Dybantsa: 22 points, 8 rebounds",
-        "Trae Young: 15 points, 12 assists",
-        "Jalen Brunson (NYK): 37 points",
-        "Knicks: 5 losses in a row"
-      ],
-      "vokabeln": [
-        {
-          "en": "the first half",
-          "de": "die erste Halbzeit"
-        },
-        {
-          "en": "pick",
-          "de": "Auswahl im Draft"
-        },
-        {
-          "en": "in a row",
-          "de": "hintereinander"
-        },
-        {
-          "en": "too strong",
-          "de": "zu stark"
-        }
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "WAS",
-        "NYK"
-      ],
-      "spieler": [
-        "Anthony Davis",
-        "AJ Dybantsa",
-        "Kyshawn George",
-        "Trae Young",
-        "Jalen Brunson",
-        "Karl-Anthony Towns",
-        "Josh Hart",
-        "Mikal Bridges"
-      ]
-    },
-    {
-      "id": "2026-12-07-jokic-triple-double-204",
-      "liga": "NBA",
-      "lang": "en",
-      "motiv": "zahlen",
-      "datum": "2026-12-07",
-      "tags": [],
-      "titel": "Jokić gets triple-double number 204",
-      "teaser": "Nikola Jokić has 30 points, 13 rebounds and 10 assists. Now only Russell Westbrook has more triple-doubles.",
-      "text": [
-        "The Denver Nuggets beat the Sacramento Kings 115:102 on Sunday. Nikola Jokić played a great game again. He had 30 points, 13 rebounds and 10 assists. That is a triple-double.",
-        "It was the 204th triple-double of his career. Only Russell Westbrook has more: 209. Jokić needs only five more to tie the record.",
-        "The 10th assist came late. A first assist did not count after a video review. But 35 seconds before the end, Jokić passed to DeMar DeRozan, and DeRozan scored. Denver never trailed in this game."
-      ],
-      "fakten": [
-        "Final score: Nuggets 115, Kings 102",
-        "Nikola Jokić: 30 points, 13 rebounds, 10 assists",
-        "Career triple-doubles: Jokić 204, record: Russell Westbrook 209",
-        "DeMar DeRozan: 19 points",
-        "De'Andre Hunter (SAC): 26 points, 10 rebounds"
-      ],
-      "vokabeln": [
-        {
-          "en": "career",
-          "de": "Karriere"
-        },
-        {
-          "en": "to tie the record",
-          "de": "den Rekord einstellen"
-        },
-        {
-          "en": "video review",
-          "de": "Videobeweis"
-        },
-        {
-          "en": "to trail",
-          "de": "hinten liegen"
-        }
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "DEN",
-        "SAC"
-      ],
-      "spieler": [
-        "Nikola Jokić",
-        "DeMar DeRozan",
-        "Jamal Murray",
-        "De'Andre Hunter",
-        "Darius Acuff Jr."
-      ]
-    },
-    {
-      "id": "2026-12-07-alba-17-0-lauf-weissenfels",
-      "liga": "BBL",
-      "lang": "de",
-      "motiv": "jubel",
-      "datum": "2026-12-07",
-      "tags": [],
-      "titel": "17:0-Lauf: ALBA dreht das Spiel in Weißenfels",
-      "teaser": "ALBA liegt lange hinten, gewinnt aber beim MBC mit 79:71. Martin Hermannsson lenkt das Spiel.",
-      "text": [
-        "Am Nikolaustag spielte ALBA Berlin beim Mitteldeutschen BC in Weißenfels. Die Halle war ausverkauft, und die Gastgeber spielten stark. Zur Pause führte der MBC mit 46:34.",
-        "Mehr als 25 Minuten lang lag ALBA hinten. Beim Stand von 43:55 begann dann die große Aufholjagd: ALBA machte 17 Punkte am Stück, der MBC keinen einzigen. Danach führten die Berliner. Das letzte Viertel gewann ALBA mit 21:16, am Ende stand es 79:71.",
-        "Bester Werfer bei ALBA war Brandon Angel mit 16 Punkten. Justin Bean machte 14 Punkte und holte 10 Rebounds. Martin Hermannsson verteilte 6 Assists. Beim MBC traf Spencer Reaves für 21 Punkte. ALBA hat jetzt 6 Siege und 5 Niederlagen. Am Dienstag spielt ALBA in der Champions League bei Igokea."
-      ],
-      "fakten": [
-        "Endstand: MBC 71, ALBA 79",
-        "Pause: 46:34 für den MBC",
-        "17:0-Lauf von ALBA ab dem Stand von 43:55",
-        "Brandon Angel: 16 Punkte",
-        "Justin Bean: 14 Punkte, 10 Rebounds",
-        "Spencer Reaves (MBC): 21 Punkte"
-      ],
-      "quellen": [
-        "easycredit-bbl.de"
-      ],
-      "teams": [
-        "ALBA",
-        "MBC",
-        "IGO"
-      ],
-      "spieler": []
-    },
-    {
-      "id": "2026-12-07-bayern-gewinnt-spitzenspiel",
-      "liga": "BBL",
-      "lang": "de",
-      "motiv": "pokal",
-      "datum": "2026-12-07",
-      "tags": [],
-      "titel": "Bayern gewinnt das Spitzenspiel, Trier und Frankfurt siegen hoch",
-      "teaser": "Der FC Bayern schlägt Bonn 78:72 und bleibt Tabellenführer. Niels Giffey verfehlt nur einen Wurf.",
-      "text": [
-        "Erster gegen Vierter: Der FC Bayern empfing die Telekom Baskets Bonn. Im dritten Viertel führte Bonn mit 58:51. Dann machten die Bayern elf Punkte am Stück und holten sich die Führung zurück. Am Ende gewann München mit 78:72.",
-        "Bester Bayern-Werfer war Niels Giffey. Er traf 7 von 8 Würfen und machte 16 Punkte. Bei Bonn kam Joel Aminu auf 17 Punkte. Er traf drei Dreier und hat jetzt 200 Dreier in seiner Bundesliga-Karriere. Die Bayern haben 10 von 11 Spielen gewonnen.",
-        "Die Gladiators Trier gewannen in Oldenburg sogar mit 101:77. Sie führten vom Anfang bis zum Ende. Austin Crowley machte 21 Punkte. Trier ist jetzt Tabellenzweiter.",
-        "Auch Frankfurt siegte deutlich: 100:87 in Braunschweig. Schon nach dem ersten Viertel stand es 34:13 für die Skyliners. Judah Mintz war mit 21 Punkten der beste Werfer."
-      ],
-      "fakten": [
-        "FC Bayern 78, Bonn 72",
-        "Niels Giffey: 16 Punkte, 7 von 8 Würfen",
-        "Joel Aminu (Bonn): 17 Punkte, 200. Bundesliga-Dreier",
-        "Oldenburg 77, Trier 101 – Austin Crowley: 21 Punkte",
-        "Braunschweig 87, Frankfurt 100 – Judah Mintz: 21 Punkte",
-        "Tabelle: 1. Bayern (10-1), 2. Trier (8-2), 3. Rostock (8-3)"
-      ],
-      "quellen": [
-        "easycredit-bbl.de"
-      ],
-      "teams": [
-        "FCB",
-        "BON",
-        "TRI",
-        "OLD",
-        "FRA",
-        "BRA"
-      ],
-      "spieler": []
     }
   ],
   "ergebnisse": [
+    {
+      "liga": "BCL",
+      "datum": "2026-12-09",
+      "runde": "Champions League · Gruppe D",
+      "heim": "VAR",
+      "gast": "BAM",
+      "heimPkt": 79,
+      "gastPkt": 70,
+      "newsId": "2026-12-10-bamberg-aus-in-varese",
+      "bericht": {
+        "text": [
+          "Bamberg führte zur Pause mit 42:35 und lag auch nach drei Vierteln noch knapp vorne. Im letzten Viertel traf Varese aber viel besser und gewann es mit 22:11.",
+          "Durch die Niederlage ist Bamberg in Gruppe D raus. Das letzte Gruppenspiel gegen Peristeri ist am 22. Dezember."
+        ],
+        "highlights": [
+          "Hunter Hale (Varese): 20 Punkte",
+          "Jordan Wright (Bamberg): 14 Punkte",
+          "Richard Balint (Bamberg): 13 Punkte, 3 Dreier",
+          "Mylik Wilson (Bamberg): 12 Rebounds"
+        ]
+      }
+    },
+    {
+      "liga": "BCL",
+      "datum": "2026-12-09",
+      "runde": "Champions League · Gruppe A",
+      "heim": "TS",
+      "gast": "RYT",
+      "heimPkt": 81,
+      "gastPkt": 84,
+      "newsId": "2026-12-10-bcl-rytas-spartak-gruppensieger",
+      "bericht": {
+        "text": [
+          "Zur Pause lag Rytas mit 36:47 hinten. Nach der Halbzeit holten die Litauer auf und gewannen am Ende knapp mit 84:81.",
+          "Mit dem Sieg ist Rytas sicher Gruppensieger und steht direkt im Achtelfinale."
+        ],
+        "highlights": [
+          "Yigit Arslan (Trabzonspor): 23 Punkte, 7 von 9 Dreiern",
+          "Augustas Marciulionis (Rytas): 14 Punkte, 10 Assists",
+          "Arturas Gudaitis (Rytas): 15 Punkte"
+        ]
+      }
+    },
+    {
+      "liga": "BCL",
+      "datum": "2026-12-09",
+      "runde": "Champions League · Gruppe A",
+      "heim": "NTR",
+      "gast": "SAB",
+      "heimPkt": 84,
+      "gastPkt": 81,
+      "newsId": "2026-12-10-bcl-rytas-spartak-gruppensieger",
+      "bericht": {
+        "text": [
+          "Nanterre lag nach jedem Viertel vorne und rettete am Ende einen knappen 84:81-Sieg ins Ziel.",
+          "In Gruppe A haben jetzt Nanterre, Sabah Baku und Trabzonspor je 2 Siege und 3 Niederlagen. Das letzte Spiel entscheidet über die Play-In-Plätze."
+        ],
+        "highlights": [
+          "Xavier Castaneda (Nanterre): 23 Punkte, 5 Dreier",
+          "Nick Perkins (Sabah): 19 Punkte",
+          "Gerry Blakes (Sabah): 12 Punkte, 10 Rebounds, 7 Assists"
+        ]
+      }
+    },
+    {
+      "liga": "BCL",
+      "datum": "2026-12-09",
+      "runde": "Champions League · Gruppe F",
+      "heim": "HOL",
+      "gast": "SPA",
+      "heimPkt": 69,
+      "gastPkt": 75,
+      "newsId": "2026-12-10-bcl-rytas-spartak-gruppensieger",
+      "bericht": {
+        "text": [
+          "Spartak Subotica gewann bei Hapoel Holon mit 75:69 und ist damit sicher Gruppensieger in Gruppe F.",
+          "Vechta kann die Gruppe deshalb nicht mehr gewinnen. Im letzten Spiel gegen Spartak kämpft Vechta um einen Play-In-Platz."
+        ],
+        "highlights": [
+          "Alen Omic (Spartak): 16 Punkte, 12 Rebounds",
+          "Lester Medford (Holon): 15 Punkte, 8 Assists",
+          "Danilo Nikolic (Spartak): 13 Punkte, 8 Rebounds"
+        ]
+      }
+    },
     {
       "liga": "NBA",
       "datum": "2026-12-08",
@@ -1145,254 +1226,6 @@
       }
     },
     {
-      "liga": "NBA",
-      "datum": "2026-12-06",
-      "runde": "Regular Season",
-      "heim": "CLE",
-      "gast": "ORL",
-      "heimPkt": 105,
-      "gastPkt": 118,
-      "newsId": "2026-12-07-franz-wagner-37-cleveland",
-      "bericht": {
-        "text": [
-          "Lange war es eng, nach drei Vierteln führte Orlando 78:72. Dann drehte Franz Wagner auf: Allein im letzten Viertel machte er 21 Punkte.",
-          "Mit neun Punkten am Stück brachte er Orlando 97:81 nach vorne. Die Magic haben jetzt mehr Siege als Niederlagen."
-        ],
-        "highlights": [
-          "Franz Wagner: 37 Punkte, 7 Rebounds, 7 Assists",
-          "Tristan da Silva: 14 Punkte, 4 Dreier",
-          "Desmond Bane: 20 Punkte",
-          "Donovan Mitchell (CLE): 31 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-06",
-      "runde": "Regular Season",
-      "heim": "OKC",
-      "gast": "LAL",
-      "heimPkt": 113,
-      "gastPkt": 117,
-      "newsId": "2026-12-07-lakers-gewinnen-in-okc",
-      "bericht": {
-        "text": [
-          "OKC führte vor dem letzten Viertel 86:84. Dann drehten die Lakers das Spiel. 29 Sekunden vor Schluss traf Walker Kessler zur Führung.",
-          "Shai Gilgeous-Alexander verfehlte danach den Wurf zum Ausgleich."
-        ],
-        "highlights": [
-          "Shai Gilgeous-Alexander: 23 Punkte, 13 Assists",
-          "Jared McCain: 21 Punkte",
-          "Isaiah Hartenstein: 8 Punkte, 13 Rebounds",
-          "Luka Dončić (LAL): 27 Punkte, 10 Rebounds"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-06",
-      "runde": "Regular Season",
-      "heim": "NYK",
-      "gast": "WAS",
-      "heimPkt": 112,
-      "gastPkt": 115,
-      "newsId": "2026-12-07-davis-wizards-schlagen-knicks",
-      "bericht": {
-        "text": [
-          "Anthony Davis machte schon in der ersten Halbzeit 25 Punkte. Washington führte im letzten Viertel mit 12 Punkten und rettete den Sieg ins Ziel.",
-          "Die Knicks verloren zum fünften Mal hintereinander."
-        ],
-        "highlights": [
-          "Anthony Davis: 37 Punkte, 16 Rebounds",
-          "AJ Dybantsa: 22 Punkte",
-          "Trae Young: 15 Punkte, 12 Assists",
-          "Jalen Brunson (NYK): 37 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-06",
-      "runde": "Regular Season",
-      "heim": "MIN",
-      "gast": "LAC",
-      "heimPkt": 105,
-      "gastPkt": 104,
-      "bericht": {
-        "text": [
-          "Die Clippers führten kurz vor Schluss 104:101. 6,4 Sekunden vor dem Ende stopfte Jonathan Kuminga den Ball zum 105:104 in den Korb.",
-          "Der letzte Dreier der Clippers ging daneben."
-        ],
-        "highlights": [
-          "Jonathan Kuminga: 21 Punkte und der Sieg-Dunk",
-          "Terrence Shannon Jr.: 18 Punkte",
-          "Brandon Ingram (LAC): 35 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-06",
-      "runde": "Regular Season",
-      "heim": "DEN",
-      "gast": "SAC",
-      "heimPkt": 115,
-      "gastPkt": 102,
-      "newsId": "2026-12-07-jokic-triple-double-204",
-      "bericht": {
-        "text": [
-          "Denver lag nie hinten und führte zur Pause mit 20 Punkten. Nikola Jokić schaffte sein 204. Triple-Double.",
-          "Nur Russell Westbrook hat mehr (209)."
-        ],
-        "highlights": [
-          "Nikola Jokić: 30 Punkte, 13 Rebounds, 10 Assists",
-          "DeMar DeRozan: 19 Punkte",
-          "De'Andre Hunter (SAC): 26 Punkte, 10 Rebounds"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-06",
-      "runde": "Regular Season",
-      "heim": "HOU",
-      "gast": "PHX",
-      "heimPkt": 121,
-      "gastPkt": 110,
-      "bericht": {
-        "text": [
-          "Houston gewann das zweite Viertel 41:26 und führte zur Pause 72:51. Die Rockets haben 13 von 14 Heimspielen gewonnen – Bestwert in der NBA."
-        ],
-        "highlights": [
-          "Alperen Sengun: 35 Punkte, 12 Rebounds, 8 Assists",
-          "Jabari Smith Jr.: 20 Punkte",
-          "Dillon Brooks (PHX): 32 Punkte",
-          "Devin Booker (PHX): 31 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-06",
-      "runde": "Regular Season",
-      "heim": "UTA",
-      "gast": "MIL",
-      "heimPkt": 136,
-      "gastPkt": 109,
-      "bericht": {
-        "text": [
-          "Utah gewann das letzte Viertel 44:26. Mit 136 Punkten stellten die Jazz einen Saisonbestwert auf."
-        ],
-        "highlights": [
-          "Ace Bailey: 23 Punkte",
-          "Keyonte George: 22 Punkte, 7 Assists",
-          "Darryn Peterson: 21 Punkte",
-          "Tyler Herro (MIL): 20 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "BBL",
-      "datum": "2026-12-06",
-      "runde": "Hauptrunde",
-      "heim": "MBC",
-      "gast": "ALBA",
-      "heimPkt": 71,
-      "gastPkt": 79,
-      "newsId": "2026-12-07-alba-17-0-lauf-weissenfels",
-      "bericht": {
-        "text": [
-          "Der MBC führte zur Pause 46:34 und lag lange vorne. Beim Stand von 43:55 startete ALBA einen 17:0-Lauf und drehte das Spiel.",
-          "ALBA holte mehr Rebounds (49:42) und verlor seltener den Ball."
-        ],
-        "highlights": [
-          "Brandon Angel: 16 Punkte",
-          "Justin Bean: 14 Punkte, 10 Rebounds",
-          "Martin Hermannsson: 10 Punkte, 6 Assists",
-          "Spencer Reaves (MBC): 21 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "BBL",
-      "datum": "2026-12-06",
-      "runde": "Hauptrunde",
-      "heim": "FCB",
-      "gast": "BON",
-      "heimPkt": 78,
-      "gastPkt": 72,
-      "newsId": "2026-12-07-bayern-gewinnt-spitzenspiel",
-      "bericht": {
-        "text": [
-          "Bonn führte im dritten Viertel 58:51. Mit einem 11:0-Lauf holten sich die Bayern die Führung zurück und gaben sie nicht mehr her."
-        ],
-        "highlights": [
-          "Niels Giffey: 16 Punkte, 7 von 8 Würfen",
-          "Duane Washington Jr.: 15 Punkte",
-          "Joel Aminu (BON): 17 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "BBL",
-      "datum": "2026-12-06",
-      "runde": "Hauptrunde",
-      "heim": "OLD",
-      "gast": "TRI",
-      "heimPkt": 77,
-      "gastPkt": 101,
-      "newsId": "2026-12-07-bayern-gewinnt-spitzenspiel",
-      "bericht": {
-        "text": [
-          "Trier führte vom Anfang bis zum Ende, zeitweise mit 30 Punkten (87:57). Sechs Trierer machten zehn oder mehr Punkte."
-        ],
-        "highlights": [
-          "Austin Crowley: 21 Punkte",
-          "Jordan Roland: 14 Punkte",
-          "Jeremy Roach (OLD): 14 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "BBL",
-      "datum": "2026-12-06",
-      "runde": "Hauptrunde",
-      "heim": "BRA",
-      "gast": "FRA",
-      "heimPkt": 87,
-      "gastPkt": 100,
-      "newsId": "2026-12-07-bayern-gewinnt-spitzenspiel",
-      "bericht": {
-        "text": [
-          "Frankfurt gewann das erste Viertel 34:13. Braunschweig lief diesem Rückstand bis zum Ende hinterher."
-        ],
-        "highlights": [
-          "Judah Mintz: 21 Punkte",
-          "Till Pape: 16 Punkte",
-          "Radii Caisin: 16 Punkte, 7 Rebounds"
-        ]
-      }
-    },
-    {
-      "liga": "BBL",
-      "datum": "2026-12-06",
-      "runde": "Hauptrunde",
-      "heim": "HAG",
-      "gast": "JEN",
-      "heimPkt": 76,
-      "gastPkt": 74,
-      "bericht": {
-        "text": [
-          "In der letzten Minute wechselte die Führung viermal. Mit der Schlusssirene traf Trenton Gibson einen Dreier über das Brett zum 76:74."
-        ],
-        "highlights": [
-          "Trenton Gibson: 21 Punkte, Siegtreffer",
-          "Tyler Polley: 14 Punkte",
-          "Jemarl Baker Jr. und Ira Lee (JEN): je 19 Punkte"
-        ]
-      }
-    },
-    {
       "liga": "DBB",
       "datum": "2026-11-30",
       "runde": "WM-Quali · Gruppe K",
@@ -1436,34 +1269,6 @@
     }
   ],
   "spielplan": [
-    {
-      "liga": "BCL",
-      "zeit": "2026-12-09T18:00:00+01:00",
-      "heim": "TS",
-      "gast": "RYT",
-      "info": "Regular Season · Gruppe A"
-    },
-    {
-      "liga": "BCL",
-      "zeit": "2026-12-09T18:30:00+01:00",
-      "heim": "HOL",
-      "gast": "SPA",
-      "info": "Regular Season · Gruppe F"
-    },
-    {
-      "liga": "BCL",
-      "zeit": "2026-12-09T20:00:00+01:00",
-      "heim": "NTR",
-      "gast": "SAB",
-      "info": "Regular Season · Gruppe A"
-    },
-    {
-      "liga": "BCL",
-      "zeit": "2026-12-09T20:00:00+01:00",
-      "heim": "VAR",
-      "gast": "BAM",
-      "info": "Regular Season · Gruppe D"
-    },
     {
       "liga": "EL",
       "zeit": "2026-12-10T18:45:00+01:00",
@@ -1958,12 +1763,94 @@
       "heim": "BAS",
       "gast": "BAR",
       "info": "17. Runde"
+    },
+    {
+      "liga": "NBA",
+      "zeit": "2026-12-17T01:00:00+01:00",
+      "heim": "BOS",
+      "gast": "WAS"
+    },
+    {
+      "liga": "NBA",
+      "zeit": "2026-12-17T01:00:00+01:00",
+      "heim": "CHA",
+      "gast": "LAC",
+      "info": "mit Schröder und Steinbach"
+    },
+    {
+      "liga": "NBA",
+      "zeit": "2026-12-17T01:00:00+01:00",
+      "heim": "DET",
+      "gast": "PHX"
+    },
+    {
+      "liga": "NBA",
+      "zeit": "2026-12-17T01:00:00+01:00",
+      "heim": "IND",
+      "gast": "GSW"
+    },
+    {
+      "liga": "NBA",
+      "zeit": "2026-12-17T01:00:00+01:00",
+      "heim": "ORL",
+      "gast": "CLE",
+      "info": "mit F. Wagner und da Silva"
+    },
+    {
+      "liga": "NBA",
+      "zeit": "2026-12-17T01:30:00+01:00",
+      "heim": "BKN",
+      "gast": "DAL",
+      "info": "mit M. Wagner"
+    },
+    {
+      "liga": "NBA",
+      "zeit": "2026-12-17T01:30:00+01:00",
+      "heim": "TOR",
+      "gast": "SAS"
+    },
+    {
+      "liga": "NBA",
+      "zeit": "2026-12-17T02:00:00+01:00",
+      "heim": "CHI",
+      "gast": "UTA"
+    },
+    {
+      "liga": "NBA",
+      "zeit": "2026-12-17T02:00:00+01:00",
+      "heim": "MEM",
+      "gast": "MIA"
+    },
+    {
+      "liga": "NBA",
+      "zeit": "2026-12-17T02:00:00+01:00",
+      "heim": "NOP",
+      "gast": "NYK"
+    },
+    {
+      "liga": "NBA",
+      "zeit": "2026-12-17T02:00:00+01:00",
+      "heim": "OKC",
+      "gast": "SAC",
+      "info": "mit Hartenstein"
+    },
+    {
+      "liga": "NBA",
+      "zeit": "2026-12-17T02:30:00+01:00",
+      "heim": "HOU",
+      "gast": "MIL"
+    },
+    {
+      "liga": "NBA",
+      "zeit": "2026-12-17T03:30:00+01:00",
+      "heim": "MIN",
+      "gast": "LAL"
     }
   ],
   "tabellen": {
     "nbaWest": {
       "name": "NBA West",
-      "stand": "Stand: 09.12., 16:15 Uhr · nach allen Spielen vom 08.12. (US-Zeit), inkl. NBA-Cup-Halbfinals",
+      "stand": "Stand: 10.12., 06:15 Uhr · nach allen Spielen vom 08.12. (US-Zeit) · am 09.12. gab es keine NBA-Spiele",
       "zonen": [
         {
           "von": 1,
@@ -2059,7 +1946,7 @@
     },
     "nbaOst": {
       "name": "NBA Ost",
-      "stand": "Stand: 09.12., 16:15 Uhr · nach allen Spielen vom 08.12. (US-Zeit), inkl. NBA-Cup-Halbfinals",
+      "stand": "Stand: 10.12., 06:15 Uhr · nach allen Spielen vom 08.12. (US-Zeit) · am 09.12. gab es keine NBA-Spiele",
       "zonen": [
         {
           "von": 1,
@@ -2155,7 +2042,7 @@
     },
     "bbl": {
       "name": "BBL",
-      "stand": "nach den Spielen vom 07.12. (11. Spieltag komplett)",
+      "stand": "Stand: 10.12. · nach den Spielen vom 07.12. (11. Spieltag komplett) · am Wochenende ist Pokal",
       "zonen": [
         {
           "von": 1,
@@ -2272,7 +2159,7 @@
     },
     "euroleague": {
       "name": "Euroleague",
-      "stand": "Stand: nach der 15. Runde (04.12.) · weiter am 10.12.",
+      "stand": "Stand: 10.12. · nach der 15. Runde · heute beginnt die 16. Runde",
       "zonen": [
         {
           "von": 1,
@@ -2393,7 +2280,7 @@
     },
     "bcl": {
       "name": "Champions League",
-      "stand": "Regular Season · Stand: nach den Spielen vom 08.12. · weiter am 09.12.",
+      "stand": "Regular Season · Stand: nach den Spielen vom 09.12. · weiter am 15.12.",
       "zonen": [
         {
           "von": 1,
@@ -2415,22 +2302,22 @@
           "zeilen": [
             {
               "team": "RYT",
-              "s": 3,
+              "s": 4,
               "n": 1
             },
             {
               "team": "SAB",
               "s": 2,
-              "n": 2
+              "n": 3
             },
             {
               "team": "TS",
               "s": 2,
-              "n": 2
+              "n": 3
             },
             {
               "team": "NTR",
-              "s": 1,
+              "s": 2,
               "n": 3
             }
           ]
@@ -2500,13 +2387,13 @@
             },
             {
               "team": "VAR",
-              "s": 1,
+              "s": 2,
               "n": 3
             },
             {
               "team": "BAM",
               "s": 0,
-              "n": 4
+              "n": 5
             }
           ]
         },
@@ -2540,13 +2427,8 @@
           "zeilen": [
             {
               "team": "SPA",
-              "s": 3,
+              "s": 4,
               "n": 1
-            },
-            {
-              "team": "CHO",
-              "s": 2,
-              "n": 3
             },
             {
               "team": "VEC",
@@ -2554,9 +2436,14 @@
               "n": 3
             },
             {
+              "team": "CHO",
+              "s": 2,
+              "n": 3
+            },
+            {
               "team": "HOL",
               "s": 2,
-              "n": 2
+              "n": 3
             }
           ]
         },
@@ -2614,7 +2501,7 @@
     },
     "wmquali": {
       "name": "WM-Quali",
-      "stand": "Gruppe K · Endstand nach allen Spielen vom 30.11. (laut Sportschau)",
+      "stand": "Gruppe K · Stand: 10.12. · nach allen Spielen vom 30.11. (laut Sportschau)",
       "zonen": [
         {
           "von": 1,
@@ -2714,7 +2601,7 @@
         "reb": 3.1,
         "ast": 1.5
       },
-      "notiz": "Beim 101:109 gegen OKC spielte er nicht mit. Am Mittwoch geht es in Oklahoma City gleich noch einmal gegen OKC."
+      "notiz": "Brooklyn gewann zuletzt 118:91 in Chicago. In der Nacht zu Freitag kommt New Orleans nach Brooklyn."
     },
     {
       "name": "Dennis Schröder",
@@ -2742,7 +2629,7 @@
         "reb": 11.1,
         "ast": 3.6
       },
-      "notiz": "13 Rebounds und 8 Punkte gegen die Lakers."
+      "notiz": "In der Nacht zu Freitag spielt OKC in Phoenix. Dort gibt Dejounte Murray sein Debüt für die Suns."
     },
     {
       "name": "Tristan da Silva",
@@ -2795,7 +2682,7 @@
         "reb": 3.1,
         "ast": 6.0
       },
-      "notiz": "37 Punkte gegen Washington, doch die Knicks verloren zum fünften Mal in Folge."
+      "notiz": "Das Magazin Time hat ihn zum Sportler des Jahres 2026 gewählt."
     },
     {
       "name": "Luka Dončić",
@@ -2888,131 +2775,131 @@
   "quiz": [
     {
       "liga": "BBL",
-      "frage": "Wie viele Punkte machte Jack Kayil beim 98:84-Sieg von ALBA in Igokea?",
+      "frage": "Bamberg führte in Varese zur Halbzeit. Wie ging das Spiel am Ende aus?",
       "antworten": [
-        "19",
-        "23",
-        "27",
-        "31"
+        "Bamberg gewann mit 9 Punkten",
+        "Varese gewann 79:70",
+        "Bamberg gewann nach Verlängerung",
+        "Varese gewann nach Verlängerung"
       ],
-      "richtig": 2,
-      "erklaerung": "Jack Kayil machte 27 Punkte und traf 6 Dreier. So viele Punkte hatte er für ALBA noch nie gemacht."
+      "richtig": 1,
+      "erklaerung": "Varese gewann das letzte Viertel mit 22:11 und das Spiel mit 79:70. Damit ist Bamberg in der Champions League ausgeschieden."
     },
     {
       "liga": "NBA",
-      "frage": "Wie viele Punkte machte Jayson Tatum im Halbfinale des NBA Cup gegen Atlanta?",
+      "frage": "Wen hat das Magazin Time zum Sportler des Jahres 2026 gewählt?",
       "antworten": [
-        "27",
-        "30",
-        "33",
-        "36"
+        "Victor Wembanyama",
+        "Shai Gilgeous-Alexander",
+        "Jalen Brunson",
+        "Cooper Flagg"
       ],
       "richtig": 2,
-      "erklaerung": "Tatum machte 33 Punkte und traf 7 Dreier. Boston gewann 111:97 und steht im Finale."
+      "erklaerung": "Jalen Brunson gewann mit den Knicks den NBA Cup und den ersten Meistertitel seit 53 Jahren."
     },
     {
       "liga": "BBL",
       "art": "legacy",
-      "jahr": "1996",
-      "frage": "Welcher Verein gewann 1996 zum ersten Mal den deutschen Pokal?",
+      "jahr": "1968",
+      "frage": "Welcher Club gewann 1968 den deutschen Basketball-Pokal?",
       "antworten": [
-        "Ulm",
-        "Oldenburg",
-        "Würzburg",
-        "Ludwigsburg"
+        "MTV Gießen",
+        "FC Bayern München",
+        "TuS 04 Leverkusen",
+        "SSV Hagen"
       ],
-      "richtig": 0,
-      "erklaerung": "1996 holte Ulm seinen ersten Pokal. Damals hieß der Verein SSV Ratiopharm Ulm."
+      "richtig": 1,
+      "erklaerung": "Der FC Bayern München gewann 1968 den Pokal. Danach dauerte es genau 50 Jahre bis zum nächsten Pokalsieg der Bayern im Jahr 2018."
     },
     {
       "liga": "NBA",
       "art": "legacy",
-      "jahr": "1955",
-      "frage": "Die Syracuse Nationals wurden 1955 NBA-Meister. Wie heißt dieses Team heute?",
+      "jahr": "1990er",
+      "frage": "Welchen Spitznamen hatte Karl Malone von den Utah Jazz?",
       "antworten": [
+        "The Answer",
+        "The Dream",
+        "The Mailman",
+        "The Glove"
+      ],
+      "richtig": 2,
+      "erklaerung": "Karl Malone hieß „The Mailman“ – der Briefträger. Wie ein Briefträger lieferte er zuverlässig ab, Spiel für Spiel."
+    },
+    {
+      "liga": "BBL",
+      "frage": "Gegen wen spielt ALBA BERLIN am Sonntag im Pokal-Viertelfinale?",
+      "antworten": [
+        "Würzburg Baskets",
+        "NINERS Chemnitz",
+        "Telekom Baskets Bonn",
+        "Phoenix Hagen"
+      ],
+      "richtig": 3,
+      "erklaerung": "ALBA spielt am Sonntag um 18 Uhr in Hagen. Wer gewinnt, steht im Halbfinale."
+    },
+    {
+      "liga": "NBA",
+      "frage": "Gegen welches Team spielen die San Antonio Spurs im Finale des NBA Cups?",
+      "antworten": [
+        "Boston Celtics",
+        "Atlanta Hawks",
+        "Memphis Grizzlies",
+        "New York Knicks"
+      ],
+      "richtig": 0,
+      "erklaerung": "Boston schlug im Halbfinale Atlanta, die Spurs gewannen in Memphis. Das Finale ist in der Nacht zu Samstag."
+    },
+    {
+      "liga": "BBL",
+      "art": "legacy",
+      "jahr": "2000er",
+      "frage": "Welcher Club gewann 2004, 2005 und 2007 den deutschen Pokal?",
+      "antworten": [
+        "Skyliners Frankfurt",
+        "RheinEnergie Köln",
+        "Brose Baskets Bamberg",
+        "Artland Dragons"
+      ],
+      "richtig": 1,
+      "erklaerung": "RheinEnergie Köln holte in den 2000er-Jahren dreimal den Pokal. 2006 wurden die Kölner sogar Deutscher Meister."
+    },
+    {
+      "liga": "NBA",
+      "frage": "Zu welchem Team ist Dejounte Murray gerade gewechselt?",
+      "antworten": [
+        "Atlanta Hawks",
+        "New Orleans Pelicans",
         "Sacramento Kings",
-        "Detroit Pistons",
-        "Philadelphia 76ers",
-        "Atlanta Hawks"
+        "Phoenix Suns"
       ],
-      "richtig": 2,
-      "erklaerung": "Die Syracuse Nationals zogen 1963 nach Philadelphia um. Seitdem heißen sie Philadelphia 76ers."
+      "richtig": 3,
+      "erklaerung": "Murray kam von den New Orleans Pelicans zu den Phoenix Suns. Gegen OKC gibt er sein Debüt."
     },
     {
       "liga": "BBL",
-      "frage": "Gegen welches Team spielt ALBA am Sonntag im Pokal-Viertelfinale?",
+      "frage": "Welches Team führt die Tabelle der Bundesliga an?",
       "antworten": [
-        "Bamberg",
-        "Würzburg",
-        "Hagen",
-        "Chemnitz"
+        "FC Bayern München",
+        "ALBA BERLIN",
+        "Rostock Seawolves",
+        "Skyliners Frankfurt"
       ],
-      "richtig": 2,
-      "erklaerung": "ALBA spielt am Sonntag um 18 Uhr in Hagen. Der Sieger kommt ins Pokal-Halbfinale."
-    },
-    {
-      "liga": "NBA",
-      "frage": "Jayson Tatum hatte gegen Atlanta 33 Punkte und 10 Rebounds. Wie nennt man das?",
-      "antworten": [
-        "Triple-Double",
-        "Double-Double",
-        "Doppeldribbling",
-        "Buzzer-Beater"
-      ],
-      "richtig": 1,
-      "erklaerung": "Wer in zwei Werten mindestens 10 schafft, zum Beispiel Punkte und Rebounds, hat ein Double-Double."
-    },
-    {
-      "liga": "BBL",
-      "frage": "Wie viele Punkte machte RASTA Vechta beim Sieg gegen Cholet in der Champions League?",
-      "antworten": [
-        "97",
-        "101",
-        "107",
-        "111"
-      ],
-      "richtig": 2,
-      "erklaerung": "Vechta gewann 107:93 gegen Cholet aus Frankreich. Das war der zweite Sieg in der Gruppe."
+      "richtig": 0,
+      "erklaerung": "Der FC Bayern hat 10 Siege und nur 1 Niederlage und steht auf Platz 1."
     },
     {
       "liga": "NBA",
       "art": "legacy",
-      "jahr": "2002",
-      "frage": "Yao Ming aus China wurde 2002 als Nummer 1 im Draft ausgewählt. Von welchem Team?",
+      "jahr": "1951",
+      "frage": "In welcher Stadt fand 1951 das allererste NBA All-Star Game statt?",
       "antworten": [
-        "Houston Rockets",
-        "Chicago Bulls",
-        "Golden State Warriors",
-        "Denver Nuggets"
+        "New York",
+        "Chicago",
+        "Los Angeles",
+        "Boston"
       ],
-      "richtig": 0,
-      "erklaerung": "Die Houston Rockets wählten den 2,29 Meter großen Center Yao Ming 2002 an erster Stelle."
-    },
-    {
-      "liga": "BBL",
-      "art": "legacy",
-      "jahr": "2008",
-      "frage": "Welches Team aus Quakenbrück gewann 2008 den deutschen Pokal?",
-      "antworten": [
-        "Artland Dragons",
-        "Telekom Baskets",
-        "Skyliners",
-        "Walter Tigers"
-      ],
-      "richtig": 0,
-      "erklaerung": "Die Artland Dragons aus dem kleinen Ort Quakenbrück holten 2008 den Pokal."
-    },
-    {
-      "liga": "NBA",
-      "frage": "Welches Team stand vor den Cup-Halbfinals auf Platz 1 im Westen?",
-      "antworten": [
-        "Oklahoma City Thunder",
-        "San Antonio Spurs",
-        "Los Angeles Lakers",
-        "Houston Rockets"
-      ],
-      "richtig": 1,
-      "erklaerung": "Die San Antonio Spurs führen den Westen mit 19 Siegen und 5 Niederlagen an."
+      "richtig": 3,
+      "erklaerung": "Das erste All-Star Game wurde 1951 in Boston gespielt. Die Stars aus dem Osten gewannen gegen die Stars aus dem Westen."
     }
   ],
   "lexikon": [
@@ -3483,6 +3370,11 @@
       "begriff": "Start-Ziel-Sieg",
       "en": "wire-to-wire win",
       "erklaerung": "Ein Sieg, bei dem ein Team vom Anfang bis zum Ende des Spiels immer vorne liegt."
+    },
+    {
+      "begriff": "Pokal",
+      "en": "cup",
+      "erklaerung": "Ein Wettbewerb, bei dem jedes Spiel ein Endspiel ist: Wer verliert, scheidet aus. Am Ende bekommt der Sieger einen Pokal."
     }
   ],
   "teams": {
@@ -4113,24 +4005,44 @@
   },
   "auffaellig": [
     {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-12-08",
-      "titel": "Victor Wembanyama",
-      "team": "SAS",
-      "wert": "35 Punkte",
-      "grund": "Schon nach dem ersten Viertel hatte er 20 Punkte. Mit 35 Punkten und 14 Rebounds schoss er die Spurs ins Finale des NBA Cups.",
-      "newsId": "2026-12-09-wembanyama-spurs-cup-finale"
+      "art": "spiel",
+      "liga": "BCL",
+      "datum": "2026-12-09",
+      "heim": "TS",
+      "gast": "RYT",
+      "wert": "Aufholjagd",
+      "grund": "Zur Pause lag Rytas Vilnius mit 11 Punkten hinten. Am Ende gewannen die Litauer noch 84:81 und sind damit sicher Gruppensieger.",
+      "newsId": "2026-12-10-bcl-rytas-spartak-gruppensieger"
     },
     {
       "art": "spieler",
       "liga": "BCL",
-      "datum": "2026-12-08",
-      "titel": "Jack Kayil",
-      "team": "ALBA",
-      "wert": "27 Punkte",
-      "grund": "So viele Punkte hat er für ALBA noch nie in einem Spiel gemacht. Dazu traf er 6 von 10 Dreiern beim Sieg in Bosnien.",
-      "newsId": "2026-12-09-alba-kayil-igokea"
+      "datum": "2026-12-09",
+      "titel": "Yigit Arslan",
+      "team": "TS",
+      "wert": "7 von 9 Dreiern",
+      "grund": "Der Spieler von Trabzonspor traf fast jeden Wurf von draußen und machte 23 Punkte. Trotzdem verlor sein Team ganz knapp.",
+      "newsId": "2026-12-10-bcl-rytas-spartak-gruppensieger"
+    },
+    {
+      "art": "spiel",
+      "liga": "BCL",
+      "datum": "2026-12-09",
+      "heim": "VAR",
+      "gast": "BAM",
+      "wert": "22:11 im letzten Viertel",
+      "grund": "Bamberg führte nach drei Vierteln noch. Dann drehte Varese das Spiel – und für Bamberg ist die Champions League vorbei.",
+      "newsId": "2026-12-10-bamberg-aus-in-varese"
+    },
+    {
+      "art": "spieler",
+      "liga": "BCL",
+      "datum": "2026-12-09",
+      "titel": "Augustas Marciulionis",
+      "team": "RYT",
+      "wert": "14 Punkte, 10 Assists",
+      "grund": "Ein Double-Double mit zehn Vorlagen: Der Spielmacher führte Rytas bei der Aufholjagd in Trabzon zum Sieg.",
+      "newsId": "2026-12-10-bcl-rytas-spartak-gruppensieger"
     },
     {
       "art": "spieler",
@@ -4138,18 +4050,9 @@
       "datum": "2026-12-08",
       "titel": "Jayson Tatum",
       "team": "BOS",
-      "wert": "33 Punkte",
-      "grund": "Im Halbfinale des NBA Cup traf er 7 von 11 Dreiern und holte 10 Rebounds. Damit schoss er Boston ins Finale.",
+      "wert": "7 Dreier",
+      "grund": "So viele Dreier hat er in dieser Saison noch in keinem Spiel getroffen. Mit 33 Punkten schoss er Boston ins Finale des NBA Cups.",
       "newsId": "2026-12-09-nba-cup-finale"
-    },
-    {
-      "art": "spiel",
-      "liga": "BCL",
-      "datum": "2026-12-08",
-      "heim": "VEC",
-      "gast": "CHO",
-      "wert": "107 Punkte",
-      "grund": "RASTA Vechta knackte gegen Cholet aus Frankreich die 100-Punkte-Marke und holte den zweiten Sieg in der Gruppe."
     },
     {
       "art": "spieler",
@@ -4158,21 +4061,15 @@
       "titel": "Scottie Barnes",
       "team": "TOR",
       "wert": "54 Punkte",
-      "grund": "Sein Karrierebestwert – und so viele Punkte hat noch nie ein Raptors-Spieler in einem Spiel gemacht. Er stellte den Vereinsrekord ein.",
+      "grund": "Damit stellte er den Rekord der Toronto Raptors für die meisten Punkte in einem Spiel ein.",
       "newsId": "2026-12-08-barnes-54-punkte"
-    },
-    {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-12-07",
-      "titel": "Stephen Curry",
-      "team": "GSW",
-      "wert": "47 Punkte",
-      "grund": "Er hatte neun Spiele gefehlt und traf bei seiner Rückkehr gleich 9 von 12 Dreiern. Golden State gewann mit einem Punkt Vorsprung.",
-      "newsId": "2026-12-08-curry-47-comeback"
     }
   ],
   "legacyGestellt": [
+    "FC Bayern Pokalsieger (1968)",
+    "Karl Malone Spitzname The Mailman (1990er)",
+    "Köln Pokalsieger (2004, 2005, 2007)",
+    "Erstes All-Star Game in Boston (1951)",
     "Artland Dragons Pokalsieger (2008)",
     "Yao Ming Draft Nr. 1 Houston (2002)",
     "Ulm erster Pokalsieg (1996)",
@@ -4824,22 +4721,21 @@
     }
   ],
   "schiri": {
-    "id": "2026-12-09",
-    "titel": "Zu lange für den Freiwurf gebraucht",
-    "regel": "FIBA",
-    "situation": "Die Nummer 9 von Team Rot steht an der Freiwurflinie. Der Schiri gibt ihr den Ball. Sie tippt ihn auf, atmet tief durch, tippt noch einmal … Erst nach etwa 7 Sekunden wirft sie. Der Ball geht rein.",
+    "id": "2026-12-10",
+    "titel": "Laufen beim Einwurf nach einem Korb",
+    "regel": "beide",
+    "situation": "Team Blau hat gerade einen Korb geworfen. Lena von Team Rot holt den Ball und stellt sich hinter die Grundlinie. Bevor sie einwirft, läuft sie zwei Meter an der Grundlinie entlang. Dann passt sie den Ball zu ihrer Mitspielerin ins Feld.",
     "frage": "Was pfeifst du?",
     "antworten": [
-      "Der Punkt zählt, alles in Ordnung",
-      "Freiwurf-Verstoß: Der Punkt zählt nicht",
-      "Technisches Foul gegen Team Rot",
-      "Der Freiwurf wird wiederholt"
+      "Nichts – alles in Ordnung, weiterspielen",
+      "Einwurf-Fehler: Ball für Team Blau",
+      "Der Einwurf wird wiederholt"
     ],
-    "richtig": 1,
-    "erklaerung": "Nach FIBA-Regeln hat die Werferin 5 Sekunden Zeit, nachdem sie den Ball vom Schiri bekommen hat. Wirft sie später, ist das ein Freiwurf-Verstoß und der Punkt zählt nicht.",
-    "unterschied": "In der NBA hat man beim Freiwurf 10 Sekunden Zeit. Dort hätte der Punkt also gezählt."
+    "richtig": 0,
+    "erklaerung": "Nach einem Korb darf die Einwerferin an der Grundlinie entlanglaufen. Sie darf den Ball sogar einer Mitspielerin zuspielen, die ebenfalls hinter der Grundlinie steht. Sie muss aber innerhalb von 5 Sekunden einwerfen. Bei einem Einwurf an der Seitenlinie ist das anders: Dort darf man sich nur ganz wenig zur Seite bewegen."
   },
   "schiriGestellt": [
+    "Einwurf nach Korb: an der Grundlinie laufen erlaubt",
     "Freiwurf länger als 5 Sekunden (FIBA-Verstoß)",
     "Standbein vor dem Dribbling gehoben (Schrittfehler)",
     "Verteidiger zu lange in der Zone (NBA: technisches Foul)",
@@ -4885,58 +4781,61 @@
   ],
   "comic": {
     "datum": "2026-12-08",
-    "liga": "BCL",
-    "heim": "IGO",
-    "gast": "ALBA",
-    "newsId": "2026-12-09-alba-kayil-igokea",
-    "titel": "Kayils Dreier-Abend",
-    "untertitel": "Igokea – ALBA BERLIN · Champions League · Dienstag, 8. Dezember",
-    "erklaerung": "ALBA gewann in der Champions League bei Igokea in Bosnien mit 98:84. Jack Kayil machte 27 Punkte und traf 6 von 10 Dreiern – so viele Punkte hatte er für ALBA noch nie gemacht. Im Schlussviertel zogen die Berliner davon.",
+    "liga": "NBA",
+    "heim": "MEM",
+    "gast": "SAS",
+    "newsId": "2026-12-09-wembanyama-spurs-cup-finale",
+    "titel": "Wembys Wirbelwind-Start",
+    "untertitel": "Grizzlies – Spurs · NBA Cup, Halbfinale · Dienstag, 8. Dezember",
+    "erklaerung": "Die San Antonio Spurs gewannen das Halbfinale im NBA Cup bei den Memphis Grizzlies mit 109:91. Victor Wembanyama machte schon im ersten Viertel 20 Punkte. Am Ende hatte er 35 Punkte und 14 Rebounds – und die Spurs spielen im Finale gegen Boston.",
     "bilder": [
       {
         "szene": "ankunft",
-        "text": "Auswärtsspiel in Bosnien: Jack Kayil und ALBA sind bereit.",
+        "text": "Halbfinale in Memphis: Victor Wembanyama will mit den Spurs ins Finale.",
         "spieler": {
-          "name": "Jack Kayil",
-          "team": "ALBA"
+          "name": "Victor Wembanyama",
+          "team": "SAS",
+          "nr": "1"
         }
       },
       {
-        "szene": "wurf",
-        "text": "Starker Beginn: Hermannsson und Mattisseck treffen je einen Dreier.",
-        "sfx": "SWISH!",
-        "spieler": {
-          "name": "Martin Hermannsson",
-          "team": "ALBA"
-        },
-        "gegner": "IGO"
-      },
-      {
         "szene": "halle",
-        "text": "Doch Igokea hält dagegen. Die Fans machen mächtig Lärm.",
-        "label": "GO IGOKEA"
+        "text": "Die Halle ist voll. Wer heute gewinnt, spielt um den Pokal.",
+        "label": "NBA CUP"
       },
       {
         "szene": "wurf",
-        "text": "Im Schlussviertel wird Kayil heiß: Dreier um Dreier fällt.",
+        "text": "Von Anfang an trifft Wemby Wurf um Wurf.",
         "sfx": "SWISH!",
         "spieler": {
-          "name": "Jack Kayil",
-          "team": "ALBA"
+          "name": "Victor Wembanyama",
+          "team": "SAS",
+          "nr": "1"
         },
-        "gegner": "IGO"
+        "gegner": "MEM"
       },
       {
         "szene": "anzeige",
-        "text": "ALBA zieht davon und gewinnt deutlich.",
-        "tafel": "IGOKEA 84 : 98 ALBA",
-        "label": "ENDSTAND"
+        "text": "Nach zwölf Minuten hat Wemby schon 20 Punkte gemacht.",
+        "tafel": "GRIZZ 19 : 28 SPURS",
+        "label": "NACH DEM 1. VIERTEL"
+      },
+      {
+        "szene": "block",
+        "text": "Auch hinten ist er da: Drei Würfe blockt er an diesem Abend.",
+        "sfx": "BAMM!",
+        "spieler": {
+          "name": "Victor Wembanyama",
+          "team": "SAS",
+          "nr": "1"
+        },
+        "gegner": "MEM"
       },
       {
         "szene": "zahl",
-        "text": "Neue Bestleistung im ALBA-Trikot für Jack Kayil!",
-        "zahl": "27",
-        "label": "PUNKTE"
+        "text": "Endstand 109:91 – die Spurs stehen im Finale des NBA Cups!",
+        "zahl": "35",
+        "label": "PUNKTE UND 14 REBOUNDS"
       }
     ]
   }

@@ -2,6 +2,277 @@
   "hinweis": "Ältere Artikel, die aus data.json herausgefallen sind. Gleicher Aufbau wie data.json/news. Neueste zuerst; Artikel älter als 4 Wochen werden gelöscht.",
   "news": [
     {
+      "id": "2026-12-07-franz-wagner-37-cleveland",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "jubel",
+      "datum": "2026-12-07",
+      "tags": [],
+      "titel": "21 Punkte im letzten Viertel: Franz Wagner führt Orlando zum Sieg",
+      "teaser": "Franz Wagner macht 37 Punkte in Cleveland. Die Magic gewinnen 118:105 und haben jetzt mehr Siege als Niederlagen.",
+      "text": [
+        "Die Orlando Magic spielten am Sonntag bei den Cleveland Cavaliers. Lange war das Spiel eng. Nach drei Vierteln führte Orlando nur mit 78:72.",
+        "Dann kam das Schlussviertel von Franz Wagner. Der Berliner machte allein in diesem Viertel 21 Punkte. Mit neun Punkten am Stück brachte er Orlando mit 97:81 in Führung. Danach war das Spiel entschieden.",
+        "Am Ende hatte Franz Wagner 37 Punkte, 7 Rebounds und 7 Assists. Er traf 14 von 21 Würfen. Auch Tristan da Silva half mit: Er kam von der Bank und machte 14 Punkte mit 4 Dreiern.",
+        "Für Orlando ist der Sieg wichtig. Die Magic haben jetzt 11 Siege und 10 Niederlagen. Zum ersten Mal in dieser Saison haben sie mehr Siege als Niederlagen. Auswärts haben sie schon 10 von 14 Spielen gewonnen. Bei Cleveland war Donovan Mitchell mit 31 Punkten der beste Werfer."
+      ],
+      "fakten": [
+        "Endstand: Cavaliers 105, Magic 118",
+        "Franz Wagner: 37 Punkte (21 im 4. Viertel), 7 Rebounds, 7 Assists",
+        "Tristan da Silva: 14 Punkte, 4 Dreier",
+        "Desmond Bane: 20 Punkte",
+        "Donovan Mitchell (CLE): 31 Punkte, 8 Assists",
+        "Orlando: 11 Siege, 10 Niederlagen"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "teams": [
+        "ORL",
+        "CLE"
+      ],
+      "spieler": [
+        "Franz Wagner",
+        "Tristan da Silva",
+        "Desmond Bane",
+        "Wendell Carter Jr.",
+        "Jalen Suggs",
+        "Goga Bitadze",
+        "Donovan Mitchell",
+        "Peyton Watson",
+        "Jarrett Allen",
+        "James Harden"
+      ]
+    },
+    {
+      "id": "2026-12-07-lakers-gewinnen-in-okc",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-07",
+      "tags": [],
+      "titel": "Knapp verloren: Thunder unterliegen den Lakers 113:117",
+      "teaser": "Oklahoma City führt lange, doch am Ende gewinnen die Lakers. Isaiah Hartenstein holt 13 Rebounds.",
+      "text": [
+        "Es war das erste Duell seit den Playoffs im Mai. Damals hatte Oklahoma City die Lakers glatt besiegt. Diesmal gewann Los Angeles mit 117:113.",
+        "Die Thunder trafen am Anfang viele Dreier und führten nach dem ersten Viertel 38:34. Vor dem letzten Viertel lagen sie mit 86:84 vorne. Doch dann drehten die Lakers das Spiel. Austin Reaves machte 12 seiner 26 Punkte im Schlussviertel.",
+        "29 Sekunden vor Schluss traf Walker Kessler zur Führung der Lakers. Shai Gilgeous-Alexander hätte danach ausgleichen können, doch sein Wurf ging daneben. Er kam auf 23 Punkte und 13 Assists. Jared McCain machte 21 Punkte.",
+        "Isaiah Hartenstein spielte 30 Minuten. Er holte 13 Rebounds und machte 8 Punkte. Bei den Lakers war Luka Dončić mit 27 Punkten und 10 Rebounds der beste Werfer. OKC fehlen weiter drei Stammspieler, die verletzt ausfallen. Die Thunder haben jetzt 11 Siege und 12 Niederlagen."
+      ],
+      "fakten": [
+        "Endstand: Thunder 113, Lakers 117",
+        "Shai Gilgeous-Alexander: 23 Punkte, 13 Assists",
+        "Jared McCain: 21 Punkte, 4 Dreier",
+        "Isaiah Hartenstein: 8 Punkte, 13 Rebounds",
+        "Luka Dončić (LAL): 27 Punkte, 10 Rebounds, 8 Assists",
+        "Austin Reaves (LAL): 26 Punkte"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "teams": [
+        "OKC",
+        "LAL"
+      ],
+      "spieler": [
+        "Shai Gilgeous-Alexander",
+        "Jared McCain",
+        "Ajay Mitchell",
+        "Aday Mara",
+        "Isaiah Hartenstein",
+        "Alex Caruso",
+        "Kenrich Williams",
+        "Luka Dončić",
+        "Austin Reaves",
+        "Ziaire Williams",
+        "Walker Kessler"
+      ]
+    },
+    {
+      "id": "2026-12-07-davis-wizards-schlagen-knicks",
+      "liga": "NBA",
+      "lang": "en",
+      "motiv": "block",
+      "datum": "2026-12-07",
+      "tags": [],
+      "titel": "Anthony Davis is too strong for the Knicks",
+      "teaser": "Davis scores 37 points and gets 16 rebounds. The Wizards win 115:112 in New York.",
+      "text": [
+        "The Washington Wizards played at Madison Square Garden in New York on Sunday. The Knicks are the NBA champions, but Washington won 115:112.",
+        "Anthony Davis was the big star. He scored 25 points in the first half. At the end he had 37 points and 16 rebounds. Rookie AJ Dybantsa scored 22 points. He was the number one pick in the draft, and it was his first game in New York.",
+        "Jalen Brunson also scored 37 points for the Knicks. Karl-Anthony Towns had 20 points and 13 rebounds. But the Knicks lost for the fifth time in a row. For Washington, it was the first win against the Knicks in 13 games."
+      ],
+      "fakten": [
+        "Final score: Knicks 112, Wizards 115",
+        "Anthony Davis: 37 points, 16 rebounds",
+        "AJ Dybantsa: 22 points, 8 rebounds",
+        "Trae Young: 15 points, 12 assists",
+        "Jalen Brunson (NYK): 37 points",
+        "Knicks: 5 losses in a row"
+      ],
+      "vokabeln": [
+        {
+          "en": "the first half",
+          "de": "die erste Halbzeit"
+        },
+        {
+          "en": "pick",
+          "de": "Auswahl im Draft"
+        },
+        {
+          "en": "in a row",
+          "de": "hintereinander"
+        },
+        {
+          "en": "too strong",
+          "de": "zu stark"
+        }
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "teams": [
+        "WAS",
+        "NYK"
+      ],
+      "spieler": [
+        "Anthony Davis",
+        "AJ Dybantsa",
+        "Kyshawn George",
+        "Trae Young",
+        "Jalen Brunson",
+        "Karl-Anthony Towns",
+        "Josh Hart",
+        "Mikal Bridges"
+      ]
+    },
+    {
+      "id": "2026-12-07-jokic-triple-double-204",
+      "liga": "NBA",
+      "lang": "en",
+      "motiv": "zahlen",
+      "datum": "2026-12-07",
+      "tags": [],
+      "titel": "Jokić gets triple-double number 204",
+      "teaser": "Nikola Jokić has 30 points, 13 rebounds and 10 assists. Now only Russell Westbrook has more triple-doubles.",
+      "text": [
+        "The Denver Nuggets beat the Sacramento Kings 115:102 on Sunday. Nikola Jokić played a great game again. He had 30 points, 13 rebounds and 10 assists. That is a triple-double.",
+        "It was the 204th triple-double of his career. Only Russell Westbrook has more: 209. Jokić needs only five more to tie the record.",
+        "The 10th assist came late. A first assist did not count after a video review. But 35 seconds before the end, Jokić passed to DeMar DeRozan, and DeRozan scored. Denver never trailed in this game."
+      ],
+      "fakten": [
+        "Final score: Nuggets 115, Kings 102",
+        "Nikola Jokić: 30 points, 13 rebounds, 10 assists",
+        "Career triple-doubles: Jokić 204, record: Russell Westbrook 209",
+        "DeMar DeRozan: 19 points",
+        "De'Andre Hunter (SAC): 26 points, 10 rebounds"
+      ],
+      "vokabeln": [
+        {
+          "en": "career",
+          "de": "Karriere"
+        },
+        {
+          "en": "to tie the record",
+          "de": "den Rekord einstellen"
+        },
+        {
+          "en": "video review",
+          "de": "Videobeweis"
+        },
+        {
+          "en": "to trail",
+          "de": "hinten liegen"
+        }
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "teams": [
+        "DEN",
+        "SAC"
+      ],
+      "spieler": [
+        "Nikola Jokić",
+        "DeMar DeRozan",
+        "Jamal Murray",
+        "De'Andre Hunter",
+        "Darius Acuff Jr."
+      ]
+    },
+    {
+      "id": "2026-12-07-alba-17-0-lauf-weissenfels",
+      "liga": "BBL",
+      "lang": "de",
+      "motiv": "jubel",
+      "datum": "2026-12-07",
+      "tags": [],
+      "titel": "17:0-Lauf: ALBA dreht das Spiel in Weißenfels",
+      "teaser": "ALBA liegt lange hinten, gewinnt aber beim MBC mit 79:71. Martin Hermannsson lenkt das Spiel.",
+      "text": [
+        "Am Nikolaustag spielte ALBA Berlin beim Mitteldeutschen BC in Weißenfels. Die Halle war ausverkauft, und die Gastgeber spielten stark. Zur Pause führte der MBC mit 46:34.",
+        "Mehr als 25 Minuten lang lag ALBA hinten. Beim Stand von 43:55 begann dann die große Aufholjagd: ALBA machte 17 Punkte am Stück, der MBC keinen einzigen. Danach führten die Berliner. Das letzte Viertel gewann ALBA mit 21:16, am Ende stand es 79:71.",
+        "Bester Werfer bei ALBA war Brandon Angel mit 16 Punkten. Justin Bean machte 14 Punkte und holte 10 Rebounds. Martin Hermannsson verteilte 6 Assists. Beim MBC traf Spencer Reaves für 21 Punkte. ALBA hat jetzt 6 Siege und 5 Niederlagen. Am Dienstag spielt ALBA in der Champions League bei Igokea."
+      ],
+      "fakten": [
+        "Endstand: MBC 71, ALBA 79",
+        "Pause: 46:34 für den MBC",
+        "17:0-Lauf von ALBA ab dem Stand von 43:55",
+        "Brandon Angel: 16 Punkte",
+        "Justin Bean: 14 Punkte, 10 Rebounds",
+        "Spencer Reaves (MBC): 21 Punkte"
+      ],
+      "quellen": [
+        "easycredit-bbl.de"
+      ],
+      "teams": [
+        "ALBA",
+        "MBC",
+        "IGO"
+      ],
+      "spieler": []
+    },
+    {
+      "id": "2026-12-07-bayern-gewinnt-spitzenspiel",
+      "liga": "BBL",
+      "lang": "de",
+      "motiv": "pokal",
+      "datum": "2026-12-07",
+      "tags": [],
+      "titel": "Bayern gewinnt das Spitzenspiel, Trier und Frankfurt siegen hoch",
+      "teaser": "Der FC Bayern schlägt Bonn 78:72 und bleibt Tabellenführer. Niels Giffey verfehlt nur einen Wurf.",
+      "text": [
+        "Erster gegen Vierter: Der FC Bayern empfing die Telekom Baskets Bonn. Im dritten Viertel führte Bonn mit 58:51. Dann machten die Bayern elf Punkte am Stück und holten sich die Führung zurück. Am Ende gewann München mit 78:72.",
+        "Bester Bayern-Werfer war Niels Giffey. Er traf 7 von 8 Würfen und machte 16 Punkte. Bei Bonn kam Joel Aminu auf 17 Punkte. Er traf drei Dreier und hat jetzt 200 Dreier in seiner Bundesliga-Karriere. Die Bayern haben 10 von 11 Spielen gewonnen.",
+        "Die Gladiators Trier gewannen in Oldenburg sogar mit 101:77. Sie führten vom Anfang bis zum Ende. Austin Crowley machte 21 Punkte. Trier ist jetzt Tabellenzweiter.",
+        "Auch Frankfurt siegte deutlich: 100:87 in Braunschweig. Schon nach dem ersten Viertel stand es 34:13 für die Skyliners. Judah Mintz war mit 21 Punkten der beste Werfer."
+      ],
+      "fakten": [
+        "FC Bayern 78, Bonn 72",
+        "Niels Giffey: 16 Punkte, 7 von 8 Würfen",
+        "Joel Aminu (Bonn): 17 Punkte, 200. Bundesliga-Dreier",
+        "Oldenburg 77, Trier 101 – Austin Crowley: 21 Punkte",
+        "Braunschweig 87, Frankfurt 100 – Judah Mintz: 21 Punkte",
+        "Tabelle: 1. Bayern (10-1), 2. Trier (8-2), 3. Rostock (8-3)"
+      ],
+      "quellen": [
+        "easycredit-bbl.de"
+      ],
+      "teams": [
+        "FCB",
+        "BON",
+        "TRI",
+        "OLD",
+        "FRA",
+        "BRA"
+      ],
+      "spieler": []
+    },
+    {
       "id": "2026-12-07-bcl-woche-alba-igokea",
       "liga": "BCL",
       "lang": "de",
@@ -7541,287 +7812,6 @@
         "VAR",
         "FCB",
         "VAL"
-      ],
-      "spieler": []
-    },
-    {
-      "id": "2026-11-11-franz-wagner-33-magic-kings",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "korb",
-      "datum": "2026-11-11",
-      "tags": [],
-      "titel": "33 Punkte! Franz Wagner beendet Orlandos Pleitenserie",
-      "teaser": "Nach vier Niederlagen hintereinander gewann Orlando wieder: 107:100 in Sacramento. Franz Wagner machte so viele Punkte wie noch nie in dieser Saison.",
-      "text": [
-        "Die Orlando Magic hatten viermal in Folge verloren. In Sacramento klappte es endlich wieder: Orlando gewann mit 107:100.",
-        "Der beste Mann war Franz Wagner aus Berlin. Er kam auf 33 Punkte – sein Saisonbestwert. Dazu holte er 7 Rebounds und gab 7 Assists. Alle 10 Freiwürfe trafen. Schon am Samstag gegen Golden State hatte er 30 Punkte gemacht.",
-        "Im zweiten Viertel traf Wagner einen Dreier zum 52:43. Danach führte Orlando bis zum Schluss. Anthony Black half mit 26 Punkten und 4 Steals.",
-        "Bei Sacramento traf Zach LaVine 31 Punkte. Der erst 19 Jahre alte Rookie Darius Acuff Jr. machte 29 Punkte. Tristan da Silva spielte für Orlando nicht mit. Schon heute Nacht geht es für die Magic in Utah weiter."
-      ],
-      "fakten": [
-        "Endstand: Sacramento – Orlando 100:107",
-        "Franz Wagner: 33 Punkte, 7 Rebounds, 7 Assists",
-        "Wagner traf 10 von 10 Freiwürfen",
-        "Anthony Black (ORL): 26 Punkte, 4 Steals",
-        "Orlando jetzt bei 3 Siegen und 7 Niederlagen"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "ORL",
-        "SAC"
-      ],
-      "spieler": [
-        "Franz Wagner",
-        "Anthony Black",
-        "Zach LaVine",
-        "Darius Acuff Jr.",
-        "Tristan da Silva"
-      ]
-    },
-    {
-      "id": "2026-11-11-thunder-verlieren-in-portland",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "dreier",
-      "datum": "2026-11-11",
-      "tags": [],
-      "titel": "Lillard trifft von der Mittellinie – OKC verliert in Portland",
-      "teaser": "Die Oklahoma City Thunder verloren bei den Portland Trail Blazers mit 103:123. Damian Lillard war mit 25 Punkten der Topscorer.",
-      "text": [
-        "Vier Spiele hintereinander hatte Oklahoma City gewonnen. In Portland riss die Serie: Die Thunder verloren mit 103:123.",
-        "Zur Pause stand es noch 59:59. Dann drehte Damian Lillard auf. Er traf Dreier um Dreier. Kurz vor Ende des dritten Viertels warf er sogar vom Logo an der Mittellinie – und traf zum 97:80. Portland gewann das dritte Viertel mit 38:21.",
-        "Shai Gilgeous-Alexander machte 26 Punkte, traf aber nur 8 von 22 Würfen. Im letzten Viertel blieb er auf der Bank. Jared McCain kam auf 21 Punkte. Isaiah Hartenstein holte 9 Rebounds und gab 5 Assists.",
-        "Bei OKC fehlen gerade mehrere wichtige Spieler, zum Beispiel Jalen Williams und Chet Holmgren. Nique Clifford, der neu aus Sacramento kam, spielte zum ersten Mal für die Thunder. Schon heute Nacht um 4 Uhr gibt es die Revanche – wieder in Portland."
-      ],
-      "fakten": [
-        "Endstand: Portland – Oklahoma City 123:103",
-        "Damian Lillard (POR): 25 Punkte",
-        "Deni Avdija (POR): 24 Punkte, 8 Assists",
-        "Shai Gilgeous-Alexander: 26 Punkte",
-        "Isaiah Hartenstein: 7 Punkte, 9 Rebounds, 5 Assists",
-        "OKC jetzt bei 8 Siegen und 3 Niederlagen"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "OKC",
-        "POR"
-      ],
-      "spieler": [
-        "Damian Lillard",
-        "Deni Avdija",
-        "Shai Gilgeous-Alexander",
-        "Jared McCain",
-        "Isaiah Hartenstein",
-        "Jalen Williams",
-        "Chet Holmgren",
-        "Nique Clifford"
-      ]
-    },
-    {
-      "id": "2026-11-11-alba-verliert-in-bilbao",
-      "liga": "BCL",
-      "lang": "de",
-      "motiv": "duell",
-      "datum": "2026-11-11",
-      "tags": [],
-      "titel": "Erste Niederlage: ALBA verliert in Bilbao 75:83",
-      "teaser": "ALBA kämpfte sich nach elf Punkten Rückstand zurück, verlor am Ende aber das Spitzenspiel der Gruppe G. Kapitän Jonas Mattisseck feierte dabei ein besonderes Jubiläum.",
-      "text": [
-        "In der Champions League hat ALBA Berlin zum ersten Mal in dieser Saison verloren. Beim spanischen Team Surne Bilbao hieß es am Ende 75:83.",
-        "Zur Halbzeit lag ALBA mit 39:45 hinten. Im dritten Viertel wurde der Rückstand sogar elf Punkte groß. Doch dann verteidigten die Berliner richtig stark und holten sich viele Bälle. Zu Beginn des letzten Viertels stand es wieder unentschieden, und Joe Wieskamp brachte ALBA mit einem Dreier in Führung.",
-        "In der spannenden Schlussphase, der Crunchtime, traf ALBA dann aber keinen Wurf mehr. Bilbao zog davon. Bester Werfer bei ALBA war Angel mit 19 Punkten.",
-        "Für Kapitän Jonas Mattisseck war es ein besonderer Abend: Er bestritt sein 500. Spiel im ALBA-Trikot. Nur Henrik Rödl hat noch mehr Spiele für ALBA gemacht. Weil Bilbao das Hinspiel nur mit drei Punkten verloren hatte, steht jetzt Bilbao wegen des direkten Vergleichs auf Platz 1 der Gruppe G.",
-        "Auch ein anderes deutsches Team spielte am Dienstag: RASTA Vechta gewann in Israel bei Hapoel Holon mit 90:85. Es war Vechtas erster Sieg in der Gruppenphase."
-      ],
-      "fakten": [
-        "Endstand: Bilbao – ALBA 83:75 (Halbzeit 45:39)",
-        "ALBA: Angel 19, Bean 13, Hermannsson 11, Wieskamp 11 Punkte",
-        "Jonas Mattisseck: 500. Spiel für ALBA",
-        "Gruppe G: Bilbao und ALBA je 3 Siege, 1 Niederlage",
-        "Vechta gewinnt in Holon 90:85"
-      ],
-      "quellen": [
-        "ALBA Berlin",
-        "Basketball Champions League"
-      ],
-      "teams": [
-        "ALBA",
-        "BIL",
-        "VEC",
-        "HOL"
-      ],
-      "spieler": []
-    },
-    {
-      "id": "2026-11-11-george-36-celtics-76ers",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "dreier",
-      "datum": "2026-11-11",
-      "tags": [],
-      "titel": "36 Punkte! Paul George führt Boston zum Sieg gegen Philadelphia",
-      "teaser": "Die Boston Celtics gewannen das Duell im Osten klar mit 123:101. Paul George traf sechs Dreier.",
-      "text": [
-        "Zwei der besten Teams im Osten trafen aufeinander – und Boston war viel stärker. Die Celtics gewannen bei den Philadelphia 76ers mit 123:101.",
-        "Der beste Mann auf dem Feld war Paul George. Er traf 14 von 22 Würfen, darunter 6 Dreier, und kam auf 36 Punkte. Jayson Tatum machte 21 Punkte, Payton Pritchard 18.",
-        "Boston führte schon nach dem ersten Viertel 30:23 und gab die Führung nicht mehr her. Bei Philadelphia war Tyrese Maxey mit 24 Punkten bester Werfer. LeBron James kam auf 11 Punkte und 8 Rebounds.",
-        "Mit 9 Siegen und 2 Niederlagen haben die Celtics jetzt die beste Bilanz im Osten. Philadelphia steht bei 9:3."
-      ],
-      "fakten": [
-        "Endstand: Philadelphia – Boston 101:123",
-        "Paul George: 36 Punkte, 6 von 11 Dreiern",
-        "Jayson Tatum 21, Payton Pritchard 18 Punkte",
-        "Tyrese Maxey (PHI): 24 Punkte",
-        "Boston: 9 Siege, 2 Niederlagen"
-      ],
-      "quellen": [
-        "ESPN"
-      ],
-      "teams": [
-        "BOS",
-        "PHI"
-      ],
-      "spieler": [
-        "Paul George",
-        "Jayson Tatum",
-        "Payton Pritchard",
-        "Tyrese Maxey",
-        "LeBron James"
-      ]
-    },
-    {
-      "id": "2026-11-11-knicks-four-in-a-row",
-      "liga": "NBA",
-      "lang": "en",
-      "motiv": "jubel",
-      "datum": "2026-11-11",
-      "tags": [],
-      "titel": "Four wins in a row! The Knicks beat the Bucks 117-85",
-      "teaser": "Jalen Brunson and Karl-Anthony Towns led New York. The bench players were great, too.",
-      "text": [
-        "The New York Knicks are playing very well. On Tuesday they beat the Milwaukee Bucks 117 to 85 at home. It was their fourth win in a row.",
-        "Jalen Brunson scored 23 points. Karl-Anthony Towns had 21 points and 16 rebounds. OG Anunoby made five three-pointers and scored 19 points.",
-        "The players on the bench helped a lot. Tyler Kolek scored 12 points. In the second quarter the Knicks scored 32 points and the Bucks only 13. After that, New York was always in front.",
-        "The Knicks lost their first three games of the season. Now they have won six of their last seven games."
-      ],
-      "fakten": [
-        "Final score: New York 117, Milwaukee 85",
-        "Jalen Brunson: 23 points",
-        "Karl-Anthony Towns: 21 points, 16 rebounds",
-        "OG Anunoby: 19 points, 5 three-pointers",
-        "Second quarter: 32 to 13 for New York"
-      ],
-      "vokabeln": [
-        {
-          "en": "in a row",
-          "de": "hintereinander"
-        },
-        {
-          "en": "bench",
-          "de": "Ersatzbank"
-        },
-        {
-          "en": "to score",
-          "de": "Punkte machen, treffen"
-        },
-        {
-          "en": "in front",
-          "de": "vorne"
-        }
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "NYK",
-        "MIL"
-      ],
-      "spieler": [
-        "Jalen Brunson",
-        "Karl-Anthony Towns",
-        "OG Anunoby",
-        "Tyler Kolek",
-        "Jaime Jaquez Jr."
-      ]
-    },
-    {
-      "id": "2026-11-11-nba-dienstag-suns-heat",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "dreier",
-      "datum": "2026-11-11",
-      "tags": [],
-      "titel": "22 Dreier für Phoenix – Giannis klettert in der Bestenliste",
-      "teaser": "Die Suns trafen gegen die Clippers aus der Distanz fast nach Belieben. In Utah überholte Giannis Antetokounmpo eine NBA-Legende.",
-      "text": [
-        "Die Phoenix Suns hatten am Dienstag ein heißes Händchen. Gegen die Los Angeles Clippers trafen sie 22 von 43 Dreiern und gewannen 133:110.",
-        "Besonders stark war Jordan Goodwin. Er kam von der Bank, spielte nur 14 Minuten und traf 6 von 7 Dreiern. Am Ende hatte er 18 Punkte. Devin Booker machte 17 Punkte. Kurz vor der Halbzeit traf Collin Gillespie sogar aus etwa 12 Metern Entfernung.",
-        "Die Miami Heat gewannen in Utah mit 115:109. Giannis Antetokounmpo machte 30 Punkte und holte 11 Rebounds. Damit überholte er Gary Payton und ist jetzt Nummer 39 der besten Punktesammler der NBA-Geschichte.",
-        "Bei Utah zeigten zwei junge Spieler, was sie können: Rookie Darryn Peterson machte 25 Punkte, Ace Bailey 23."
-      ],
-      "fakten": [
-        "Phoenix – LA Clippers 133:110",
-        "Suns: 22 von 43 Dreiern",
-        "Jordan Goodwin: 6 von 7 Dreiern in 14 Minuten",
-        "Utah – Miami 109:115",
-        "Giannis Antetokounmpo: 30 Punkte, jetzt Platz 39 der ewigen Punkteliste"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "PHX",
-        "LAC",
-        "MIA",
-        "UTA"
-      ],
-      "spieler": [
-        "Jordan Goodwin",
-        "Devin Booker",
-        "Collin Gillespie",
-        "Giannis Antetokounmpo",
-        "Darryn Peterson",
-        "Ace Bailey"
-      ]
-    },
-    {
-      "id": "2026-11-11-damen-ungarn-vorschau",
-      "liga": "DBB",
-      "lang": "de",
-      "motiv": "jubel",
-      "datum": "2026-11-11",
-      "tags": [],
-      "titel": "Heute Abend: Deutschlands Damen starten gegen Ungarn in die EM-Quali",
-      "teaser": "Um 19 Uhr spielen die deutschen Basketballerinnen in Hamburg. Es geht um ein Ticket für die EM 2027.",
-      "text": [
-        "Heute wird es ernst für die deutsche Damen-Nationalmannschaft. In der Inselpark Arena in Hamburg trifft sie um 19 Uhr auf Ungarn. Es ist das erste Spiel der Qualifikation für die Europameisterschaft 2027.",
-        "In der Gruppe N spielen vier Teams: Deutschland, Ungarn, Dänemark und Portugal. Jedes Team spielt gegen jedes andere einmal zu Hause und einmal auswärts. Die beiden Besten der Gruppe fahren zur EM.",
-        "Ungarn hat zwei Spielerinnen, die schon in der amerikanischen Profiliga WNBA gespielt haben. Bundestrainer Olaf Lange muss auf Alina Hartmann verzichten.",
-        "Schon am Samstag geht es weiter: Dann spielt Deutschland in Dänemark. Am Dienstag danach geht es nach Portugal. Die EM 2027 findet im Juni in Belgien, Finnland, Litauen und Schweden statt."
-      ],
-      "fakten": [
-        "Deutschland – Ungarn: heute, 19 Uhr, Hamburg",
-        "Gruppe N: Deutschland, Ungarn, Dänemark, Portugal",
-        "Die zwei Besten kommen zur EM 2027",
-        "Nächste Spiele: 14.11. in Dänemark, 17.11. in Portugal"
-      ],
-      "quellen": [
-        "Deutscher Basketball Bund"
-      ],
-      "teams": [
-        "GER",
-        "HUN",
-        "DNK",
-        "PRT"
       ],
       "spieler": []
     }
