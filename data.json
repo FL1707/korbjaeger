@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-12-11T06:23:00+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-11",
-  "gruss": "Guten Morgen! In der Nacht haben die Washington Wizards 20 Würfe geblockt – so viele wie seit 2020 kein NBA-Team mehr. OKC gewann mit Isaiah Hartenstein in Phoenix, Franz Wagner machte 21 Punkte, aber Orlando verlor gegen Chicago. Der FC Bayern verlor in der Euroleague in Mailand. In der Nacht auf Samstag um 2 Uhr steigt das Finale im NBA Cup: San Antonio mit Victor Wembanyama gegen Boston. Am Wochenende ist Pokal-Viertelfinale – Bayern spielt am Samstag in Würzburg, ALBA am Sonntag um 18 Uhr in Hagen.",
+  "aktualisiert": "2026-12-11T16:16:00+01:00",
+  "ausgabe": "Nachmittagsausgabe 2026-12-11",
+  "gruss": "Hallo! Die späten NBA-Spiele der Nacht waren spektakulär: Golden State machte 142 Punkte gegen Denver, Stephen Curry traf sechs Dreier und Brandin Podziemski alle neun Würfe. Utah gewann bei den Lakers mit einem Dreier von Keyonte George 0,2 Sekunden vor Schluss. Heute Abend geht die Euroleague-Runde weiter, unter anderem mit Partizan gegen Barcelona. Und in der Nacht auf Samstag um 2 Uhr ist das NBA-Cup-Finale: Boston gegen San Antonio mit Victor Wembanyama.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
   "quizId": "2026-12-11",
   "zahlDesTages": {
-    "zahl": "20",
-    "text": "So viele Würfe blockten die Washington Wizards beim 106:105 gegen Indiana – das hat seit Januar 2020 kein NBA-Team mehr geschafft."
+    "zahl": "0,2",
+    "text": "So viele Sekunden waren noch auf der Uhr, als Keyonte George den Dreier zum 120:119-Sieg der Utah Jazz bei den Los Angeles Lakers traf."
   },
   "spielerDerWoche": {
     "name": "Victor Wembanyama",
@@ -418,6 +418,57 @@
     "Johannes Thiemann"
   ],
   "news": [
+    {
+      "id": "2026-12-11-warriors-jazz-nacht",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "zahlen",
+      "datum": "2026-12-11",
+      "tags": [],
+      "titel": "Curry-Show, 9 von 9 und ein Dreier in letzter Sekunde",
+      "teaser": "Golden State macht 142 Punkte gegen Denver. Utah gewinnt in Los Angeles mit einem Wurf 0,2 Sekunden vor Schluss.",
+      "text": [
+        "Die späten Spiele der Nacht hatten es in sich. Die Golden State Warriors besiegten die Denver Nuggets mit 142:117. So viele Punkte hat Golden State in dieser Saison noch nie gemacht.",
+        "Stephen Curry traf sechs Dreier und kam auf 23 Punkte. Es war erst sein zweites Spiel nach neun Spielen Pause. Im letzten Viertel machte er die ersten neun Punkte seines Teams ganz allein. Brandin Podziemski traf sogar alle neun Würfe, die er nahm. Bester Werfer war Yaxel Lendeborg mit 25 Punkten. Die Warriors spielten außerdem 40 Assists – auch das ist Saisonbestwert.",
+        "Noch spannender war es in Los Angeles. Die Lakers führten 10,7 Sekunden vor Schluss mit 5 Punkten. Doch Utah gab nicht auf: Lauri Markkanen verkürzte, und Keyonte George traf 0,2 Sekunden vor der Schlusssirene einen weiten Dreier zum 120:119 für die Jazz. George kam auf 26 Punkte und 13 Assists.",
+        "Auch Sacramento drehte ein Spiel. Die Kings lagen gegen Minnesota im letzten Viertel mit 14 Punkten hinten. Mit einem 20:2-Lauf gewannen sie noch 109:106. Rookie Darius Acuff Jr. machte 29 Punkte. Und Houston gewann zum siebten Mal in Folge: Kevin Durant machte 33 Punkte, Alperen Sengun schaffte ein Triple-Double."
+      ],
+      "fakten": [
+        "Warriors 142, Nuggets 117",
+        "Stephen Curry: 23 Punkte, 6 Dreier",
+        "Brandin Podziemski: 9 von 9 Würfen",
+        "Jazz 120, Lakers 119 – Siegtreffer 0,2 Sekunden vor Schluss",
+        "Kings 109, Timberwolves 106 nach 20:2-Lauf",
+        "Rockets 127, Clippers 113 – 7. Sieg in Folge"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "teams": [
+        "GSW",
+        "DEN",
+        "UTA",
+        "LAL",
+        "SAC",
+        "MIN",
+        "HOU",
+        "LAC"
+      ],
+      "spieler": [
+        "Stephen Curry",
+        "Brandin Podziemski",
+        "Yaxel Lendeborg",
+        "Nikola Jokić",
+        "Keyonte George",
+        "Lauri Markkanen",
+        "Austin Reaves",
+        "Darius Acuff Jr.",
+        "De'Andre Hunter",
+        "Kevin Durant",
+        "Alperen Sengun"
+      ]
+    },
     {
       "id": "2026-12-11-wizards-20-blocks",
       "liga": "NBA",
@@ -932,80 +983,6 @@
         "EA7"
       ],
       "spieler": []
-    },
-    {
-      "id": "2026-12-09-nba-cup-finale",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "pokal",
-      "datum": "2026-12-09",
-      "tags": [],
-      "titel": "33 Punkte: Jayson Tatum schießt Boston ins Cup-Finale",
-      "teaser": "Die Celtics gewinnen das Halbfinale im NBA Cup gegen Atlanta mit 111:97. Jayson Tatum trifft 7 Dreier.",
-      "text": [
-        "Jetzt stehen die Finalisten im NBA Cup fest. Im ersten Halbfinale gewannen die Boston Celtics gegen die Atlanta Hawks mit 111:97.",
-        "Jayson Tatum war der Mann des Abends. Er machte 33 Punkte und holte 10 Rebounds – ein Double-Double. Von der Dreierlinie traf er 7 von 11 Würfen. Payton Pritchard kam von der Bank und machte 20 Punkte. Mitchell Robinson sammelte 15 Rebounds.",
-        "Zur Halbzeit führte Boston schon mit 62:45. Dann kam Atlanta noch einmal heran: Im dritten Viertel machten die Hawks 38 Punkte und verkürzten auf 83:89. Doch im Schlussviertel ließ Boston nur noch 14 Punkte zu. Bester Werfer bei Atlanta war Nickeil Alexander-Walker mit 20 Punkten.",
-        "Im zweiten Halbfinale spielten die San Antonio Spurs gegen die Memphis Grizzlies. Das Finale beginnt in der Nacht zu Samstag um 2 Uhr deutscher Zeit."
-      ],
-      "fakten": [
-        "Endstand: Atlanta 97, Boston 111",
-        "Jayson Tatum: 33 Punkte, 10 Rebounds, 7 Dreier",
-        "Payton Pritchard: 20 Punkte",
-        "Nickeil Alexander-Walker (ATL): 20 Punkte",
-        "Finale: Nacht zu Samstag, 2 Uhr deutscher Zeit"
-      ],
-      "quellen": [
-        "ESPN"
-      ],
-      "teams": [
-        "BOS",
-        "ATL",
-        "SAS",
-        "MEM"
-      ],
-      "spieler": [
-        "Jayson Tatum",
-        "Payton Pritchard",
-        "Mitchell Robinson",
-        "Nickeil Alexander-Walker",
-        "Onyeka Okongwu"
-      ]
-    },
-    {
-      "id": "2026-12-09-alba-kayil-igokea",
-      "liga": "BCL",
-      "lang": "de",
-      "motiv": "jubel",
-      "datum": "2026-12-09",
-      "tags": [],
-      "titel": "27 Punkte! Jack Kayil schießt ALBA zum Sieg in Bosnien",
-      "teaser": "ALBA gewinnt in der Champions League bei Igokea mit 98:84. Jack Kayil trifft 6 Dreier und stellt einen neuen persönlichen Rekord auf.",
-      "text": [
-        "ALBA BERLIN hat in der Champions League ein wichtiges Auswärtsspiel gewonnen. Bei Igokea, dem Meister aus Bosnien, siegten die Berliner mit 98:84.",
-        "Der beste Werfer war Jack Kayil. Er machte 27 Punkte und traf 6 von 10 Dreiern. So viele Punkte hatte er für ALBA noch nie in einem Spiel gemacht – das ist sein Karrierebestwert bei ALBA. Martin Hermannsson kam auf 19 Punkte und 6 Assists.",
-        "Leicht war es nicht. Igokea hielt lange gut mit, und ALBA hatte Probleme in der Verteidigung und beim Rebound. Im Schlussviertel drehten die Berliner aber richtig auf und setzten sich ab.",
-        "Damit ist ALBA in Gruppe G mindestens Zweiter. Platz 1 ist nur noch möglich, wenn ALBA am 22. Dezember zu Hause gegen Prag gewinnt und Bilbao gleichzeitig verliert. Als Zweiter müsste ALBA im Januar ins Play-In. Vorher wartet am Sonntag um 18 Uhr das Pokal-Viertelfinale in Hagen."
-      ],
-      "fakten": [
-        "Endstand: Igokea 84, ALBA 98",
-        "Jack Kayil: 27 Punkte, 6 von 10 Dreiern",
-        "Martin Hermannsson: 19 Punkte, 6 Assists",
-        "ALBA ist in Gruppe G sicher mindestens Zweiter",
-        "Nächstes Spiel: Pokal-Viertelfinale in Hagen, Sonntag 18 Uhr"
-      ],
-      "quellen": [
-        "ALBA BERLIN",
-        "championsleague.basketball"
-      ],
-      "teams": [
-        "ALBA",
-        "IGO",
-        "BIL",
-        "SKS",
-        "HAG"
-      ],
-      "spieler": []
     }
   ],
   "ergebnisse": [
@@ -1321,6 +1298,92 @@
       }
     },
     {
+      "liga": "NBA",
+      "datum": "2026-12-10",
+      "runde": "Regular Season",
+      "heim": "GSW",
+      "gast": "DEN",
+      "heimPkt": 142,
+      "gastPkt": 117,
+      "newsId": "2026-12-11-warriors-jazz-nacht",
+      "bericht": {
+        "text": [
+          "Golden State spielte gegen Denver wie im Rausch. Die Warriors machten 142 Punkte – so viele wie noch nie in dieser Saison – und spielten dabei 40 Assists.",
+          "Stephen Curry machte im letzten Viertel die ersten neun Punkte seines Teams ganz allein. Brandin Podziemski traf alle neun Würfe, die er nahm."
+        ],
+        "highlights": [
+          "Yaxel Lendeborg (GSW): 25 Punkte, 9 Rebounds, 8 Assists",
+          "Stephen Curry (GSW): 23 Punkte, 6 Dreier",
+          "Brandin Podziemski (GSW): 23 Punkte, 9 von 9 Würfen",
+          "Nikola Jokić (DEN): 18 Punkte, 7 Assists"
+        ]
+      }
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-12-10",
+      "runde": "Regular Season",
+      "heim": "LAL",
+      "gast": "UTA",
+      "heimPkt": 119,
+      "gastPkt": 120,
+      "newsId": "2026-12-11-warriors-jazz-nacht",
+      "bericht": {
+        "text": [
+          "Nach drei Vierteln lagen die Lakers mit 14 Punkten vorne. 10,7 Sekunden vor Schluss waren es immer noch 5 Punkte.",
+          "Dann ging alles ganz schnell: Lauri Markkanen machte einen Korbleger und zwei Freiwürfe. Und Keyonte George traf 0,2 Sekunden vor der Schlusssirene einen weiten Step-back-Dreier zum 120:119."
+        ],
+        "highlights": [
+          "Keyonte George (UTA): 26 Punkte, 13 Assists, Siegtreffer",
+          "Lauri Markkanen (UTA): 24 Punkte",
+          "Austin Reaves (LAL): 34 Punkte",
+          "Utah gewann das letzte Viertel 33:18"
+        ]
+      }
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-12-10",
+      "runde": "Regular Season",
+      "heim": "SAC",
+      "gast": "MIN",
+      "heimPkt": 109,
+      "gastPkt": 106,
+      "newsId": "2026-12-11-warriors-jazz-nacht",
+      "bericht": {
+        "text": [
+          "Im letzten Viertel lagen die Kings mit 14 Punkten hinten. Dann starteten sie einen 20:2-Lauf und drehten das Spiel.",
+          "Rookie Darius Acuff Jr. machte allein im Schlussviertel 18 Punkte. Für Sacramento war es erst der dritte Sieg in dieser Saison."
+        ],
+        "highlights": [
+          "Darius Acuff Jr. (SAC): 29 Punkte, 8 Rebounds, 7 Assists",
+          "De'Andre Hunter (SAC): 25 Punkte",
+          "Bones Hyland und Ayo Dosunmu (MIN): je 21 Punkte"
+        ]
+      }
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-12-10",
+      "runde": "Regular Season",
+      "heim": "LAC",
+      "gast": "HOU",
+      "heimPkt": 113,
+      "gastPkt": 127,
+      "newsId": "2026-12-11-warriors-jazz-nacht",
+      "bericht": {
+        "text": [
+          "Kevin Durant machte schon im ersten Viertel 18 Punkte. Die Rockets lagen das ganze Spiel über kein einziges Mal hinten.",
+          "Houston hat jetzt sieben Spiele in Folge gewonnen und ist im Westen nur noch einen halben Sieg hinter San Antonio."
+        ],
+        "highlights": [
+          "Kevin Durant (HOU): 33 Punkte – Saisonbestwert",
+          "Alperen Sengun (HOU): Triple-Double mit 21 Punkten, 10 Rebounds, 11 Assists",
+          "Darius Garland (LAC): 22 Punkte"
+        ]
+      }
+    },
+    {
       "liga": "BCL",
       "datum": "2026-12-09",
       "runde": "Champions League · Gruppe D",
@@ -1540,30 +1603,6 @@
     }
   ],
   "spielplan": [
-    {
-      "liga": "NBA",
-      "zeit": "2026-12-11T04:00:00+01:00",
-      "heim": "GSW",
-      "gast": "DEN"
-    },
-    {
-      "liga": "NBA",
-      "zeit": "2026-12-11T04:00:00+01:00",
-      "heim": "LAL",
-      "gast": "UTA"
-    },
-    {
-      "liga": "NBA",
-      "zeit": "2026-12-11T04:00:00+01:00",
-      "heim": "SAC",
-      "gast": "MIN"
-    },
-    {
-      "liga": "NBA",
-      "zeit": "2026-12-11T04:30:00+01:00",
-      "heim": "LAC",
-      "gast": "HOU"
-    },
     {
       "liga": "EL",
       "zeit": "2026-12-11T17:00:00+01:00",
@@ -2047,7 +2086,7 @@
   "tabellen": {
     "nbaWest": {
       "name": "NBA West",
-      "stand": "Stand: 11.12., 06:24 Uhr · nach den Spielen vom 10.12. (US-Zeit) · 4 Spiele vom 10.12. liefen noch",
+      "stand": "Stand: 11.12., 16:16 Uhr · nach allen Spielen vom 10.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2071,18 +2110,18 @@
         },
         {
           "team": "HOU",
-          "s": 18,
+          "s": 19,
           "n": 5
         },
         {
           "team": "LAL",
           "s": 18,
-          "n": 5
+          "n": 6
         },
         {
           "team": "MIN",
           "s": 18,
-          "n": 6
+          "n": 7
         },
         {
           "team": "MEM",
@@ -2095,17 +2134,17 @@
           "n": 9
         },
         {
-          "team": "DEN",
-          "s": 12,
-          "n": 9
-        },
-        {
           "team": "DAL",
           "s": 13,
           "n": 10
         },
         {
           "team": "GSW",
+          "s": 13,
+          "n": 10
+        },
+        {
+          "team": "DEN",
           "s": 12,
           "n": 10
         },
@@ -2126,24 +2165,24 @@
         },
         {
           "team": "UTA",
-          "s": 6,
+          "s": 7,
           "n": 18
         },
         {
           "team": "LAC",
           "s": 5,
-          "n": 17
+          "n": 18
         },
         {
           "team": "SAC",
-          "s": 2,
+          "s": 3,
           "n": 20
         }
       ]
     },
     "nbaOst": {
       "name": "NBA Ost",
-      "stand": "Stand: 11.12., 06:24 Uhr · nach den Spielen vom 10.12. (US-Zeit) · 4 Spiele vom 10.12. liefen noch",
+      "stand": "Stand: 11.12., 16:16 Uhr · nach allen Spielen vom 10.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2750,10 +2789,10 @@
       "position": "Guard",
       "favorit": true,
       "stats": {
-        "spiele": 22,
-        "pkt": 31.6,
-        "reb": 4.1,
-        "ast": 5.4
+        "spiele": 23,
+        "pkt": 31.3,
+        "reb": 4.3,
+        "ast": 5.3
       },
       "notiz": "23 Punkte und 13 Assists gegen die Lakers. OKC verlor trotzdem knapp mit 113:117."
     },
@@ -2764,12 +2803,12 @@
       "position": "Guard",
       "favorit": true,
       "stats": {
-        "spiele": 11,
-        "pkt": 29.5,
-        "reb": 3.5,
-        "ast": 3.8
+        "spiele": 12,
+        "pkt": 29.0,
+        "reb": 3.3,
+        "ast": 4.0
       },
-      "notiz": "47 Punkte und 9 Dreier bei seiner Rückkehr nach neun Spielen Pause. Golden State gewann 120:119 in New Orleans."
+      "notiz": "23 Punkte und 6 Dreier beim 142:117 gegen Denver. Im letzten Viertel machte er die ersten neun Punkte von Golden State allein."
     },
     {
       "name": "Franz Wagner",
@@ -2779,8 +2818,8 @@
       "deutsch": true,
       "favorit": true,
       "stats": {
-        "spiele": 21,
-        "pkt": 25.2,
+        "spiele": 22,
+        "pkt": 25.0,
         "reb": 7.0,
         "ast": 7.8
       },
@@ -2807,10 +2846,10 @@
       "deutsch": true,
       "favorit": true,
       "stats": {
-        "spiele": 10,
-        "pkt": 10.0,
-        "reb": 3.4,
-        "ast": 4.5
+        "spiele": 11,
+        "pkt": 9.2,
+        "reb": 3.1,
+        "ast": 4.3
       },
       "notiz": "8 Punkte von der Bank beim 111:117 in Toronto. Dort machte Scottie Barnes 54 Punkte."
     },
@@ -2821,10 +2860,10 @@
       "position": "Center",
       "deutsch": true,
       "stats": {
-        "spiele": 23,
-        "pkt": 7.7,
+        "spiele": 24,
+        "pkt": 7.8,
         "reb": 11.1,
-        "ast": 3.6
+        "ast": 3.5
       },
       "notiz": "In der Nacht zu Freitag spielt OKC in Phoenix. Dort gibt Dejounte Murray sein Debüt für die Suns."
     },
@@ -2835,9 +2874,9 @@
       "position": "Forward",
       "deutsch": true,
       "stats": {
-        "spiele": 19,
-        "pkt": 14.8,
-        "reb": 3.8,
+        "spiele": 20,
+        "pkt": 14.3,
+        "reb": 3.7,
         "ast": 1.5
       },
       "notiz": "14 Punkte mit 4 Dreiern beim Sieg in Cleveland."
@@ -2861,10 +2900,10 @@
       "nummer": "23",
       "position": "Forward",
       "stats": {
-        "spiele": 18,
-        "pkt": 18.1,
+        "spiele": 19,
+        "pkt": 17.8,
         "reb": 6.8,
-        "ast": 6.7
+        "ast": 6.5
       },
       "notiz": "28 Punkte und 5 von 7 Dreiern im NBA-Cup-Viertelfinale – doch Philadelphia verlor 98:107 in Atlanta."
     },
@@ -2874,9 +2913,9 @@
       "nummer": "11",
       "position": "Guard",
       "stats": {
-        "spiele": 23,
-        "pkt": 25.8,
-        "reb": 3.1,
+        "spiele": 24,
+        "pkt": 25.7,
+        "reb": 3.0,
         "ast": 6.0
       },
       "notiz": "Das Magazin Time hat ihn zum Sportler des Jahres 2026 gewählt."
@@ -2913,10 +2952,10 @@
       "nummer": "15",
       "position": "Center",
       "stats": {
-        "spiele": 21,
-        "pkt": 24.3,
-        "reb": 11.2,
-        "ast": 9.0
+        "spiele": 22,
+        "pkt": 24.0,
+        "reb": 10.9,
+        "ast": 8.9
       },
       "notiz": "30 Punkte, 13 Rebounds, 10 Assists gegen Sacramento – sein 204. Triple-Double."
     },
@@ -3582,6 +3621,11 @@
       "begriff": "Spielertausch",
       "en": "trade",
       "erklaerung": "Zwei oder mehr Teams geben sich gegenseitig Spieler oder Draft-Rechte. In der NBA heißt das „Trade“."
+    },
+    {
+      "begriff": "Wurfquote",
+      "en": "shooting percentage",
+      "erklaerung": "Zeigt, wie viele Würfe ein Spieler trifft. Wer 9 von 9 Würfen trifft, hat eine Wurfquote von 100 Prozent."
     }
   ],
   "teams": {
@@ -4212,63 +4256,64 @@
   },
   "auffaellig": [
     {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-12-10",
+      "titel": "Keyonte George",
+      "team": "UTA",
+      "wert": "0,2 Sekunden",
+      "grund": "So knapp vor der Schlusssirene traf er den Dreier zum 120:119 bei den Lakers. Dabei lag Utah 10,7 Sekunden vor Schluss noch mit 5 Punkten hinten.",
+      "newsId": "2026-12-11-warriors-jazz-nacht"
+    },
+    {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-12-10",
+      "titel": "Brandin Podziemski",
+      "team": "GSW",
+      "wert": "9 von 9",
+      "grund": "Er traf jeden Wurf, den er nahm – auch alle drei Dreier. Am Ende hatte er 23 Punkte beim 142:117 gegen Denver.",
+      "newsId": "2026-12-11-warriors-jazz-nacht"
+    },
+    {
       "art": "spiel",
       "liga": "NBA",
       "datum": "2026-12-10",
-      "heim": "WAS",
-      "gast": "IND",
-      "wert": "20 Blocks",
-      "grund": "So viele Würfe hat seit Januar 2020 kein NBA-Team mehr in einem Spiel geblockt. Und Trae Young traf 9 Sekunden vor Schluss zum 106:105.",
-      "newsId": "2026-12-11-wizards-20-blocks"
+      "heim": "SAC",
+      "gast": "MIN",
+      "wert": "20:2-Lauf",
+      "grund": "Die Kings lagen im letzten Viertel mit 14 Punkten hinten und drehten das Spiel noch. Für Sacramento war es erst der dritte Saisonsieg.",
+      "newsId": "2026-12-11-warriors-jazz-nacht"
     },
     {
       "art": "spieler",
       "liga": "NBA",
       "datum": "2026-12-10",
-      "titel": "Mikel Brown Jr.",
-      "team": "BKN",
-      "wert": "29 Punkte",
-      "grund": "So viele Punkte hat der Rookie der Nets noch nie in einem NBA-Spiel gemacht. Damit half er beim Sieg nach Verlängerung gegen New Orleans.",
-      "newsId": "2026-12-11-nets-pelicans-tausch"
+      "titel": "Alperen Sengun",
+      "team": "HOU",
+      "wert": "Triple-Double",
+      "grund": "21 Punkte, 10 Rebounds und 11 Assists – zweistellig in drei Kategorien. Houston gewann damit zum siebten Mal in Folge.",
+      "newsId": "2026-12-11-warriors-jazz-nacht"
     },
     {
       "art": "spiel",
-      "liga": "NBA",
-      "datum": "2026-12-10",
-      "heim": "MIA",
-      "gast": "CLE",
-      "wert": "50 Punkte Vorsprung",
-      "grund": "Miami gewann 139:89. Für Cleveland war es eine der drei höchsten Niederlagen der Vereinsgeschichte.",
-      "newsId": "2026-12-11-heat-50-punkte-cavs"
-    },
-    {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-12-10",
-      "titel": "Jamison Battle",
-      "team": "TOR",
-      "wert": "23 Punkte in einer Halbzeit",
-      "grund": "Der Raptors-Spieler machte alle seine 23 Punkte schon vor der Pause und traf dabei 7 Dreier. Saisonbestwert für ihn."
-    },
-    {
-      "art": "spieler",
       "liga": "EL",
       "datum": "2026-12-10",
-      "titel": "Nadir Hifi",
-      "team": "PBB",
-      "wert": "25 Punkte",
-      "grund": "Der Franzose war der beste Werfer beim 80:75-Sieg von Paris gegen den großen Favoriten Real Madrid.",
+      "heim": "HTA",
+      "gast": "ASV",
+      "wert": "64:35 zur Pause",
+      "grund": "Hapoel Tel Aviv lag schon nach der ersten Halbzeit mit 29 Punkten vorne. Am Ende stand es 110:81 gegen Villeurbanne.",
       "newsId": "2026-12-11-paris-schlaegt-real"
     },
     {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-12-10",
-      "titel": "Isaiah Hartenstein",
-      "team": "OKC",
-      "wert": "10 Punkte, 12 Rebounds",
-      "grund": "Ein Double-Double für den Deutschen beim 123:104 in Phoenix. Damit hat OKC wieder genauso viele Siege wie Niederlagen.",
-      "newsId": "2026-12-11-okc-siegt-in-phoenix"
+      "art": "spiel",
+      "liga": "BCL",
+      "datum": "2026-12-09",
+      "heim": "TS",
+      "gast": "RYT",
+      "wert": "Aufholjagd",
+      "grund": "Rytas lag zur Pause mit 11 Punkten hinten und gewann noch 84:81. Damit sind die Litauer Gruppensieger und direkt im Achtelfinale.",
+      "newsId": "2026-12-10-bcl-rytas-spartak-gruppensieger"
     }
   ],
   "legacyGestellt": [
