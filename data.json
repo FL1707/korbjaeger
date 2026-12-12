@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-12-12T06:21:00+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-12",
-  "gruss": "Guten Morgen! Boston hat den NBA Cup gewonnen: 94:84 gegen San Antonio und Victor Wembanyama. Jayson Tatum wurde zum besten Spieler des Turniers gewählt. In der Euroleague gewann Panathinaikos das Derby von Athen – Isaac Bonga traf alle vier Dreier. Heute und morgen ist Pokal: Der FC Bayern spielt heute in Würzburg, ALBA morgen in Hagen.",
+  "aktualisiert": "2026-12-12T16:30:00+01:00",
+  "ausgabe": "Nachmittagsausgabe 2026-12-12",
+  "gruss": "Hallo am Nachmittag! Heute Abend beginnt das Pokal-Viertelfinale: Um 18:30 Uhr spielt Bonn gegen Frankfurt, um 20 Uhr muss der FC Bayern in Würzburg ran. ALBA BERLIN ist morgen um 18 Uhr in Hagen dran. In der Nacht spielen Dennis Schröder und Hannes Steinbach in Washington, Franz Wagner und Tristan da Silva in Philadelphia. Neu auf Englisch: ein Blick auf die Zahlen aller sechs Deutschen in der NBA.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
   "quizId": "2026-12-12",
   "zahlDesTages": {
-    "zahl": "1953",
-    "text": "In diesem Jahr gab es zuletzt ein NBA-Spiel im Hinkle Fieldhouse in Indianapolis – bis Boston dort jetzt das Cup-Finale gegen San Antonio gewann."
+    "zahl": "97,8",
+    "text": "So viel Prozent seiner Freiwürfe trifft Stephen Curry in dieser Saison – fast jeden einzelnen (laut ESPN, nach 12 Spielen)."
   },
   "spielerDerWoche": {
     "name": "Victor Wembanyama",
@@ -457,6 +457,67 @@
         "Victor Wembanyama",
         "Stephon Castle",
         "Devin Vassell"
+      ]
+    },
+    {
+      "id": "2026-12-12-deutsche-nba-zwischenbilanz",
+      "liga": "NBA",
+      "lang": "en",
+      "motiv": "flagge",
+      "datum": "2026-12-12",
+      "tags": [],
+      "titel": "Six Germans in the NBA: How is their season going?",
+      "teaser": "Franz Wagner scores 25 points per game. Isaiah Hartenstein gets the most rebounds. Let's look at the numbers.",
+      "text": [
+        "Six German players are playing in the NBA right now. About one quarter of the season is over. So let's look at their numbers. All numbers are averages per game.",
+        "The best scorer is Franz Wagner from the Orlando Magic. He scores 25.0 points per game. He also gets 7.0 rebounds and 7.8 assists. His teammate Tristan da Silva scores 14.3 points. He makes 44.3 percent of his three-pointers. That is very good!",
+        "Isaiah Hartenstein plays for Oklahoma City. He gets 11.1 rebounds per game – more than any other German. Moritz Wagner plays for the Brooklyn Nets. He plays only about 17 minutes, but he makes 60.2 percent of his shots.",
+        "Dennis Schröder and Hannes Steinbach play for the Charlotte Hornets. Steinbach is only 20 years old and new in the league. Tonight at 1 a.m. (German time) they play in Washington. At 1:30 a.m., Franz Wagner and da Silva play in Philadelphia."
+      ],
+      "fakten": [
+        "Franz Wagner (ORL): 25.0 points, 7.8 assists",
+        "Tristan da Silva (ORL): 14.3 points, 44.3 % threes",
+        "Isaiah Hartenstein (OKC): 11.1 rebounds",
+        "Moritz Wagner (BKN): 9.5 points, 60.2 % shots",
+        "Dennis Schröder (CHA): 9.2 points, 4.3 assists",
+        "Hannes Steinbach (CHA): 3.8 points, 4.4 rebounds"
+      ],
+      "quellen": [
+        "ESPN"
+      ],
+      "teams": [
+        "ORL",
+        "OKC",
+        "BKN",
+        "CHA",
+        "WAS",
+        "PHI"
+      ],
+      "spieler": [
+        "Franz Wagner",
+        "Tristan da Silva",
+        "Isaiah Hartenstein",
+        "Moritz Wagner",
+        "Dennis Schröder",
+        "Hannes Steinbach"
+      ],
+      "vokabeln": [
+        {
+          "en": "average",
+          "de": "Durchschnitt"
+        },
+        {
+          "en": "scorer",
+          "de": "Werfer, Punktesammler"
+        },
+        {
+          "en": "teammate",
+          "de": "Mitspieler"
+        },
+        {
+          "en": "percent",
+          "de": "Prozent"
+        }
       ]
     },
     {
@@ -4420,12 +4481,22 @@
     {
       "art": "spieler",
       "liga": "NBA",
-      "datum": "2026-12-11",
-      "titel": "Jayson Tatum",
-      "team": "BOS",
-      "wert": "18 Rebounds",
-      "grund": "Er traf nur 5 von 21 Würfen – und war trotzdem enorm wichtig. Mit 18 Rebounds und 7 Assists half er Boston zum Cup-Sieg und wurde Turnier-MVP.",
-      "newsId": "2026-12-12-celtics-gewinnen-nba-cup"
+      "datum": "2026-12-10",
+      "titel": "Brandin Podziemski",
+      "team": "GSW",
+      "wert": "9 von 9",
+      "grund": "Er traf jeden einzelnen Wurf aus dem Feld und kam so auf 23 Punkte. Golden State schlug Denver deutlich mit 142:117.",
+      "newsId": "2026-12-11-warriors-jazz-nacht"
+    },
+    {
+      "art": "spiel",
+      "liga": "NBA",
+      "datum": "2026-12-10",
+      "heim": "LAL",
+      "gast": "UTA",
+      "wert": "Nur 1 Punkt!",
+      "grund": "Utah gewann das letzte Viertel 33:18 und holte den Rückstand auf. Keyonte George traf zum 120:119-Sieg in Los Angeles.",
+      "newsId": "2026-12-11-warriors-jazz-nacht"
     },
     {
       "art": "spieler",
@@ -4434,38 +4505,37 @@
       "titel": "Isaac Bonga",
       "team": "PAO",
       "wert": "4 von 4 Dreiern",
-      "grund": "Der deutsche Nationalspieler traf im Derby gegen Olympiakos jeden Dreier. Mit 16 Punkten war er bester Werfer beim 83:76.",
+      "grund": "Der deutsche Nationalspieler verfehlte im Derby gegen Olympiakos keinen Dreier. Mit 16 Punkten war er Panathinaikos' bester Werfer.",
       "newsId": "2026-12-12-euroleague-athens-derby"
     },
     {
-      "art": "spiel",
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-12-10",
+      "titel": "Alperen Sengun",
+      "team": "HOU",
+      "wert": "Triple-Double",
+      "grund": "21 Punkte, 10 Rebounds und 11 Assists – zweistellige Werte in drei Kategorien. Houston gewann bei den Clippers 127:113."
+    },
+    {
+      "art": "spieler",
       "liga": "NBA",
       "datum": "2026-12-11",
-      "heim": "BOS",
-      "gast": "SAS",
-      "wert": "17:5 Offensivrebounds",
-      "grund": "Boston holte sich nach eigenen Fehlwürfen 17-mal den Ball zurück, San Antonio nur 5-mal. So gewannen die Celtics das Finale, obwohl sie schlechter warfen (35 zu 41 Prozent).",
+      "titel": "Jayson Tatum",
+      "team": "BOS",
+      "wert": "Cup-MVP",
+      "grund": "Mit 18 Rebounds und 7 Assists führte er Boston zum 94:84 im Finale gegen San Antonio und wurde bester Spieler des NBA Cups.",
       "newsId": "2026-12-12-celtics-gewinnen-nba-cup"
     },
     {
       "art": "spieler",
-      "liga": "EL",
-      "datum": "2026-12-11",
-      "titel": "Carlik Jones",
-      "team": "PAR",
-      "wert": "20-8-8",
-      "grund": "20 Punkte, 8 Rebounds und 8 Assists beim 83:76 gegen Barcelona – fast ein Triple-Double vor über 20.000 Fans in Belgrad.",
-      "newsId": "2026-12-12-euroleague-athens-derby"
-    },
-    {
-      "art": "spieler",
-      "liga": "EL",
-      "datum": "2026-12-11",
-      "titel": "Trent Frazier",
-      "team": "VIR",
-      "wert": "6 von 8 Dreiern",
-      "grund": "Alle seine 18 Punkte machte er mit Dreiern. Virtus Bologna schlug Maccabi Tel Aviv mit 100:87.",
-      "newsId": "2026-12-12-euroleague-athens-derby"
+      "liga": "NBA",
+      "datum": "2026-12-10",
+      "titel": "Mikel Brown Jr.",
+      "team": "BKN",
+      "wert": "29 Punkte",
+      "grund": "So viele Punkte hatte er in der NBA noch nie – ein neuer Karrierebestwert beim 121:116 der Nets gegen New Orleans.",
+      "newsId": "2026-12-11-nets-pelicans-tausch"
     }
   ],
   "legacyGestellt": [
