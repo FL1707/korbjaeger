@@ -2,6 +2,106 @@
   "hinweis": "Ältere Artikel, die aus data.json herausgefallen sind. Gleicher Aufbau wie data.json/news. Neueste zuerst; Artikel älter als 4 Wochen werden gelöscht.",
   "news": [
     {
+      "id": "2026-12-10-bamberg-aus-in-varese",
+      "liga": "BCL",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-10",
+      "tags": [],
+      "titel": "Aus in Varese: Für Bamberg ist die Champions League vorbei",
+      "teaser": "Zur Pause führte Bamberg noch mit 42:35. Doch im letzten Viertel drehte Varese das Spiel und gewann 79:70.",
+      "text": [
+        "Die Bamberg Baskets haben am Mittwochabend in Italien bei Pallacanestro Varese mit 70:79 verloren. Damit steht fest: Nach der Gruppenphase ist für Bamberg in der Champions League Schluss.",
+        "Dabei sah es lange gut aus. Zur Halbzeit führte Bamberg mit 42:35. Auch nach drei Vierteln lagen die Gäste noch knapp vorne, mit 59:57. Doch im Schlussviertel traf Varese viel besser. Die Italiener gewannen das letzte Viertel mit 22:11.",
+        "Bester Werfer des Spiels war Hunter Hale von Varese mit 20 Punkten. Bei Bamberg kamen Jordan Wright auf 14 und Richard Balint auf 13 Punkte. Mylik Wilson holte 12 Rebounds.",
+        "Bamberg hat in Gruppe D nach fünf Spielen noch keinen Sieg. Auch mit einem Sieg im letzten Spiel gegen Peristeri am 22. Dezember kann das Team nicht mehr Dritter werden. In der Bundesliga läuft es besser: Dort gewann Bamberg am Montag mit 105:84 in Ulm."
+      ],
+      "fakten": [
+        "Endstand: Varese 79, Bamberg 70",
+        "Halbzeit: 35:42",
+        "Letztes Viertel: 22:11 für Varese",
+        "Hunter Hale (Varese): 20 Punkte",
+        "Jordan Wright (Bamberg): 14 Punkte",
+        "Mylik Wilson (Bamberg): 12 Rebounds"
+      ],
+      "quellen": [
+        "championsleague.basketball"
+      ],
+      "teams": [
+        "BAM",
+        "VAR",
+        "PERI",
+        "UCAM"
+      ],
+      "spieler": []
+    },
+    {
+      "id": "2026-12-10-25-under-25-wembanyama",
+      "liga": "NBA",
+      "lang": "en",
+      "motiv": "zahlen",
+      "datum": "2026-12-10",
+      "tags": [],
+      "titel": "Who is the best young star? Wembanyama is number 1",
+      "teaser": "ESPN ranks the 25 best NBA players under 25. Two Spurs players are in the top 3.",
+      "text": [
+        "ESPN made a new list. It shows the 25 best NBA players who are younger than 25. The experts asked one question: Who can become the best player in the future?",
+        "Number 1 is Victor Wembanyama from the San Antonio Spurs. Number 2 is Cooper Flagg from the Dallas Mavericks. Dylan Harper, also from the Spurs, is number 3. Cameron Boozer from Memphis and Alperen Sengun from Houston are numbers 4 and 5.",
+        "There are six rookies on the list. The best rookie is AJ Dybantsa from the Washington Wizards. He is number 9, right behind Chet Holmgren from Oklahoma City. Golden State rookie Yaxel Lendeborg is number 24.",
+        "Franz Wagner from Orlando is not on the list. He is 25 years old now – too old for this ranking!"
+      ],
+      "fakten": [
+        "1. Victor Wembanyama (Spurs)",
+        "2. Cooper Flagg (Mavericks)",
+        "3. Dylan Harper (Spurs)",
+        "4. Cameron Boozer (Grizzlies)",
+        "5. Alperen Sengun (Rockets)",
+        "8. Chet Holmgren (Thunder), 9. AJ Dybantsa (Wizards)"
+      ],
+      "vokabeln": [
+        {
+          "en": "list",
+          "de": "Liste"
+        },
+        {
+          "en": "future",
+          "de": "Zukunft"
+        },
+        {
+          "en": "younger than",
+          "de": "jünger als"
+        },
+        {
+          "en": "too old",
+          "de": "zu alt"
+        }
+      ],
+      "quellen": [
+        "ESPN"
+      ],
+      "teams": [
+        "SAS",
+        "DAL",
+        "MEM",
+        "HOU",
+        "WAS",
+        "OKC",
+        "GSW",
+        "ORL"
+      ],
+      "spieler": [
+        "Victor Wembanyama",
+        "Cooper Flagg",
+        "Dylan Harper",
+        "Cameron Boozer",
+        "Alperen Sengun",
+        "AJ Dybantsa",
+        "Chet Holmgren",
+        "Yaxel Lendeborg",
+        "Franz Wagner"
+      ]
+    },
+    {
       "id": "2026-12-10-murray-suns-debuet-gegen-okc",
       "liga": "NBA",
       "lang": "de",
@@ -7495,271 +7595,6 @@
         "BAS",
         "VAL",
         "OLY"
-      ],
-      "spieler": []
-    },
-    {
-      "id": "2026-11-13-cade-52-pistons-wizards",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "jubel",
-      "datum": "2026-11-13",
-      "tags": [],
-      "titel": "52 Punkte! Cade Cunningham stellt neuen Karriere-Rekord auf",
-      "teaser": "Detroit gewann in Washington nach zwei Verlängerungen mit 144:140. Cade Cunningham machte 52 Punkte – so viele wie noch nie in seiner Karriere.",
-      "text": [
-        "Was für ein Krimi in Washington! Zweimal sah es so aus, als würden die Detroit Pistons gewinnen. Und zweimal retteten sich die Wizards in letzter Sekunde in die Verlängerung.",
-        "Erst traf Trae Young mit der Schlusssirene einen Dreier. In der ersten Verlängerung traf dann Rookie AJ Dybantsa kurz vor Schluss. Also ging es in die zweite Verlängerung.",
-        "Dort zeigte Cade Cunningham, wie stark er ist. Er traf gleich einen Dreier, und Detroit gewann am Ende mit 144:140. Cunningham machte 52 Punkte und gab 11 Assists. Sein alter Rekord lag bei 46 Punkten – die hatte er vor einem Jahr auch gegen Washington gemacht.",
-        "Besonders: Cunningham hatte keinen einzigen Ballverlust. 50 Punkte, 10 Assists und kein Ballverlust – das hat seit 1977 kein NBA-Spieler geschafft. Sein Mitspieler Ausar Thompson feierte auch: Mit 17 Punkten, 11 Rebounds und 11 Assists gelang ihm sein erstes Triple-Double."
-      ],
-      "fakten": [
-        "Endstand: Washington – Detroit 140:144 nach 2 Verlängerungen",
-        "Cade Cunningham: 52 Punkte, 11 Assists, 0 Ballverluste, 17 von 18 Freiwürfen",
-        "Ausar Thompson: 17 Punkte, 11 Rebounds, 11 Assists",
-        "Trae Young (WAS): 37 Punkte, 14 Assists",
-        "Anthony Davis und Alex Sarr (WAS): je 30 Punkte",
-        "Washington hat 6 Spiele in Folge verloren"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "DET",
-        "WAS"
-      ],
-      "spieler": [
-        "Cade Cunningham",
-        "Ausar Thompson",
-        "Daniss Jenkins",
-        "Trae Young",
-        "Anthony Davis",
-        "Alex Sarr",
-        "AJ Dybantsa",
-        "Kyshawn George"
-      ]
-    },
-    {
-      "id": "2026-11-13-hornets-verlieren-phoenix",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "korb",
-      "datum": "2026-11-13",
-      "tags": [],
-      "titel": "Ohne Schröder: Charlotte verliert knapp in Phoenix",
-      "teaser": "Die Charlotte Hornets verloren bei den Phoenix Suns mit 96:101. Dennis Schröder fehlte, Devin Booker machte 30 Punkte.",
-      "text": [
-        "Die Charlotte Hornets mussten in Phoenix ohne Dennis Schröder auskommen. Auch Hannes Steinbach kam nicht zum Einsatz.",
-        "Phoenix startete besser und führte im zweiten Viertel schon mit 48:31. Doch Charlotte kämpfte sich heran. Zur Pause stand es nur noch 55:50.",
-        "Kurz vor Schluss traf Devin Booker einen Dreier zum 97:91. Royce O'Neale schaffte danach sogar ein Vier-Punkte-Spiel: Er traf einen Dreier und wurde dabei gefoult. Doch die Suns trafen ihre Freiwürfe und gewannen 101:96.",
-        "Für Miles Bridges war es ein besonderes Spiel: Er spielte sieben Jahre in Charlotte und gewann jetzt mit Phoenix gegen sein altes Team. Charlotte hat 4 Siege und 8 Niederlagen. Weiter geht es am Sonntag bei den LA Clippers."
-      ],
-      "fakten": [
-        "Endstand: Phoenix – Charlotte 101:96",
-        "Devin Booker (PHX): 30 Punkte, 7 Assists, 3 Steals",
-        "Coby White (CHA): 21 Punkte",
-        "Naz Reid (CHA): 16 Punkte",
-        "Dennis Schröder fehlte"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "CHA",
-        "PHX"
-      ],
-      "spieler": [
-        "Dennis Schröder",
-        "Hannes Steinbach",
-        "Devin Booker",
-        "Miles Bridges",
-        "Dillon Brooks",
-        "Coby White",
-        "Naz Reid",
-        "Grayson Allen",
-        "Royce O'Neale"
-      ]
-    },
-    {
-      "id": "2026-11-13-nba-thursday-wolves-sixers",
-      "liga": "NBA",
-      "lang": "en",
-      "motiv": "dreier",
-      "datum": "2026-11-13",
-      "tags": [],
-      "titel": "Wolves win by 39 – Sixers win without LeBron",
-      "teaser": "Minnesota beat Dallas 133-94 for its fifth win in a row. Philadelphia beat Toronto 123-112 without LeBron James.",
-      "text": [
-        "The Minnesota Timberwolves were on fire against the Dallas Mavericks. They won 133 to 94. It was their biggest win of the season and their fifth win in a row.",
-        "Bones Hyland came off the bench and scored 24 points. LaMelo Ball made six three-pointers and had 22 points and 9 assists. Dallas star Cooper Flagg only scored 12 points.",
-        "In Philadelphia, the 76ers played without LeBron James. Toronto was ahead by 16 points in the first half. But Philly came back and won 123 to 112. Tyrese Maxey scored 27 points and Joel Embiid scored 20. RJ Barrett had 31 points for Toronto."
-      ],
-      "fakten": [
-        "Minnesota 133, Dallas 94",
-        "Bones Hyland: 24 points",
-        "LaMelo Ball: 22 points, 6 three-pointers",
-        "Philadelphia 123, Toronto 112",
-        "Tyrese Maxey: 27 points",
-        "RJ Barrett (TOR): 31 points, 14 rebounds"
-      ],
-      "vokabeln": [
-        {
-          "en": "to be on fire",
-          "de": "heiß laufen, alles treffen"
-        },
-        {
-          "en": "in a row",
-          "de": "hintereinander, in Folge"
-        },
-        {
-          "en": "to come off the bench",
-          "de": "eingewechselt werden"
-        },
-        {
-          "en": "to be ahead",
-          "de": "vorne liegen, führen"
-        }
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "MIN",
-        "DAL",
-        "PHI",
-        "TOR"
-      ],
-      "spieler": [
-        "Bones Hyland",
-        "LaMelo Ball",
-        "Ayo Dosunmu",
-        "Jaden McDaniels",
-        "Jonathan Kuminga",
-        "Rudy Gobert",
-        "Cooper Flagg",
-        "Zaccharie Risacher",
-        "Kyrie Irving",
-        "Tyrese Maxey",
-        "Joel Embiid",
-        "Jaylen Brown",
-        "LeBron James",
-        "RJ Barrett",
-        "Immanuel Quickley"
-      ]
-    },
-    {
-      "id": "2026-11-13-bayern-verliert-valencia",
-      "liga": "EL",
-      "lang": "de",
-      "motiv": "dreier",
-      "datum": "2026-11-13",
-      "tags": [],
-      "titel": "Obst trifft sechs Dreier – Bayern verliert trotzdem in Valencia",
-      "teaser": "Der FC Bayern verlor in der Euroleague bei Valencia Basket mit 87:102. Andreas Obst war mit 22 Punkten bester Münchner.",
-      "text": [
-        "Für den FC Bayern war in Valencia nicht viel zu holen. Die Spanier gewannen schon das erste Viertel mit 29:19 und lagen zur Pause mit 52:41 vorne.",
-        "Im dritten Viertel kamen die Münchner etwas näher heran. Doch im letzten Viertel machte Valencia 29 Punkte und gewann deutlich mit 102:87.",
-        "Bester Bayern-Spieler war der deutsche Nationalspieler Andreas Obst. Er traf 6 von 11 Dreiern und kam auf 22 Punkte. Bei Valencia verteilte TJ Shorts 10 Assists.",
-        "In der Euroleague-Tabelle stehen die Bayern mit 3 Siegen und 8 Niederlagen auf Platz 18. Am Sonntag geht es in der Bundesliga gegen den MBC weiter, am Dienstag in der Euroleague bei Zalgiris Kaunas."
-      ],
-      "fakten": [
-        "Endstand: Valencia – FC Bayern 102:87",
-        "Andreas Obst (FCB): 22 Punkte, 6 Dreier",
-        "Duane Washington (FCB): 13 Punkte",
-        "TJ Shorts (VAL): 14 Punkte, 10 Assists",
-        "Valencia ist Tabellenzweiter (8 Siege, 3 Niederlagen)"
-      ],
-      "quellen": [
-        "Euroleague",
-        "FC Bayern Basketball"
-      ],
-      "teams": [
-        "FCB",
-        "VAL"
-      ],
-      "spieler": []
-    },
-    {
-      "id": "2026-11-13-europa-valanciunas-fournier",
-      "liga": "EL",
-      "lang": "de",
-      "motiv": "duell",
-      "datum": "2026-11-13",
-      "tags": [],
-      "titel": "20 Rebounds! Valančiūnas räumt in Mailand ab",
-      "teaser": "Zalgiris Kaunas gewann in Mailand knapp mit 86:83. Olympiakos und Real Madrid siegten hoch, Maccabi gewann das Stadtduell in Tel Aviv.",
-      "text": [
-        "Jonas Valančiūnas war unter dem Korb nicht zu stoppen. Der Center aus Litauen holte für Zalgiris Kaunas 20 Rebounds und machte 17 Punkte. Zalgiris führte vor dem letzten Viertel mit 63:52.",
-        "Dann wurde es noch einmal spannend. Mailand machte im Schlussviertel 31 Punkte, Marko Guduric traf 6 Dreier. Doch Zalgiris rettete den Sieg mit 86:83.",
-        "Olympiakos Piräus gewann gegen Dubai mit 101:72. Evan Fournier traf 5 von 7 Dreiern und machte 28 Punkte. Real Madrid schlug Roter Stern Belgrad mit 105:84.",
-        "Im Stadtduell von Tel Aviv gewann Maccabi gegen Hapoel mit 80:73. Der deutsche Weltmeister Daniel Theis machte 10 Punkte für Maccabi. Am Freitag gibt es noch drei Spiele, unter anderem Panathinaikos gegen Barcelona."
-      ],
-      "fakten": [
-        "Mailand – Zalgiris 83:86",
-        "Jonas Valančiūnas (ZAL): 17 Punkte, 20 Rebounds",
-        "Olympiakos – Dubai 101:72, Evan Fournier: 28 Punkte",
-        "Real Madrid – Roter Stern 105:84",
-        "Maccabi – Hapoel 80:73, Daniel Theis: 10 Punkte",
-        "Tabellenführer: Panathinaikos (8 Siege, 2 Niederlagen)"
-      ],
-      "quellen": [
-        "Euroleague"
-      ],
-      "teams": [
-        "ZAL",
-        "EA7",
-        "OLY",
-        "DUB",
-        "RMA",
-        "CZV",
-        "MTA",
-        "HTA",
-        "PAO",
-        "BAR"
-      ],
-      "spieler": []
-    },
-    {
-      "id": "2026-11-13-bbl-wochenende-vorschau",
-      "liga": "BBL",
-      "lang": "de",
-      "motiv": "flagge",
-      "datum": "2026-11-13",
-      "tags": [],
-      "titel": "Spitzenspiel in München, ALBA in Oldenburg – und die Damen in Dänemark",
-      "teaser": "Am 9. Spieltag empfängt Tabellenführer FC Bayern den Dritten MBC. ALBA spielt am Samstag in Oldenburg. Die deutschen Damen treten in der EM-Quali in Dänemark an.",
-      "text": [
-        "In der Bundesliga steht der 9. Spieltag an. Los geht es am Freitagabend um 20 Uhr mit Phoenix Hagen gegen die MHP Riesen Ludwigsburg.",
-        "ALBA Berlin muss am Samstag um 20 Uhr zu den EWE Baskets Oldenburg. Beide Teams haben 4 Siege und 4 Niederlagen. Wer gewinnt, kann in der Tabelle nach oben klettern.",
-        "Das Spitzenspiel gibt es am Sonntag um 16:30 Uhr: Tabellenführer FC Bayern (7 Siege, 1 Niederlage) empfängt den Dritten, den SYNTAINICS MBC (6 Siege, 2 Niederlagen). Der Zweite aus Trier spielt am Sonntag in Frankfurt.",
-        "Die deutsche Damen-Nationalmannschaft spielt am Samstag um 15 Uhr in der EM-Qualifikation in Dänemark. Nach der Niederlage zum Start gegen Ungarn soll jetzt der erste Sieg her."
-      ],
-      "fakten": [
-        "Fr., 20:00 Uhr: Hagen – Ludwigsburg",
-        "Sa., 20:00 Uhr: Oldenburg – ALBA",
-        "So., 16:30 Uhr: FC Bayern – MBC (Erster gegen Dritter)",
-        "So., 15:00 Uhr: Frankfurt – Trier",
-        "Sa., 15:00 Uhr: Dänemark – Deutschland (Damen, EM-Quali)",
-        "Alle BBL-Spiele laufen bei DYN"
-      ],
-      "quellen": [
-        "easycredit-bbl.de",
-        "basketball-bund.de"
-      ],
-      "teams": [
-        "ALBA",
-        "OLD",
-        "FCB",
-        "MBC",
-        "TRI",
-        "FRA",
-        "HAG",
-        "LUD",
-        "GER",
-        "DNK"
       ],
       "spieler": []
     }
