@@ -1,14 +1,4 @@
-{"hinweis": "Kommende Spiele der nächsten 3 Monate für den Tab Upcoming. NBA und EL schreibt werkzeuge/spielplan.py, BBL, BCL und DBB die Update-Routine. Die nahen Spiele mit TV/Info stehen in data.json → spielplan.", "stand": "2026-12-12T16:14:13+01:00", "bis": "2027-03-14","spiele":[
-{"liga": "BBL", "zeit": "2026-12-12T18:30:00+01:00", "heim": "BON", "gast": "FRA", "tv": "DYN", "info": "Pokal-Viertelfinale"},
-{"liga": "BBL", "zeit": "2026-12-12T20:00:00+01:00", "heim": "WUE", "gast": "FCB", "tv": "DYN", "info": "Pokal-Viertelfinale"},
-{"liga": "NBA", "zeit": "2026-12-12T23:00:00+01:00", "heim": "MEM", "gast": "MIL"},
-{"liga": "NBA", "zeit": "2026-12-13T01:00:00+01:00", "heim": "WAS", "gast": "CHA"},
-{"liga": "NBA", "zeit": "2026-12-13T01:30:00+01:00", "heim": "PHI", "gast": "ORL"},
-{"liga": "NBA", "zeit": "2026-12-13T02:00:00+01:00", "heim": "CLE", "gast": "GSW"},
-{"liga": "NBA", "zeit": "2026-12-13T02:30:00+01:00", "heim": "MIA", "gast": "NYK"},
-{"liga": "NBA", "zeit": "2026-12-13T03:00:00+01:00", "heim": "PHX", "gast": "MIN"},
-{"liga": "NBA", "zeit": "2026-12-13T03:30:00+01:00", "heim": "UTA", "gast": "DEN"},
-{"liga": "NBA", "zeit": "2026-12-13T04:00:00+01:00", "heim": "POR", "gast": "ATL"},
+{"hinweis": "Kommende Spiele der nächsten 3 Monate für den Tab Upcoming. NBA und EL schreibt werkzeuge/spielplan.py, BBL, BCL und DBB die Update-Routine. Die nahen Spiele mit TV/Info stehen in data.json → spielplan.", "stand": "2026-12-13T06:23:26+01:00", "bis": "2027-03-15","spiele":[
 {"liga": "BBL", "zeit": "2026-12-13T15:00:00+01:00", "heim": "CHE", "gast": "VEC", "tv": "DYN", "info": "Pokal-Viertelfinale"},
 {"liga": "BBL", "zeit": "2026-12-13T18:00:00+01:00", "heim": "HAG", "gast": "ALBA", "tv": "DYN", "info": "Pokal-Viertelfinale"},
 {"liga": "NBA", "zeit": "2026-12-13T21:00:00+01:00", "heim": "BKN", "gast": "BOS"},
@@ -904,5 +894,12 @@
 {"liga": "NBA", "zeit": "2027-03-14T02:00:00+01:00", "heim": "CHI", "gast": "MEM"},
 {"liga": "NBA", "zeit": "2027-03-14T02:00:00+01:00", "heim": "DAL", "gast": "NOP"},
 {"liga": "NBA", "zeit": "2027-03-14T02:30:00+01:00", "heim": "MIN", "gast": "PHI"},
-{"liga": "NBA", "zeit": "2027-03-14T04:30:00+01:00", "heim": "POR", "gast": "LAC"}
+{"liga": "NBA", "zeit": "2027-03-14T04:30:00+01:00", "heim": "POR", "gast": "LAC"},
+{"liga": "NBA", "zeit": "2027-03-14T17:00:00+01:00", "heim": "NYK", "gast": "BOS"},
+{"liga": "NBA", "zeit": "2027-03-14T19:30:00+01:00", "heim": "OKC", "gast": "SAS"},
+{"liga": "NBA", "zeit": "2027-03-14T22:00:00+01:00", "heim": "TOR", "gast": "DET"},
+{"liga": "NBA", "zeit": "2027-03-14T23:00:00+01:00", "heim": "SAC", "gast": "CLE"},
+{"liga": "NBA", "zeit": "2027-03-15T00:30:00+01:00", "heim": "DEN", "gast": "MIA"},
+{"liga": "NBA", "zeit": "2027-03-15T01:00:00+01:00", "heim": "MIN", "gast": "WAS"},
+{"liga": "NBA", "zeit": "2027-03-15T03:00:00+01:00", "heim": "LAL", "gast": "GSW"}
 ]}
