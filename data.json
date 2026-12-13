@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-12-13T06:23:00+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-13",
-  "gruss": "Guten Morgen! Der FC Bayern und Frankfurt stehen im Pokal-Final-Four. Heute sind die letzten Viertelfinals: um 15 Uhr Chemnitz gegen Vechta, um 18 Uhr Hagen gegen ALBA BERLIN. In der NBA holten Dennis Schröder und Charlotte in Washington 23 Punkte Rückstand auf. Orlando gewann in Philadelphia, Franz Wagner musste aber verletzt raus. Heute Abend spielt Isaiah Hartenstein mit OKC um 21:30 Uhr gegen Toronto, Moritz Wagner mit den Nets schon um 21 Uhr gegen Boston.",
+  "aktualisiert": "2026-12-13T16:20:00+01:00",
+  "ausgabe": "Nachmittagsausgabe",
+  "gruss": "Hallo am Sonntagnachmittag! In der Nacht hat Atlanta noch in Portland gewonnen: Kingston Flemings gab 17 Vorlagen. Im Pokal ist Chemnitz gegen Vechta gerade im Gange, um 18 Uhr spielt ALBA BERLIN in Hagen um das letzte Ticket fürs Final Four. Heute Abend geht es in der NBA weiter: Moritz Wagner und die Nets empfangen um 21 Uhr Boston, Isaiah Hartenstein spielt mit OKC um 21:30 Uhr gegen Toronto.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
   "quizId": "2026-12-13",
   "zahlDesTages": {
-    "zahl": "24",
-    "text": "Aus fast so vielen Metern traf Ayo Dosunmu (Minnesota) zur Halbzeit in Phoenix – ein Wurf über beinahe das ganze Feld (78 Fuß)."
+    "zahl": "17",
+    "text": "So viele Vorlagen gab Kingston Flemings beim 121:114-Sieg der Atlanta Hawks in Portland – sein Bestwert in dieser Saison."
   },
   "spielerDerWoche": {
     "name": "Victor Wembanyama",
@@ -1196,6 +1196,27 @@
     },
     {
       "liga": "NBA",
+      "datum": "2026-12-12",
+      "runde": "Regular Season",
+      "heim": "POR",
+      "gast": "ATL",
+      "heimPkt": 114,
+      "gastPkt": 121,
+      "bericht": {
+        "text": [
+          "Portland startete stark und führte nach dem ersten Viertel 39:24. Doch Atlanta drehte das Spiel im zweiten und dritten Viertel und gewann am Ende 121:114.",
+          "Kingston Flemings verteilte den Ball wie ein Zauberer: 17 Vorlagen für seine Mitspieler! Jock Landale traf alle fünf Dreier, die er warf."
+        ],
+        "highlights": [
+          "Nickeil Alexander-Walker (ATL): 24 Punkte",
+          "Onyeka Okongwu (ATL): 22 Punkte",
+          "Kingston Flemings (ATL): 16 Punkte, 17 Assists",
+          "Deni Avdija (POR): 25 Punkte, 11 Assists"
+        ]
+      }
+    },
+    {
+      "liga": "NBA",
       "datum": "2026-12-11",
       "runde": "NBA Cup · Finale",
       "heim": "BOS",
@@ -1736,12 +1757,6 @@
     }
   ],
   "spielplan": [
-    {
-      "liga": "NBA",
-      "zeit": "2026-12-13T04:00:00+01:00",
-      "heim": "POR",
-      "gast": "ATL"
-    },
     {
       "liga": "BBL",
       "zeit": "2026-12-13T15:00:00+01:00",
@@ -2377,7 +2392,7 @@
   "tabellen": {
     "nbaWest": {
       "name": "NBA West",
-      "stand": "Stand: 13.12., 06:25 Uhr · nach den Spielen vom 12.12. (US-Zeit) · Portland gegen Atlanta lief da noch",
+      "stand": "Stand: 13.12., 16:20 Uhr · nach allen Spielen vom 12.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2422,7 +2437,7 @@
         {
           "team": "POR",
           "s": 15,
-          "n": 9
+          "n": 10
         },
         {
           "team": "GSW",
@@ -2473,7 +2488,7 @@
     },
     "nbaOst": {
       "name": "NBA Ost",
-      "stand": "Stand: 13.12., 06:25 Uhr · nach den Spielen vom 12.12. (US-Zeit) · Portland gegen Atlanta lief da noch",
+      "stand": "Stand: 13.12., 16:20 Uhr · nach allen Spielen vom 12.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2512,7 +2527,7 @@
         },
         {
           "team": "ATL",
-          "s": 14,
+          "s": 15,
           "n": 9
         },
         {
@@ -4577,6 +4592,15 @@
       "newsId": "2026-12-13-nba-nacht-heat-wolves"
     },
     {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-12-12",
+      "titel": "Kingston Flemings",
+      "team": "ATL",
+      "wert": "17 Assists",
+      "grund": "Der junge Aufbauspieler der Hawks legte in Portland 17 Körbe für seine Mitspieler auf – so viele wie in keinem anderen Spiel dieser Saison. Atlanta holte 15 Punkte Rückstand auf."
+    },
+    {
       "art": "spiel",
       "liga": "NBA",
       "datum": "2026-12-12",
@@ -4595,16 +4619,6 @@
       "wert": "Wende im Schlussviertel",
       "grund": "Bayern lag vor dem letzten Viertel 52:55 hinten, gewann es aber 22:13 und steht im Pokal-Final-Four.",
       "newsId": "2026-12-13-pokal-bayern-frankfurt-final-four"
-    },
-    {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-12-12",
-      "titel": "Zyon Pullin",
-      "team": "MIN",
-      "wert": "8 von 9",
-      "grund": "Er traf fast jeden Wurf und machte 25 Punkte – so viele wie noch nie in seiner NBA-Karriere.",
-      "newsId": "2026-12-13-nba-nacht-heat-wolves"
     },
     {
       "art": "spieler",
