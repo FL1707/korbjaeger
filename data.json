@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-12-14T06:21:00+01:00",
-  "ausgabe": "Morgenausgabe",
-  "gruss": "Guten Morgen und einen guten Start in die Woche! ALBA BERLIN hat in Hagen 121:112 gewonnen, mit 19 Dreiern einen Vereinsrekord eingestellt und spielt im Februar beim Pokal-Final-Four in München gegen Frankfurt. In der NBA zauberte Victor Wembanyama mit 46 Punkten, und OKC schlug Toronto. Heute Nacht spielen Dennis Schröder und Hannes Steinbach mit Charlotte gegen Toronto, Moritz Wagner mit Brooklyn in Detroit.",
+  "aktualisiert": "2026-12-14T16:30:00+01:00",
+  "ausgabe": "Nachmittagsausgabe",
+  "gruss": "Hallo am Montagnachmittag! Heute Nacht wird es für die deutschen NBA-Spieler spannend: Dennis Schröder und Hannes Steinbach spielen mit Charlotte gegen Toronto, Tristan da Silva mit Orlando gegen Philadelphia. Moritz Wagner und Franz Wagner fallen aus. Und ALBA BERLIN freut sich schon auf das Pokal-Final-Four in München.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
   "quizId": "2026-12-14",
   "zahlDesTages": {
-    "zahl": "19",
-    "text": "So viele Dreier traf ALBA BERLIN beim 121:112 in Hagen – genauso viele wie beim Vereinsrekord 2022 gegen Bamberg."
+    "zahl": "11",
+    "text": "So viele NBA-Spiele gibt es in der Nacht zu Dienstag. Drei davon mit deutschen Spielern im Kader: Charlotte, Orlando und Brooklyn."
   },
   "spielerDerWoche": {
     "name": "Jayson Tatum",
@@ -414,6 +414,53 @@
     "Carmelo Anthony"
   ],
   "news": [
+    {
+      "id": "2026-12-14-nba-vorschau-deutsche-montag",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-14",
+      "tags": [],
+      "titel": "Heute Nacht: Schröder und Steinbach gegen Toronto – zwei Wagners fehlen",
+      "teaser": "In der Nacht zu Dienstag stehen elf NBA-Spiele an. Drei davon sind für deutsche Fans besonders spannend.",
+      "text": [
+        "Um 1 Uhr nachts (deutsche Zeit) geht es los: Die Charlotte Hornets empfangen die Toronto Raptors. Bei Charlotte spielen Dennis Schröder und Rookie Hannes Steinbach. Die Hornets haben am Samstag in Washington eine Aufholjagd geschafft und wollen nachlegen. Kon Knueppel fällt bei Charlotte aus.",
+        "Toronto hat am Sonntag in Oklahoma City verloren. Die Raptors stehen bei 10 Siegen und 14 Niederlagen. Charlotte hat bisher 6 Spiele gewonnen und 17 verloren – ein Sieg gegen Toronto wäre also wichtig.",
+        "Zur selben Zeit spielt Orlando zu Hause gegen Philadelphia. Die beiden Teams haben sich erst am Samstag getroffen. Da gewann Orlando klar mit 118:100. Franz Wagner fällt diesmal aus. Umso mehr kommt es auf Tristan da Silva an, der beim letzten Duell 5 Dreier traf.",
+        "Auch Moritz Wagner kann für Brooklyn in Detroit nicht spielen. Bei den Pistons fehlt Cade Cunningham. Golden State mit Stephen Curry spielt um 2 Uhr in Memphis."
+      ],
+      "fakten": [
+        "Hornets – Raptors: 1:00 Uhr",
+        "Magic – 76ers: 1:00 Uhr",
+        "Pistons – Nets: 1:00 Uhr",
+        "Grizzlies – Warriors: 2:00 Uhr",
+        "Am Samstag: Magic 118, 76ers 100"
+      ],
+      "quellen": [
+        "ESPN",
+        "NBA.com"
+      ],
+      "teams": [
+        "CHA",
+        "TOR",
+        "ORL",
+        "PHI",
+        "DET",
+        "BKN",
+        "GSW",
+        "MEM"
+      ],
+      "spieler": [
+        "Dennis Schröder",
+        "Hannes Steinbach",
+        "Kon Knueppel",
+        "Tristan da Silva",
+        "Franz Wagner",
+        "Moritz Wagner",
+        "Cade Cunningham",
+        "Stephen Curry"
+      ]
+    },
     {
       "id": "2026-12-14-alba-hagen-final-four",
       "liga": "BBL",
@@ -1534,8 +1581,7 @@
       "liga": "NBA",
       "zeit": "2026-12-15T01:00:00+01:00",
       "heim": "DET",
-      "gast": "BKN",
-      "info": "mit M. Wagner"
+      "gast": "BKN"
     },
     {
       "liga": "NBA",
@@ -2850,10 +2896,10 @@
       "position": "Guard",
       "favorit": true,
       "stats": {
-        "spiele": 23,
+        "spiele": 24,
         "pkt": 31.3,
-        "reb": 4.3,
-        "ast": 5.3
+        "reb": 4.2,
+        "ast": 5.2
       },
       "notiz": "32 Punkte beim 116:110 gegen Toronto – OKC drehte das Spiel im letzten Viertel."
     },
@@ -3026,10 +3072,10 @@
       "nummer": "1",
       "position": "Center",
       "stats": {
-        "spiele": 23,
-        "pkt": 31.6,
-        "reb": 12.3,
-        "ast": 3.0
+        "spiele": 24,
+        "pkt": 32.2,
+        "reb": 12.4,
+        "ast": 3.3
       },
       "notiz": "46 Punkte, 15 Rebounds und 8 Assists beim 111:106 nach Verlängerung gegen die Clippers."
     },
@@ -4368,13 +4414,13 @@
     },
     {
       "art": "spiel",
-      "liga": "BBL",
-      "datum": "2026-12-13",
-      "heim": "CHE",
-      "gast": "VEC",
-      "wert": "40 Punkte vorne",
-      "grund": "Ein Pokal-Viertelfinale ist meistens eng. Chemnitz führte gegen Vechta aber zwischenzeitlich mit 40 Punkten und gewann 97:62.",
-      "newsId": "2026-12-14-chemnitz-vechta-final-four-komplett"
+      "liga": "NBA",
+      "datum": "2026-12-12",
+      "heim": "WAS",
+      "gast": "CHA",
+      "wert": "23 Punkte zurück",
+      "grund": "Charlotte lag in Washington schon mit 23 Punkten hinten und kurz vor Schluss noch mit 11. Dann kam ein 20:3-Lauf – und die Hornets gewannen 96:90.",
+      "newsId": "2026-12-13-hornets-aufholjagd-washington"
     },
     {
       "art": "spieler",
@@ -4389,22 +4435,12 @@
     {
       "art": "spieler",
       "liga": "NBA",
-      "datum": "2026-12-13",
-      "titel": "Michael Porter Jr.",
-      "team": "NOP",
-      "wert": "28 Punkte",
-      "grund": "Sein allererstes Spiel für New Orleans – und er war gleich der beste Werfer seines neuen Teams. Die Pelicans beendeten damit drei Niederlagen in Folge.",
-      "newsId": "2026-12-14-nba-sonntag-tatum-porter"
-    },
-    {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-12-13",
-      "titel": "Darius Acuff Jr.",
-      "team": "SAC",
-      "wert": "7 von 10 Dreiern",
-      "grund": "Der Rookie der Kings machte 36 Punkte. Es war schon sein achtes Spiel mit mindestens 30 Punkten in seiner ersten NBA-Saison.",
-      "newsId": "2026-12-14-nba-sonntag-tatum-porter"
+      "datum": "2026-12-12",
+      "titel": "Yaxel Lendeborg",
+      "team": "GSW",
+      "wert": "27 Punkte",
+      "grund": "Der Rookie war beim 116:106 in Cleveland der beste Werfer der Warriors – noch vor Stephen Curry. Dazu kamen 9 Assists.",
+      "newsId": "2026-12-13-warriors-rookie-lendeborg"
     }
   ],
   "legacyGestellt": [
