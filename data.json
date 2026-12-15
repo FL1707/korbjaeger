@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-12-15T06:15:00+01:00",
-  "ausgabe": "Morgenausgabe",
-  "gruss": "Guten Morgen am Dienstag! Was für eine NBA-Nacht: Julius Randle traf für Brooklyn mit der Schlusssirene, Cedric Coward machte 44 Punkte gegen Stephen Curry, und Tristan da Silva und Dennis Schröder feierten Siege mit Orlando und Charlotte. Heute Abend spielt der FC Bayern bei Real Madrid, am Mittwoch ist ALBA BERLIN in Braunschweig gefordert.",
+  "aktualisiert": "2026-12-15T16:15:00+01:00",
+  "ausgabe": "Nachmittagsausgabe",
+  "gruss": "Hallo am Dienstagnachmittag! Die Los Angeles Lakers haben in der Nacht noch gegen New Orleans gewonnen – Austin Reaves machte 31 Punkte und 10 Assists. Heute Abend spielt der FC Bayern in der Euroleague bei Real Madrid. In der NBA müssen Victor Wembanyama und die San Antonio Spurs in Cleveland ran. Und am Mittwoch spielt ALBA BERLIN in Braunschweig.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
   "quizId": "2026-12-15",
   "zahlDesTages": {
-    "zahl": "44",
-    "text": "So viele Punkte machte Cedric Coward beim 135:129 von Memphis gegen Golden State – sein Karrierebestwert. Stephen Curry kam auf 40."
+    "zahl": "21",
+    "text": "So viele Spiele haben die San Antonio Spurs schon gewonnen – mehr als jedes andere NBA-Team. Heute Nacht spielen sie in Cleveland."
   },
   "spielerDerWoche": {
     "name": "Jayson Tatum",
@@ -414,6 +414,55 @@
     "Domantas Sabonis"
   ],
   "news": [
+    {
+      "id": "2026-12-15-lakers-reaves-spurs-cleveland",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-15",
+      "tags": [],
+      "titel": "Reaves führt die Lakers zum Sieg – heute Nacht wartet Cleveland auf die Spurs",
+      "teaser": "Die Lakers schlugen New Orleans mit 111:103. Austin Reaves machte 31 Punkte und 10 Assists. In der Nacht zu Mittwoch gibt es nur zwei NBA-Spiele.",
+      "text": [
+        "Das letzte Spiel der Nacht endete erst am Morgen deutscher Zeit: Die Los Angeles Lakers haben zu Hause die New Orleans Pelicans mit 111:103 geschlagen. Bester Mann war Austin Reaves. Er machte 31 Punkte und verteilte 10 Assists. Das nennt man ein Double-Double.",
+        "Lange war es eng. Nach dem ersten Viertel führten die Pelicans sogar. Im letzten Viertel machten die Lakers dann 32 Punkte und zogen davon. Quentin Grimes traf 5 Dreier und kam auf 19 Punkte. Walker Kessler holte 10 Rebounds und blockte 6 Würfe. Bei New Orleans war Zion Williamson mit 24 Punkten der beste Werfer.",
+        "Die Lakers haben jetzt 19 Siege und 6 Niederlagen. Im Westen stehen nur die San Antonio Spurs besser da. Die Spurs mit Victor Wembanyama spielen heute Nacht um 2 Uhr (deutsche Zeit) in Cleveland. Am Sonntag hatte Wembanyama 46 Punkte gegen die Clippers gemacht.",
+        "Um 5 Uhr spielt außerdem Portland zu Hause gegen Denver. Mehr NBA-Spiele gibt es in dieser Nacht nicht. In der Nacht zu Donnerstag geht es dann richtig los – mit 13 Spielen, auch mit Dennis Schröder, Tristan da Silva, Moritz Wagner und Isaiah Hartenstein."
+      ],
+      "fakten": [
+        "Lakers 111, Pelicans 103",
+        "Austin Reaves: 31 Punkte, 10 Assists",
+        "Quentin Grimes: 19 Punkte, 5 Dreier",
+        "Walker Kessler: 10 Rebounds, 6 Blocks",
+        "Heute Nacht: Cavaliers – Spurs (2:00 Uhr), Trail Blazers – Nuggets (5:00 Uhr)"
+      ],
+      "quellen": [
+        "ESPN"
+      ],
+      "teams": [
+        "LAL",
+        "NOP",
+        "SAS",
+        "CLE",
+        "POR",
+        "DEN",
+        "CHA",
+        "ORL",
+        "BKN",
+        "OKC"
+      ],
+      "spieler": [
+        "Austin Reaves",
+        "Quentin Grimes",
+        "Walker Kessler",
+        "Zion Williamson",
+        "Victor Wembanyama",
+        "Dennis Schröder",
+        "Tristan da Silva",
+        "Moritz Wagner",
+        "Isaiah Hartenstein"
+      ]
+    },
     {
       "id": "2026-12-15-coward-44-curry-40",
       "liga": "NBA",
@@ -974,6 +1023,28 @@
     }
   ],
   "ergebnisse": [
+    {
+      "liga": "NBA",
+      "datum": "2026-12-14",
+      "runde": "Regular Season",
+      "heim": "LAL",
+      "gast": "NOP",
+      "heimPkt": 111,
+      "gastPkt": 103,
+      "newsId": "2026-12-15-lakers-reaves-spurs-cleveland",
+      "bericht": {
+        "text": [
+          "Die Pelicans führten nach dem ersten Viertel, doch die Lakers blieben dran. Im letzten Viertel machten sie 32 Punkte und gewannen sicher.",
+          "Austin Reaves war der Chef auf dem Feld: 31 Punkte und 10 Assists. Bei New Orleans traf Zion Williamson am besten."
+        ],
+        "highlights": [
+          "Austin Reaves (LAL): 31 Punkte, 10 Assists",
+          "Quentin Grimes (LAL): 19 Punkte, 5 Dreier",
+          "Walker Kessler (LAL): 10 Rebounds, 6 Blocks",
+          "Zion Williamson (NOP): 24 Punkte"
+        ]
+      }
+    },
     {
       "liga": "NBA",
       "datum": "2026-12-14",
@@ -1609,12 +1680,6 @@
     }
   ],
   "spielplan": [
-    {
-      "liga": "NBA",
-      "zeit": "2026-12-15T04:00:00+01:00",
-      "heim": "LAL",
-      "gast": "NOP"
-    },
     {
       "liga": "EL",
       "zeit": "2026-12-15T18:00:00+01:00",
@@ -2323,7 +2388,7 @@
   "tabellen": {
     "nbaWest": {
       "name": "NBA West",
-      "stand": "Stand: 15.12., 06:15 Uhr · nach den Spielen vom 14.12. (US-Zeit), Lakers – Pelicans lief noch",
+      "stand": "Stand: 15.12., 16:15 Uhr · nach allen Spielen vom 14.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2347,7 +2412,7 @@
         },
         {
           "team": "LAL",
-          "s": 18,
+          "s": 19,
           "n": 6
         },
         {
@@ -2398,7 +2463,7 @@
         {
           "team": "NOP",
           "s": 8,
-          "n": 18
+          "n": 19
         },
         {
           "team": "UTA",
@@ -2419,7 +2484,7 @@
     },
     "nbaOst": {
       "name": "NBA Ost",
-      "stand": "Stand: 15.12., 06:15 Uhr · nach den Spielen vom 14.12. (US-Zeit), Lakers – Pelicans lief noch",
+      "stand": "Stand: 15.12., 16:15 Uhr · nach allen Spielen vom 14.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -3040,8 +3105,8 @@
       "position": "Guard",
       "favorit": true,
       "stats": {
-        "spiele": 13,
-        "pkt": 28.6,
+        "spiele": 14,
+        "pkt": 29.4,
         "reb": 3.4,
         "ast": 3.8
       },
@@ -3083,9 +3148,9 @@
       "deutsch": true,
       "favorit": true,
       "stats": {
-        "spiele": 12,
-        "pkt": 9.4,
-        "reb": 2.9,
+        "spiele": 13,
+        "pkt": 8.8,
+        "reb": 2.8,
         "ast": 4.1
       },
       "notiz": "4 Assists in 12 Minuten beim 110:99 gegen Toronto."
@@ -3111,10 +3176,10 @@
       "position": "Forward",
       "deutsch": true,
       "stats": {
-        "spiele": 21,
-        "pkt": 14.3,
+        "spiele": 22,
+        "pkt": 14.5,
         "reb": 3.7,
-        "ast": 1.5
+        "ast": 1.6
       },
       "notiz": "17 Punkte und 5 Assists beim 133:101 gegen Philadelphia."
     },
@@ -3137,10 +3202,10 @@
       "nummer": "23",
       "position": "Forward",
       "stats": {
-        "spiele": 20,
-        "pkt": 17.7,
-        "reb": 6.7,
-        "ast": 6.5
+        "spiele": 21,
+        "pkt": 17.5,
+        "reb": 6.4,
+        "ast": 6.4
       },
       "notiz": "14 Punkte bei der 101:133-Niederlage in Orlando."
     },
@@ -3150,10 +3215,10 @@
       "nummer": "11",
       "position": "Guard",
       "stats": {
-        "spiele": 25,
-        "pkt": 25.6,
+        "spiele": 26,
+        "pkt": 25.3,
         "reb": 3.0,
-        "ast": 6.0
+        "ast": 5.9
       },
       "notiz": "Die Knicks gewannen ohne viele Punkte von ihm in Houston – Mikal Bridges machte 30."
     },
