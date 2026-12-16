@@ -1,7 +1,7 @@
 {
-  "aktualisiert": "2026-12-16T06:22:47+01:00",
-  "ausgabe": "Morgenausgabe",
-  "gruss": "Guten Morgen am Mittwoch! Was für ein Krimi in Madrid: Der FC Bayern hat in der Euroleague bei Real Madrid mit 100:99 gewonnen. In der NBA machte Victor Wembanyama 39 Punkte beim Sieg der San Antonio Spurs in Cleveland. Heute Abend um 20 Uhr spielt ALBA BERLIN in Braunschweig. Und in der Nacht gibt es 13 NBA-Spiele – mit Dennis Schröder, Moritz Wagner, Tristan da Silva und Isaiah Hartenstein.",
+  "aktualisiert": "2026-12-16T16:04:47+01:00",
+  "ausgabe": "Nachmittagsausgabe",
+  "gruss": "Hallo am Mittwochnachmittag! Gestern Abend hat der FC Bayern in der Euroleague bei Real Madrid mit 100:99 gewonnen – was für ein Krimi. In der Nacht siegten die Denver Nuggets in Portland, Nikola Jokić machte 30 Punkte. Heute um 20 Uhr spielt ALBA BERLIN in Braunschweig. Und in der Nacht stehen 13 NBA-Spiele an – mit Dennis Schröder, Moritz Wagner, Tristan da Silva und Isaiah Hartenstein.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
@@ -1000,6 +1000,27 @@
       }
     },
     {
+      "liga": "NBA",
+      "datum": "2026-12-15",
+      "runde": "Regular Season",
+      "heim": "POR",
+      "gast": "DEN",
+      "heimPkt": 111,
+      "gastPkt": 120,
+      "bericht": {
+        "text": [
+          "Die Denver Nuggets haben in Portland mit 120:111 gewonnen. Nach dem ersten Viertel lag Portland noch knapp vorne. Im zweiten und dritten Viertel zog Denver aber davon.",
+          "Nikola Jokić war wieder der beste Werfer: Er machte 30 Punkte und traf 11 Freiwürfe. Jamal Murray kam auf 20 Punkte, DeMar DeRozan auf 17. Portland kämpfte im letzten Viertel mit 38 Punkten noch einmal, kam aber nicht mehr heran."
+        ],
+        "highlights": [
+          "Nikola Jokić: 30 Punkte, 6 Assists",
+          "Jamal Murray: 20 Punkte",
+          "Deni Avdija (Portland): 25 Punkte, 6 Assists",
+          "Ja Morant (Portland): 21 Punkte"
+        ]
+      }
+    },
+    {
       "liga": "EL",
       "datum": "2026-12-15",
       "runde": "17. Runde",
@@ -1661,12 +1682,6 @@
     }
   ],
   "spielplan": [
-    {
-      "liga": "NBA",
-      "zeit": "2026-12-16T05:00:00+01:00",
-      "heim": "POR",
-      "gast": "DEN"
-    },
     {
       "liga": "BCL",
       "zeit": "2026-12-16T18:00:00+01:00",
@@ -2396,7 +2411,7 @@
   "tabellen": {
     "nbaWest": {
       "name": "NBA West",
-      "stand": "Stand: 16.12., 6:22 Uhr · nach den Spielen vom 15.12. (US-Zeit), Portland – Denver lief noch",
+      "stand": "Stand: 16.12., 16 Uhr · nach den Spielen vom 15.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2439,19 +2454,19 @@
           "n": 9
         },
         {
-          "team": "POR",
-          "s": 15,
-          "n": 10
-        },
-        {
           "team": "DAL",
           "s": 14,
           "n": 10
         },
         {
           "team": "DEN",
-          "s": 13,
+          "s": 14,
           "n": 10
+        },
+        {
+          "team": "POR",
+          "s": 15,
+          "n": 11
         },
         {
           "team": "GSW",
@@ -2492,7 +2507,7 @@
     },
     "nbaOst": {
       "name": "NBA Ost",
-      "stand": "Stand: 16.12., 6:22 Uhr · nach den Spielen vom 15.12. (US-Zeit), Portland – Denver lief noch",
+      "stand": "Stand: 16.12., 16 Uhr · nach den Spielen vom 15.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -3262,12 +3277,12 @@
       "nummer": "15",
       "position": "Center",
       "stats": {
-        "spiele": 23,
-        "pkt": 23.8,
-        "reb": 10.7,
-        "ast": 8.9
+        "spiele": 24,
+        "pkt": 24.1,
+        "reb": 10.4,
+        "ast": 8.8
       },
-      "notiz": "30 Punkte, 13 Rebounds, 10 Assists gegen Sacramento – sein 204. Triple-Double."
+      "notiz": "30 Punkte beim 120:111-Sieg der Nuggets in Portland."
     },
     {
       "name": "Victor Wembanyama",
@@ -3275,10 +3290,10 @@
       "nummer": "1",
       "position": "Center",
       "stats": {
-        "spiele": 24,
-        "pkt": 32.2,
+        "spiele": 25,
+        "pkt": 32.4,
         "reb": 12.4,
-        "ast": 3.3
+        "ast": 3.2
       },
       "notiz": "46 Punkte, 15 Rebounds und 8 Assists beim 111:106 nach Verlängerung gegen die Clippers."
     },
@@ -3293,7 +3308,7 @@
         "reb": 3.2,
         "ast": 4.2
       },
-      "notiz": "Beim 116:94 gegen Golden State fehlte er. Portland gewann trotzdem deutlich."
+      "notiz": "Fehlte beim 111:120 gegen Denver. Deni Avdija machte 25 Punkte für Portland."
     }
   ],
   "rekorde": [
