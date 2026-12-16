@@ -2,6 +2,147 @@
   "hinweis": "Ältere Artikel, die aus data.json herausgefallen sind. Gleicher Aufbau wie data.json/news. Neueste zuerst; Artikel älter als 4 Wochen werden gelöscht.",
   "news": [
     {
+      "id": "2026-12-15-euroleague-bayern-madrid",
+      "liga": "EL",
+      "lang": "en",
+      "motiv": "duell",
+      "datum": "2026-12-15",
+      "tags": [],
+      "titel": "Big game in Madrid: FC Bayern plays Real",
+      "teaser": "On Tuesday night FC Bayern Munich plays at Real Madrid in the Euroleague. It is a hard week with two games.",
+      "text": [
+        "The Euroleague is back! On Tuesday at 8:45 p.m. (German time), FC Bayern Munich plays at Real Madrid. Real Madrid is one of the most famous clubs in Europe.",
+        "It is not an easy season for Bayern in the Euroleague. They have won 4 games and lost 12. Real Madrid has 9 wins and 7 losses. In the German league it is very different: Bayern is in first place with 10 wins and only 1 loss.",
+        "This is a double week. On Friday at 8 p.m., Bayern plays at home against Panathinaikos Athens. Panathinaikos is in second place with 12 wins."
+      ],
+      "fakten": [
+        "Tuesday, 8:45 p.m.: Real Madrid vs. FC Bayern",
+        "Bayern in the Euroleague: 4 wins, 12 losses",
+        "Bayern in the BBL: 10 wins, 1 loss",
+        "Friday, 8 p.m.: FC Bayern vs. Panathinaikos"
+      ],
+      "quellen": [
+        "euroleaguebasketball.net",
+        "easycredit-bbl.de"
+      ],
+      "teams": [
+        "FCB",
+        "RMA",
+        "PAO"
+      ],
+      "spieler": [],
+      "vokabeln": [
+        {
+          "en": "famous",
+          "de": "berühmt"
+        },
+        {
+          "en": "easy",
+          "de": "leicht"
+        },
+        {
+          "en": "first place",
+          "de": "erster Platz"
+        },
+        {
+          "en": "at home",
+          "de": "zu Hause"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-chemnitz-vechta-final-four-komplett",
+      "liga": "BBL",
+      "lang": "de",
+      "motiv": "pokal",
+      "datum": "2026-12-14",
+      "tags": [],
+      "titel": "Chemnitz überrollt Vechta – das Final Four ist komplett",
+      "teaser": "Die NINERS Chemnitz gewannen im Pokal-Viertelfinale mit 97:62 gegen RASTA Vechta. Jetzt stehen alle vier Teams für das Final Four in München fest.",
+      "text": [
+        "Was für ein Start! Die NINERS Chemnitz führten gegen RASTA Vechta schon nach fünf Minuten mit 17:2. Nach dem ersten Viertel stand es 27:10. Vechta traf im ersten Viertel nur zwei von 18 Würfen.",
+        "Chemnitz spielte schnell nach vorne und verteidigte stark. Kurz vor Schluss lagen die NINERS sogar mit 40 Punkten vorne. Am Ende hieß es 97:62. Stefan Smith war mit 19 Punkten bester Werfer. Nighael Ceaser machte 15 Punkte, holte 8 Rebounds und zeigte mehrere krachende Dunks.",
+        "Damit ist das Final Four komplett: Der FC Bayern, die SKYLINERS Frankfurt, ALBA BERLIN und die NINERS Chemnitz spielen am 20. und 21. Februar in München um den Pokal. Die Halbfinals: Bayern gegen Chemnitz und ALBA gegen Frankfurt. Für Chemnitz ist es die erste Final-Four-Teilnahme seit 2022."
+      ],
+      "fakten": [
+        "NINERS Chemnitz 97, RASTA Vechta 62",
+        "Nach dem 1. Viertel: 27:10",
+        "Höchste Führung: 40 Punkte (95:55)",
+        "Stefan Smith: 19 Punkte",
+        "Nighael Ceaser: 15 Punkte, 8 Rebounds",
+        "Halbfinals: FC Bayern – Chemnitz, ALBA – Frankfurt"
+      ],
+      "quellen": [
+        "RASTA Vechta",
+        "ALBA BERLIN"
+      ],
+      "teams": [
+        "CHE",
+        "VEC",
+        "FCB",
+        "FRA",
+        "ALBA"
+      ],
+      "spieler": []
+    },
+    {
+      "id": "2026-12-14-nba-sonntag-tatum-porter",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-14",
+      "tags": [],
+      "titel": "Tatum-Show in Brooklyn und ein starkes Debüt in Sacramento",
+      "teaser": "Jayson Tatum führte Boston mit 36 Punkten zum Sieg bei den Nets. Michael Porter Jr. machte in seinem ersten Spiel für New Orleans 28 Punkte. Und Chicago stoppte Houston.",
+      "text": [
+        "Boston feierte nach dem Sieg im NBA Cup gleich den nächsten Erfolg: 115:105 bei den Brooklyn Nets. Zur Halbzeit lagen die Celtics noch hinten. Dann machte Jayson Tatum im dritten Viertel 20 Punkte und traf 5 von 5 Dreiern. Am Ende hatte er 36 Punkte und 11 Assists. Bei den Nets spielte Trey Murphy III zum ersten Mal mit und machte 12 Punkte.",
+        "In Sacramento gab Michael Porter Jr. sein Debüt für die New Orleans Pelicans. Er war erst wenige Tage vorher von Brooklyn gekommen und machte gleich 28 Punkte. New Orleans gewann 122:110. Kings-Rookie Darius Acuff Jr. traf 7 von 10 Dreiern und kam auf 36 Punkte.",
+        "Außerdem: Die Chicago Bulls beendeten Houstons Serie von sieben Siegen mit 115:107. Houston traf nur 5 von 29 Dreiern. In Indiana hatte Center Ivica Zubac 28 Punkte und 16 Rebounds, Aaron Nesmith traf 6 Dreier und machte 32 Punkte. Die Pacers gewannen 122:108 gegen Detroit."
+      ],
+      "fakten": [
+        "Nets 105, Celtics 115 – Tatum: 36 Punkte, 11 Assists",
+        "Kings 110, Pelicans 122 – Porter Jr.: 28 Punkte im ersten Spiel",
+        "Darius Acuff Jr. (SAC): 36 Punkte, 7 von 10 Dreiern",
+        "Bulls 115, Rockets 107 – Houstons Serie endet",
+        "Pacers 122, Pistons 108 – Nesmith: 32 Punkte"
+      ],
+      "quellen": [
+        "AP",
+        "ESPN"
+      ],
+      "teams": [
+        "BOS",
+        "BKN",
+        "NOP",
+        "SAC",
+        "CHI",
+        "HOU",
+        "IND",
+        "DET"
+      ],
+      "spieler": [
+        "Jayson Tatum",
+        "Derrick White",
+        "Sam Hauser",
+        "Julius Randle",
+        "Trey Murphy III",
+        "Mikel Brown Jr.",
+        "Michael Porter Jr.",
+        "Zion Williamson",
+        "Darius Acuff Jr.",
+        "Zach LaVine",
+        "Jordan Hawkins",
+        "Matas Buzelis",
+        "Amen Thompson",
+        "Kevin Durant",
+        "Alperen Sengun",
+        "Ivica Zubac",
+        "Aaron Nesmith",
+        "Pascal Siakam",
+        "Daniss Jenkins"
+      ]
+    },
+    {
       "id": "2026-12-14-nba-vorschau-deutsche-montag",
       "liga": "NBA",
       "lang": "de",
@@ -47,6 +188,44 @@
         "Cade Cunningham",
         "Stephen Curry"
       ]
+    },
+    {
+      "id": "2026-12-13-pokal-bayern-frankfurt-final-four",
+      "liga": "BBL",
+      "lang": "de",
+      "motiv": "pokal",
+      "datum": "2026-12-13",
+      "tags": [],
+      "titel": "Pokal: Bayern und Frankfurt im Final Four – heute ist ALBA dran",
+      "teaser": "Der FC Bayern dreht in Würzburg das Spiel im letzten Viertel. Frankfurt gewinnt deutlich in Bonn. Heute um 18 Uhr spielt ALBA in Hagen um den letzten Platz.",
+      "text": [
+        "Im Pokal-Viertelfinale sind die ersten zwei Teams weiter. Der FC Bayern München gewann bei den Würzburg Baskets mit 74:68. Die Frankfurt Skyliners siegten bei den Telekom Baskets Bonn sogar mit 99:82.",
+        "In Würzburg wurde es richtig spannend. Bayern führte zur Halbzeit mit 42:31. Doch nach der Pause drehte Würzburg auf und schaffte einen Lauf von 18:1. Vor dem letzten Viertel lag Bayern plötzlich mit 52:55 hinten. Im Schlussviertel kämpften sich die Münchner zurück und gewannen es 22:13. Duane Washington Jr. war Bayerns bester Werfer, auch Andreas Obst half in der Schlussphase mit. Bemerkenswert: Bayern hatte erst zwei Tage vorher in Mailand in der Euroleague gespielt.",
+        "Frankfurt lag in Bonn schon zur Halbzeit mit 58:49 vorne. Im letzten Viertel machten die Skyliners noch einmal 27 Punkte und ließen nur 12 zu. Judah Mintz war mit 22 Punkten der beste Werfer. Für Bonn war es die erste Heimniederlage der Saison.",
+        "Heute geht es weiter: Um 15 Uhr spielt Chemnitz gegen Vechta, um 18 Uhr muss ALBA BERLIN in Hagen ran. Das Final Four findet am 20. und 21. Februar in München statt."
+      ],
+      "fakten": [
+        "Würzburg 68, Bayern 74 (Halbzeit 31:42)",
+        "Bonn 82, Frankfurt 99 (Halbzeit 49:58)",
+        "Heute: Chemnitz – Vechta (15 Uhr), Hagen – ALBA (18 Uhr)",
+        "Final Four: 20./21. Februar 2027 in München"
+      ],
+      "quellen": [
+        "dpa",
+        "Sport1",
+        "hessenschau"
+      ],
+      "teams": [
+        "FCB",
+        "WUE",
+        "FRA",
+        "BON",
+        "CHE",
+        "VEC",
+        "HAG",
+        "ALBA"
+      ],
+      "spieler": []
     },
     {
       "id": "2026-12-13-nba-nacht-heat-wolves",
@@ -7213,281 +7392,6 @@
         "Brice Sensabaugh",
         "Keyonte George",
         "Brook Lopez"
-      ]
-    },
-    {
-      "id": "2026-11-17-shannon-career-high-34",
-      "liga": "NBA",
-      "lang": "en",
-      "motiv": "zahlen",
-      "datum": "2026-11-17",
-      "tags": [],
-      "titel": "Terrence Shannon Jr. scores 34 – a new career high",
-      "teaser": "Minnesota beat Portland 106-98. Terrence Shannon Jr. scored more points than ever before in the NBA.",
-      "text": [
-        "The Minnesota Timberwolves beat the Portland Trail Blazers 106-98.",
-        "The star of the night was Terrence Shannon Jr. He scored 34 points. That is his career high. He made 15 of 16 free throws.",
-        "Portland started well and was ahead by 10 points in the first half. Then Shannon scored 12 points in the second quarter. At halftime, Minnesota was ahead 59-51.",
-        "Rudy Gobert had 18 points and 15 rebounds. For Portland, Deni Avdija scored 27 points. The two teams play again on Tuesday night in Minneapolis."
-      ],
-      "vokabeln": [
-        {
-          "en": "career high",
-          "de": "Karrierebestwert"
-        },
-        {
-          "en": "free throw",
-          "de": "Freiwurf"
-        },
-        {
-          "en": "to be ahead",
-          "de": "vorne liegen, führen"
-        },
-        {
-          "en": "to take the lead",
-          "de": "in Führung gehen"
-        }
-      ],
-      "fakten": [
-        "Final score: Minnesota Timberwolves 106, Portland Trail Blazers 98",
-        "Terrence Shannon Jr.: 34 points (career high), 15 of 16 free throws",
-        "Rudy Gobert: 18 points, 15 rebounds",
-        "Deni Avdija (POR): 27 points",
-        "Minnesota: 10 wins, 4 losses"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "MIN",
-        "POR"
-      ],
-      "spieler": [
-        "Terrence Shannon Jr",
-        "Rudy Gobert",
-        "Deni Avdija",
-        "Donovan Clingan"
-      ]
-    },
-    {
-      "id": "2026-11-17-warriors-ohne-curry-pelicans",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "ball",
-      "datum": "2026-11-17",
-      "tags": [],
-      "titel": "Ohne Curry: Golden State verliert deutlich in New Orleans",
-      "teaser": "Die Warriors verloren mit 94:115 bei den Pelicans. Schon nach dem ersten Viertel lagen sie mit 11:35 hinten. Jeremiah Fears schaffte sein erstes Triple-Double.",
-      "text": [
-        "Für Golden State läuft es gerade gar nicht. In New Orleans verloren die Warriors mit 94:115. Es war die dritte Niederlage hintereinander.",
-        "Stephen Curry fällt mindestens zwei Wochen verletzt aus. Ohne ihren Superstar fanden die Warriors keinen Rhythmus. Das erste Viertel ging mit 11:35 verloren. Golden State traf nur 11 von 46 Dreiern.",
-        "Bester Werfer der Warriors war Yaxel Lendeborg mit 28 Punkten. Brandin Podziemski kam auf 15 Punkte.",
-        "Bei New Orleans feierte Jeremiah Fears ein besonderes Spiel: Mit 19 Punkten, 10 Assists und 10 Rebounds gelang ihm sein erstes Triple-Double in der NBA. Als er im dritten Viertel seinen zehnten Rebound holte, jubelten die Fans laut. Für die Pelicans war es nach sechs Niederlagen endlich wieder ein Sieg. Golden State spielt am Mittwoch in Dallas."
-      ],
-      "fakten": [
-        "Endstand: New Orleans Pelicans – Golden State Warriors 115:94",
-        "Erstes Viertel: 35:11 für New Orleans",
-        "Jeremiah Fears: 19 Punkte, 10 Assists, 10 Rebounds – erstes Triple-Double",
-        "Saddiq Bey (NOP): 23 Punkte, 5 Dreier",
-        "Yaxel Lendeborg (GSW): 28 Punkte",
-        "Golden State: nur 11 von 46 Dreiern",
-        "Stephen Curry fällt mindestens zwei Wochen aus"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "GSW",
-        "NOP",
-        "DAL"
-      ],
-      "spieler": [
-        "Stephen Curry",
-        "Jeremiah Fears",
-        "Saddiq Bey",
-        "Zion Williamson",
-        "Derik Queen",
-        "Yaxel Lendeborg",
-        "Brandin Podziemski"
-      ]
-    },
-    {
-      "id": "2026-11-17-embiid-37-sixers-nets",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "korb",
-      "datum": "2026-11-17",
-      "tags": [],
-      "titel": "Embiid mit 37 Punkten – Philadelphia gewinnt auch ohne LeBron",
-      "teaser": "Die 76ers siegten in Brooklyn mit 135:123. Joel Embiid stellte einen Saisonbestwert auf. Moritz Wagner spielte zehn Minuten für die Nets.",
-      "text": [
-        "Philadelphia bleibt Erster im Osten. In Brooklyn gewannen die 76ers mit 135:123. LeBron James durfte sich nach dem Spiel am Vortag ausruhen. Ohne ihn hat Philadelphia jetzt alle vier Spiele gewonnen.",
-        "Joel Embiid war nicht zu stoppen. Schon zur Pause hatte er 24 Punkte, am Ende 37 – so viele wie noch nie in dieser Saison. Jaylen Brown kam auf 31 Punkte und 13 Rebounds, Tyrese Maxey auf 24 Punkte.",
-        "Im zweiten Viertel trafen die 76ers neun ihrer ersten elf Würfe und gingen mit 78:59 in die Pause. Doch die Nets gaben nicht auf und kamen im letzten Viertel bis auf vier Punkte heran. Dann traf Embiid 51 Sekunden vor Schluss einen Dreier – das war die Entscheidung.",
-        "Bei Brooklyn machte Julius Randle 33 Punkte. Moritz Wagner kam in zehn Minuten auf 4 Punkte und 5 Rebounds. Für die Nets war es die zehnte Niederlage im 13. Spiel."
-      ],
-      "fakten": [
-        "Endstand: Brooklyn Nets – Philadelphia 76ers 123:135",
-        "Joel Embiid: 37 Punkte (Saisonbestwert)",
-        "Jaylen Brown: 31 Punkte, 13 Rebounds",
-        "Tyrese Maxey: 24 Punkte, 9 Assists",
-        "Julius Randle (BKN): 33 Punkte",
-        "Moritz Wagner: 4 Punkte, 5 Rebounds in 10 Minuten",
-        "Philadelphia: 12 Siege, 3 Niederlagen – Platz 1 im Osten"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "PHI",
-        "BKN"
-      ],
-      "spieler": [
-        "Joel Embiid",
-        "Jaylen Brown",
-        "Tyrese Maxey",
-        "LeBron James",
-        "Julius Randle",
-        "Moritz Wagner",
-        "Michael Porter Jr.",
-        "Nolan Traore"
-      ]
-    },
-    {
-      "id": "2026-11-17-magic-siegen-in-boston",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "jubel",
-      "datum": "2026-11-17",
-      "tags": [],
-      "titel": "Vierter Sieg in Folge: Orlando gewinnt endlich wieder in Boston",
-      "teaser": "Mit einem starken letzten Viertel siegte Orlando bei den Celtics mit 115:105. Franz Wagner war fast überall beteiligt, Tristan da Silva traf drei Dreier.",
-      "text": [
-        "Seit Dezember 2022 hatte Orlando in Boston nicht mehr gewonnen. In der Nacht war es endlich so weit: Die Magic siegten bei den Celtics mit 115:105. Es war ihr vierter Sieg hintereinander. Für Boston war es die erste Heimniederlage der Saison.",
-        "Am Anfang trafen beide Teams kaum. Orlando führte zur Pause trotzdem mit 50:41. Im dritten Viertel kam Boston mit Jayson Tatum zurück und lag vor dem letzten Viertel mit 77:75 vorne. Dann drehte Orlando auf und gewann das Schlussviertel mit 40:28.",
-        "Franz Wagner machte 21 Punkte, verteilte 9 Assists und holte 8 Rebounds. Kurz vor Schluss spielte er einen hohen Pass zum Korb, den Wendell Carter Jr. per Alley-oop verwandelte. Danach traf Desmond Bane zum 110:99 – das Spiel war entschieden. Bane war mit 24 Punkten der Topscorer.",
-        "Tristan da Silva kam auf 13 Punkte. Er traf 3 von 5 Dreiern und holte 3 Steals. Schon am Mittwoch geht es für Orlando weiter: Dann kommt Philadelphia."
-      ],
-      "fakten": [
-        "Endstand: Boston Celtics – Orlando Magic 105:115",
-        "Letztes Viertel: 40:28 für Orlando",
-        "Franz Wagner: 21 Punkte, 9 Assists, 8 Rebounds",
-        "Tristan da Silva: 13 Punkte, 3 von 5 Dreiern, 3 Steals",
-        "Desmond Bane: 24 Punkte",
-        "Jayson Tatum (BOS): 24 Punkte, 12 Rebounds",
-        "Erster Magic-Sieg in Boston seit Dezember 2022"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "ORL",
-        "BOS",
-        "PHI"
-      ],
-      "spieler": [
-        "Franz Wagner",
-        "Tristan da Silva",
-        "Desmond Bane",
-        "Wendell Carter Jr.",
-        "Anthony Black",
-        "Jayson Tatum",
-        "Paul George",
-        "Payton Pritchard"
-      ]
-    },
-    {
-      "id": "2026-11-17-nba-montag-boozer-mitchell",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "duell",
-      "datum": "2026-11-17",
-      "tags": [],
-      "titel": "Rookie-Duell an Boozer, 39 Punkte von Mitchell – Phoenix gewinnt endlich auswärts",
-      "teaser": "Cameron Boozer traf sieben Dreier gegen Washington. Donovan Mitchell führte Cleveland zum Sieg über Chicago. Und die Suns feierten in Denver ihren ersten Auswärtssieg.",
-      "text": [
-        "In Washington kam es zum Duell der Rookies: Cameron Boozer von Memphis gegen AJ Dybantsa, die Nummer 1 im Draft. Boozer traf 7 von 13 Dreiern und machte 29 Punkte – so viele wie noch nie in der NBA. Memphis lag zur Pause zurück, gewann dann aber das dritte Viertel mit 42:18 und siegte 136:120. Dybantsa kam auf 21 Punkte. Für die Wizards war es die achte Niederlage in Folge.",
-        "In Cleveland machte Donovan Mitchell 39 Punkte. Er traf 16 von 25 Würfen. Jarrett Allen holte 14 Rebounds. Die Cavaliers schlugen Chicago mit 126:115.",
-        "Phoenix hatte in dieser Saison noch nie auswärts gewonnen. In Denver klappte es: 117:105. Sieben Suns-Spieler machten mindestens zehn Punkte, Devin Booker 20. Nikola Jokić kam für Denver auf 28 Punkte, 15 Rebounds und 7 Assists."
-      ],
-      "fakten": [
-        "Washington – Memphis 120:136 (Boozer 29 Punkte, 7 Dreier)",
-        "Cleveland – Chicago 126:115 (Mitchell 39 Punkte)",
-        "Denver – Phoenix 105:117 (erster Auswärtssieg der Suns)",
-        "Memphis: 7 von 7 Auswärtsspielen gewonnen",
-        "Washington: 8 Niederlagen in Folge"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "MEM",
-        "WAS",
-        "CLE",
-        "CHI",
-        "PHX",
-        "DEN"
-      ],
-      "spieler": [
-        "Cameron Boozer",
-        "AJ Dybantsa",
-        "Zach Edey",
-        "Anthony Davis",
-        "Trae Young",
-        "Donovan Mitchell",
-        "Jarrett Allen",
-        "Norman Powell",
-        "Devin Booker",
-        "Nikola Jokić",
-        "Jamal Murray"
-      ]
-    },
-    {
-      "id": "2026-11-17-heat-fuenf-siege-klay",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "dreier",
-      "datum": "2026-11-17",
-      "tags": [],
-      "titel": "Fünf Siege in Folge: Miami stoppt Houston – Klay jagt Ray Allen",
-      "teaser": "Die Heat schlugen die Rockets mit 128:110 und lagen nie hinten. Klay Thompson traf fünf Dreier und ist jetzt nah an Platz 3 der ewigen Dreier-Liste.",
-      "text": [
-        "Miami ist in Form: Gegen Houston gewannen die Heat mit 128:110 – ihr fünfter Sieg hintereinander. Nach vier Niederlagen zum Saisonstart haben sie jetzt 8 der letzten 10 Spiele gewonnen.",
-        "Houston kam schlecht ins Spiel. In den ersten sechs Minuten machten die Rockets nur zwei Punkte. Miami führte vom Anfang bis zum Ende.",
-        "Giannis Antetokounmpo kam auf 20 Punkte und 13 Rebounds. Klay Thompson traf 5 von 8 Dreiern. Damit hat er in seiner Karriere 2.952 Dreier getroffen. Nur noch 21 fehlen ihm, dann überholt er Ray Allen und ist die Nummer 3 der NBA-Geschichte. Vor ihm lägen dann nur noch Stephen Curry und James Harden.",
-        "Bei Houston machte Alperen Sengun 23 Punkte, Kevin Durant 22. Durant fehlen jetzt noch 83 Punkte bis zu 33.000 Karrierepunkten. Das haben bisher nur vier Spieler geschafft."
-      ],
-      "fakten": [
-        "Endstand: Miami Heat – Houston Rockets 128:110",
-        "Giannis Antetokounmpo: 20 Punkte, 13 Rebounds",
-        "Klay Thompson: 17 Punkte, 5 Dreier – jetzt 2.952 in der Karriere",
-        "Ray Allen (Platz 3): 2.973 Dreier",
-        "Alperen Sengun (HOU): 23 Punkte",
-        "Kevin Durant: 32.917 Karrierepunkte"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "MIA",
-        "HOU",
-        "MIL"
-      ],
-      "spieler": [
-        "Klay Thompson",
-        "Giannis Antetokounmpo",
-        "Andrew Wiggins",
-        "Davion Mitchell",
-        "Alperen Sengun",
-        "Kevin Durant",
-        "Stephen Curry",
-        "James Harden"
       ]
     }
   ]
