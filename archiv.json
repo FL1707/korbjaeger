@@ -2,6 +2,231 @@
   "hinweis": "Ältere Artikel, die aus data.json herausgefallen sind. Gleicher Aufbau wie data.json/news. Neueste zuerst; Artikel älter als 4 Wochen werden gelöscht.",
   "news": [
     {
+      "id": "2026-12-15-magic-hornets-siegen",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "korb",
+      "datum": "2026-12-15",
+      "tags": [],
+      "titel": "Siege für die Deutschen: da Silva stark, Schröder verteilt Pässe",
+      "teaser": "Orlando schlug Philadelphia mit 133:101, Tristan da Silva machte 17 Punkte. Charlotte gewann mit Dennis Schröder gegen Toronto.",
+      "text": [
+        "Ein guter Abend für die deutschen NBA-Spieler! Die Orlando Magic haben die Philadelphia 76ers mit 133:101 deutlich geschlagen. Zwei Tage vorher hatte Orlando schon in Philadelphia gewonnen. Franz Wagner fehlte diesmal.",
+        "Dafür war Tristan da Silva da: Er machte 17 Punkte, traf 3 Dreier und gab 5 Assists. Die meisten Punkte machten Jalen Suggs und Anthony Black mit je 26. Suggs holte dazu 10 Rebounds und 7 Assists. Orlando hat sechs der letzten sieben Spiele gewonnen. Philadelphia mit LeBron James und Joel Embiid hat dagegen viermal hintereinander verloren.",
+        "Auch die Charlotte Hornets jubelten. Sie gewannen gegen die Toronto Raptors mit 110:99. Es war der zweite Sieg in Folge – das hatte Charlotte seit Oktober nicht mehr geschafft. Brandon Miller machte 23 Punkte, Coby White 21. Rookie Christian Anderson traf 4 von 5 Dreiern.",
+        "Dennis Schröder kam in 12 Minuten auf 2 Punkte und 4 Assists. Als er auf dem Feld stand, war Charlotte 11 Punkte besser als Toronto. Charlotte traf insgesamt 16 Dreier, Toronto nur 8."
+      ],
+      "fakten": [
+        "Magic 133, 76ers 101",
+        "Tristan da Silva: 17 Punkte, 5 Assists",
+        "Jalen Suggs und Anthony Black: je 26 Punkte",
+        "Hornets 110, Raptors 99",
+        "Dennis Schröder: 2 Punkte, 4 Assists in 12 Minuten"
+      ],
+      "quellen": [
+        "AP",
+        "ESPN"
+      ],
+      "teams": [
+        "ORL",
+        "PHI",
+        "CHA",
+        "TOR"
+      ],
+      "spieler": [
+        "Tristan da Silva",
+        "Franz Wagner",
+        "Jalen Suggs",
+        "Anthony Black",
+        "LeBron James",
+        "Joel Embiid",
+        "Dennis Schröder",
+        "Brandon Miller",
+        "Coby White",
+        "Christian Anderson",
+        "Scottie Barnes"
+      ]
+    },
+    {
+      "id": "2026-12-15-flagg-35-mavericks",
+      "liga": "NBA",
+      "lang": "en",
+      "motiv": "korb",
+      "datum": "2026-12-15",
+      "tags": [],
+      "titel": "Cooper Flagg scores 35 – Dallas beats Milwaukee",
+      "teaser": "The 19-year-old had 35 points and 11 assists. He was the star of the third quarter.",
+      "text": [
+        "Cooper Flagg is only 19 years old. But on Monday night he played like a big star. The Dallas Mavericks beat the Milwaukee Bucks 119-104.",
+        "Flagg scored 35 points. He also had 11 assists and 7 rebounds. At halftime Milwaukee was ahead 52-48. Then came the third quarter. Flagg made 7 of 9 shots and scored 17 points in that quarter alone. Dallas won the quarter 40-24.",
+        "Zaccharie Risacher helped with 18 points. For Milwaukee, Ryan Rollins scored 24 points. Dallas had lost eight games in a row against Milwaukee. Now they finally won again."
+      ],
+      "fakten": [
+        "Mavericks 119, Bucks 104",
+        "Cooper Flagg: 35 points, 11 assists, 7 rebounds",
+        "Third quarter: Dallas 40, Milwaukee 24",
+        "Zaccharie Risacher: 18 points"
+      ],
+      "quellen": [
+        "AP",
+        "ESPN"
+      ],
+      "teams": [
+        "DAL",
+        "MIL"
+      ],
+      "spieler": [
+        "Cooper Flagg",
+        "Zaccharie Risacher",
+        "Ryan Rollins"
+      ],
+      "vokabeln": [
+        {
+          "en": "halftime",
+          "de": "Halbzeit"
+        },
+        {
+          "en": "quarter",
+          "de": "Viertel"
+        },
+        {
+          "en": "to be ahead",
+          "de": "vorne liegen, führen"
+        },
+        {
+          "en": "finally",
+          "de": "endlich"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-nba-montag-giannis-bridges",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-15",
+      "tags": [],
+      "titel": "Giannis mit Triple-Double, Bridges mit Saisonbestwert",
+      "teaser": "Miami gewann in Chicago, die Knicks in Houston. Boston feierte einen 134:103-Kantersieg.",
+      "text": [
+        "Giannis Antetokounmpo hat für Miami sein drittes Triple-Double geschafft: 28 Punkte, 14 Rebounds und 10 Assists. Die Heat gewannen in Chicago mit 125:120. Bam Adebayo war mit 30 Punkten Topscorer. Im zweiten Viertel spielte Miami super und gewann es mit 47:24. Danach kamen die Bulls noch einmal auf zwei Punkte heran, aber Adebayo traf kurz vor Schluss einen wichtigen Dreier.",
+        "Miami hatte die Saison mit vier Niederlagen begonnen. Jetzt steht das Team bei 17 Siegen und 8 Niederlagen. Das haben laut AP erst zwei andere Teams in der NBA-Geschichte geschafft.",
+        "Die New York Knicks gewannen in Houston mit 113:107. Mikal Bridges machte 30 Punkte – so viele wie noch nie in dieser Saison. Er traf 6 von 10 Dreiern. Houston traf nur 10 von 46 Dreiern.",
+        "Außerdem: Boston schlug Washington mit 134:103, Baylor Scheierman machte 25 Punkte. Phoenix gewann mit Devin Booker (33 Punkte) gegen Atlanta mit 124:106. Und Minnesota siegte in Utah mit 119:115. LaMelo Ball war nach sieben Spielen Pause zurück und machte 29 Punkte."
+      ],
+      "fakten": [
+        "Heat 125, Bulls 120 – Giannis: 28 Punkte, 14 Rebounds, 10 Assists",
+        "Knicks 113, Rockets 107 – Mikal Bridges: 30 Punkte",
+        "Celtics 134, Wizards 103",
+        "Suns 124, Hawks 106 – Devin Booker: 33 Punkte",
+        "Timberwolves 119, Jazz 115 – LaMelo Ball: 29 Punkte"
+      ],
+      "quellen": [
+        "AP",
+        "ESPN"
+      ],
+      "teams": [
+        "MIA",
+        "CHI",
+        "NYK",
+        "HOU",
+        "BOS",
+        "WAS",
+        "PHX",
+        "ATL",
+        "MIN",
+        "UTA"
+      ],
+      "spieler": [
+        "Giannis Antetokounmpo",
+        "Bam Adebayo",
+        "Norman Powell",
+        "Mikal Bridges",
+        "Kevin Durant",
+        "Amen Thompson",
+        "Baylor Scheierman",
+        "Devin Booker",
+        "Collin Gillespie",
+        "LaMelo Ball",
+        "Keyonte George"
+      ]
+    },
+    {
+      "id": "2026-12-15-alba-braunschweig-vorschau",
+      "liga": "BBL",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-15",
+      "tags": [],
+      "titel": "Nach dem Pokal-Erfolg: ALBA muss nach Braunschweig",
+      "teaser": "Am Mittwoch um 20 Uhr spielt ALBA BERLIN bei den Basketball Löwen. Am Sonntag kommt Vechta nach Berlin.",
+      "text": [
+        "Nach dem Pokal-Wochenende geht es in der Bundesliga weiter. ALBA BERLIN spielt am Mittwoch um 20 Uhr in Braunschweig. Es ist ein Nachholspiel vom 3. Spieltag.",
+        "ALBA hat gerade das Final Four im Pokal erreicht. Beim 121:112 in Hagen trafen die Berliner 19 Dreier. In der Liga steht ALBA mit 6 Siegen und 5 Niederlagen auf Platz 9. Braunschweig ist Vorletzter und hat zuletzt acht Spiele hintereinander verloren. ALBA ist also Favorit – aber solche Spiele sind oft schwerer, als man denkt.",
+        "Danach wird es spannend: Am Sonntag um 16:30 Uhr kommt RASTA Vechta nach Berlin. Und am Dienstag, 22. Dezember, empfängt ALBA in der Champions League Slavia Prag. In Gruppe G haben ALBA und Bilbao je 4 Siege und 1 Niederlage. Es geht um den Gruppensieg – nur der Erste kommt direkt ins Achtelfinale."
+      ],
+      "fakten": [
+        "Mittwoch, 20 Uhr: Braunschweig – ALBA",
+        "ALBA in der BBL: Platz 9 (6 Siege, 5 Niederlagen)",
+        "Braunschweig: 8 Niederlagen in Folge",
+        "Sonntag, 16:30 Uhr: ALBA – Vechta",
+        "Dienstag, 22.12.: ALBA – Slavia Prag (Champions League)"
+      ],
+      "quellen": [
+        "easycredit-bbl.de",
+        "championsleague.basketball"
+      ],
+      "teams": [
+        "ALBA",
+        "BRA",
+        "VEC",
+        "SKS",
+        "BIL",
+        "HAG"
+      ],
+      "spieler": []
+    },
+    {
+      "id": "2026-12-15-randle-buzzer-beater-nets",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "jubel",
+      "datum": "2026-12-15",
+      "tags": [],
+      "titel": "Mit der Schlusssirene! Randle schießt die Nets zum Sieg in Detroit",
+      "teaser": "Brooklyn gewann bei den Detroit Pistons mit 108:106. Julius Randle traf in der allerletzten Sekunde.",
+      "text": [
+        "Was für ein Ende in Detroit! 4,2 Sekunden vor Schluss führten die Brooklyn Nets noch mit 106:102. Doch Detroit kam zurück: Erst traf Isaiah Joe einen Freiwurf, dann warf Daniss Jenkins einen Dreier. 106:106 – und nur noch 1,8 Sekunden auf der Uhr.",
+        "Jetzt hatten die Nets den Einwurf. Egor Demin passte zu Julius Randle. Randle drehte sich und traf aus etwa viereinhalb Metern – genau mit der Schlusssirene. Ein echter Buzzer-Beater! Brooklyn gewann 108:106.",
+        "Randle war mit 25 Punkten und 11 Rebounds der beste Werfer des Spiels. Rookie Mikel Brown Jr. machte 22 Punkte und 8 Assists, Noah Clowney kam auf 21 Punkte. Moritz Wagner fehlte den Nets wie schon am Vortag.",
+        "Für Brooklyn war es der vierte Sieg aus den letzten fünf Spielen. In der Nacht zu Donnerstag kommen die Dallas Mavericks nach Brooklyn."
+      ],
+      "fakten": [
+        "Pistons 106, Nets 108",
+        "Siegtreffer: Julius Randle mit der Schlusssirene",
+        "Randle: 25 Punkte, 11 Rebounds",
+        "Mikel Brown Jr.: 22 Punkte, 8 Assists",
+        "Daniss Jenkins (DET): 21 Punkte"
+      ],
+      "quellen": [
+        "AP",
+        "ESPN"
+      ],
+      "teams": [
+        "BKN",
+        "DET",
+        "DAL"
+      ],
+      "spieler": [
+        "Julius Randle",
+        "Mikel Brown Jr.",
+        "Noah Clowney",
+        "Daniss Jenkins",
+        "Isaiah Joe",
+        "Moritz Wagner"
+      ]
+    },
+    {
       "id": "2026-12-15-euroleague-bayern-madrid",
       "liga": "EL",
       "lang": "en",
@@ -48,6 +273,119 @@
           "en": "at home",
           "de": "zu Hause"
         }
+      ]
+    },
+    {
+      "id": "2026-12-14-alba-hagen-final-four",
+      "liga": "BBL",
+      "lang": "de",
+      "motiv": "dreier",
+      "datum": "2026-12-14",
+      "tags": [],
+      "titel": "19 Dreier! ALBA gewinnt in Hagen und fährt zum Final Four",
+      "teaser": "ALBA BERLIN hat das Pokal-Viertelfinale in Hagen mit 121:112 gewonnen. Die Berliner trafen 19 Dreier – so viele wie noch nie in einem Spiel.",
+      "text": [
+        "ALBA BERLIN steht im Final Four des Pokals! Am Sonntagabend gewannen die Berliner bei Phoenix Hagen mit 121:112. Es war ein offenes Spiel, bei dem beide Teams sehr viele Punkte machten.",
+        "Zur Halbzeit führte ALBA nur knapp mit 54:53. Nach der Pause traf Kapitän Jonas Mattisseck drei Dreier hintereinander. Doch Hagen kämpfte sich immer wieder heran. Erst in der Crunchtime setzte sich ALBA ab – auch weil die Berliner viele Offensivrebounds holten.",
+        "Das Besondere: ALBA traf 19 von 35 Dreiern. Das ist der Vereinsrekord. Genauso viele Dreier hatte ALBA bisher nur einmal geschafft, 2022 gegen Bamberg. Bester Werfer war Angel mit 24 Punkten. Justin Bean kam auf 19 Punkte.",
+        "Das Final Four steigt am 20. und 21. Februar im SAP Garden in München. Im Halbfinale trifft ALBA auf die SKYLINERS aus Frankfurt. Schon am Mittwoch geht es in der Bundesliga weiter: ALBA spielt um 20 Uhr in Braunschweig."
+      ],
+      "fakten": [
+        "Phoenix Hagen 112, ALBA BERLIN 121",
+        "Halbzeit: 53:54",
+        "ALBA: 19 von 35 Dreiern – Vereinsrekord eingestellt",
+        "Angel: 24 Punkte, 8 Rebounds",
+        "Justin Bean: 19 Punkte",
+        "Jonas Mattisseck: 13 Punkte"
+      ],
+      "quellen": [
+        "ALBA BERLIN",
+        "easyCredit BBL"
+      ],
+      "teams": [
+        "ALBA",
+        "HAG",
+        "FRA"
+      ],
+      "spieler": []
+    },
+    {
+      "id": "2026-12-14-wembanyama-46-spurs-aufholjagd",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "jubel",
+      "datum": "2026-12-14",
+      "tags": [],
+      "titel": "24 Punkte hinten – dann zaubert Wembanyama mit 46 Punkten",
+      "teaser": "Die San Antonio Spurs lagen gegen die Clippers schon mit 24 Punkten zurück. Dann drehte Victor Wembanyama auf und führte sein Team zum 111:106 nach Verlängerung.",
+      "text": [
+        "Zwei Tage nach dem verlorenen Finale im NBA Cup sah es für die San Antonio Spurs wieder schlecht aus. Die LA Clippers trafen am Anfang fast alles. Nach dem ersten Viertel stand es 36:15 für die Clippers. Zwischendurch lagen die Spurs mit 24 Punkten hinten.",
+        "Doch Victor Wembanyama gab nicht auf. Er machte 46 Punkte, holte 15 Rebounds und gab 8 Assists. Dazu kamen 3 Blocks und 3 Steals. 85 Sekunden vor dem Ende legte er den Ball zur ersten Führung der Spurs in den Korb. Es ging in die Verlängerung, und dort gewann San Antonio 111:106.",
+        "Auch Rookie Ja'Kobi Gillespie war ein Held: Er machte alle seine 17 Punkte nach der Pause und traf 5 Dreier. Dazu holte er 5 Steals. Wembanyama hat jetzt mehr als 5000 Punkte in der NBA gesammelt. Die Spurs bleiben mit 21 Siegen und 5 Niederlagen die Nummer eins im Westen."
+      ],
+      "fakten": [
+        "Spurs 111, Clippers 106 (nach Verlängerung)",
+        "Spurs lagen mit 24 Punkten hinten",
+        "Victor Wembanyama: 46 Punkte, 15 Rebounds, 8 Assists",
+        "Ja'Kobi Gillespie: 17 Punkte, 5 Steals",
+        "Darius Garland (LAC): 28 Punkte"
+      ],
+      "quellen": [
+        "AP",
+        "ESPN"
+      ],
+      "teams": [
+        "SAS",
+        "LAC"
+      ],
+      "spieler": [
+        "Victor Wembanyama",
+        "Ja'Kobi Gillespie",
+        "Stephon Castle",
+        "Darius Garland",
+        "Brandon Ingram"
+      ]
+    },
+    {
+      "id": "2026-12-14-okc-schlaegt-toronto-mara",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "korb",
+      "datum": "2026-12-14",
+      "tags": [],
+      "titel": "OKC dreht das Spiel gegen Toronto – Rookie Mara glänzt",
+      "teaser": "Oklahoma City gewann gegen die Toronto Raptors mit 116:110. Shai Gilgeous-Alexander machte 32 Punkte. Isaiah Hartenstein konnte nicht spielen.",
+      "text": [
+        "Die Oklahoma City Thunder haben zum zweiten Mal hintereinander gewonnen. Gegen die Toronto Raptors hieß es am Ende 116:110. Nach drei Vierteln lag OKC noch mit 85:88 hinten. Im letzten Viertel drehte der Meister von 2025 das Spiel.",
+        "Shai Gilgeous-Alexander war wieder der Topscorer: 32 Punkte, er traf 13 von 19 Würfen. Jared McCain warf 4 Dreier und kam auf 17 Punkte. Rookie Aday Mara machte ebenfalls 17 Punkte, holte 12 Rebounds und blockte 4 Würfe.",
+        "Spannend war das Ende: Toronto foulte Mara absichtlich, weil er sonst nur etwa jeden zweiten Freiwurf trifft. Doch Mara blieb cool und traf in den letzten zwei Minuten 5 von 6 Freiwürfen. Isaiah Hartenstein fiel kurz vor dem Spiel aus. OKC steht jetzt bei 13 Siegen und 12 Niederlagen. In der Nacht zu Donnerstag kommt Sacramento nach Oklahoma City."
+      ],
+      "fakten": [
+        "Thunder 116, Raptors 110",
+        "Nach 3 Vierteln: 85:88",
+        "Shai Gilgeous-Alexander: 32 Punkte (13 von 19)",
+        "Aday Mara: 17 Punkte, 12 Rebounds, 4 Blocks",
+        "Scottie Barnes (TOR): 24 Punkte, 14 Rebounds"
+      ],
+      "quellen": [
+        "AP",
+        "ESPN"
+      ],
+      "teams": [
+        "OKC",
+        "TOR"
+      ],
+      "spieler": [
+        "Shai Gilgeous-Alexander",
+        "Aday Mara",
+        "Jared McCain",
+        "Ajay Mitchell",
+        "Isaiah Hartenstein",
+        "Scottie Barnes",
+        "Ja'Kobe Walter",
+        "Immanuel Quickley",
+        "RJ Barrett",
+        "Jakob Poeltl"
       ]
     },
     {
@@ -6999,399 +7337,6 @@
         "Klay Thompson",
         "Kyle Kuzma",
         "Brayden Burries"
-      ]
-    },
-    {
-      "id": "2026-11-18-bayern-verlaengerung-kaunas",
-      "liga": "EL",
-      "lang": "de",
-      "motiv": "korb",
-      "datum": "2026-11-18",
-      "tags": [],
-      "titel": "33 Punkte von Thiemann – trotzdem verliert Bayern in Kaunas nach Verlängerung",
-      "teaser": "Der FC Bayern lag in Litauen lange vorne und musste in die Verlängerung. Dort gewann Žalgiris Kaunas mit 117:114. Johannes Thiemann machte 33 Punkte.",
-      "text": [
-        "Was für ein Krimi in der Euroleague! Der FC Bayern hat bei Žalgiris Kaunas mit 114:117 nach Verlängerung verloren. Nach 40 Minuten stand es 101:101.",
-        "Die Bayern starteten richtig gut. Nach dem ersten Viertel führten sie mit 25:19, zur Pause mit 57:50. Danach kam Kaunas zurück. Vor dem letzten Viertel lag München nur noch mit einem Punkt vorne. Im Schlussviertel ging es hin und her, keiner konnte sich absetzen.",
-        "In der Verlängerung hatte Kaunas mehr Kraft und gewann die fünf Extra-Minuten mit 16:13. Bester Werfer der Gastgeber war Carsen Edwards mit 32 Punkten. Er spielte früher selbst für den FC Bayern.",
-        "Bei den Bayern war Johannes Thiemann der Topscorer. Der Nationalspieler machte 33 Punkte und traf 4 von 6 Dreiern. Duane Washington kam auf 27 Punkte, Oscar da Silva auf 16 Punkte und 12 Rebounds.",
-        "Viel Zeit zum Ärgern bleibt nicht: Schon am Donnerstag um 20 Uhr spielt Bayern zu Hause gegen Baskonia. Und am Sonntag wartet in der Bundesliga das Top-Spiel bei ALBA Berlin."
-      ],
-      "fakten": [
-        "Endstand: Žalgiris Kaunas – FC Bayern 117:114 nach Verlängerung",
-        "Nach 40 Minuten: 101:101",
-        "Johannes Thiemann: 33 Punkte, 4 von 6 Dreiern",
-        "Duane Washington: 27 Punkte",
-        "Oscar da Silva: 16 Punkte, 12 Rebounds",
-        "Carsen Edwards (Kaunas): 32 Punkte",
-        "Bayern-Bilanz in der Euroleague: 3 Siege, 9 Niederlagen"
-      ],
-      "quellen": [
-        "Euroleague",
-        "FC Bayern Basketball"
-      ],
-      "teams": [
-        "FCB",
-        "ZAL",
-        "BAS",
-        "ALBA"
-      ],
-      "spieler": []
-    },
-    {
-      "id": "2026-11-18-dbb-damen-siegen-in-portugal",
-      "liga": "DBB",
-      "lang": "de",
-      "motiv": "jubel",
-      "datum": "2026-11-18",
-      "tags": [],
-      "titel": "Klarer Sieg in Portugal: DBB-Damen gewinnen 73:52",
-      "teaser": "Die deutschen Basketballerinnen haben in der EM-Qualifikation in Portugal deutlich gewonnen. Frieda Bühner war mit 15 Punkten die beste Werferin.",
-      "text": [
-        "Die deutsche Damen-Nationalmannschaft hat ihr Auswärtsspiel in Portugal mit 73:52 gewonnen. Gespielt wurde in Odivelas, einer Stadt direkt neben Lissabon.",
-        "Deutschland gewann alle vier Viertel. Zur Pause stand es 37:27, nach dem dritten Viertel schon 55:41. Bundestrainer Olaf Lange war vor allem mit der Verteidigung zufrieden: Portugal kam nur auf 52 Punkte.",
-        "Frieda Bühner machte 15 Punkte. Emma Eichmeyer kam auf 14, Luisa Geiselsöder auf 13 und Alexandra Wilke auf 12 Punkte. Emily Bessoir fehlte, Leonie Fiebich bekam eine Pause.",
-        "Für das deutsche Team war es der zweite Sieg in der Qualifikation, nach dem Erfolg in Dänemark am Samstag. Weiter geht es erst im Februar 2027 – dann gegen Ungarn, Dänemark und noch einmal Portugal. Die besten zwei der Gruppe fahren zur EM 2027."
-      ],
-      "fakten": [
-        "Endstand: Portugal – Deutschland 52:73",
-        "Viertel: 21:14, 16:13, 18:14, 18:11 für Deutschland",
-        "Frieda Bühner: 15 Punkte",
-        "Emma Eichmeyer: 14 Punkte",
-        "Luisa Geiselsöder: 13 Punkte",
-        "Alexandra Wilke: 12 Punkte",
-        "Nächste Spiele: Februar 2027"
-      ],
-      "quellen": [
-        "Deutscher Basketball Bund"
-      ],
-      "teams": [
-        "GER",
-        "PRT",
-        "HUN",
-        "DNK"
-      ],
-      "spieler": []
-    },
-    {
-      "id": "2026-11-18-bonn-siegt-in-herzliya",
-      "liga": "BCL",
-      "lang": "de",
-      "motiv": "duell",
-      "datum": "2026-11-18",
-      "tags": [],
-      "titel": "Bonn dreht das Spiel gegen Herzliya – dritter Sieg in der Champions League",
-      "teaser": "Die Telekom Baskets Bonn lagen nach dem ersten Viertel hinten und gewannen am Ende mit 85:79. In Gruppe H ist Bonn jetzt Zweiter.",
-      "text": [
-        "Die Telekom Baskets Bonn haben in der Basketball Champions League ihren dritten Sieg geholt. Gegen Bnei Herzliya aus Israel gewann Bonn mit 85:79.",
-        "Der Start ging daneben: Nach dem ersten Viertel lag Bonn mit 15:21 hinten. Im zweiten Viertel kämpften sich die Baskets heran, zur Pause stand es nur noch 41:42. Nach der Pause übernahm Bonn die Führung und gab sie nicht mehr her.",
-        "In Gruppe H hat Bonn jetzt 3 Siege und 1 Niederlage. Nur Joventut Badalona ist noch ungeschlagen. Die Spanier gewannen knapp mit 74:70 gegen den FC Porto. Herzliya hat nach vier Spielen noch keinen Sieg.",
-        "Auch in den anderen Gruppen ging es am Dienstag spannend zu: Reggiana gewann 102:95 bei Juventus Utena, und Vilpas Vikings siegten 104:95 in Antwerpen. Für Bonn geht es am Sonntag in der Bundesliga weiter: Dann kommt Ulm."
-      ],
-      "fakten": [
-        "Endstand: Bnei Herzliya – Telekom Baskets Bonn 79:85",
-        "Viertel aus Bonner Sicht: 15:21, 26:21, 20:14, 24:23",
-        "Gruppe H: Joventut 4-0, Bonn 3-1, Porto 1-3, Herzliya 0-4",
-        "Joventut – Porto 74:70",
-        "Juventus Utena – Reggiana 95:102",
-        "Antwerpen – Vilpas 95:104"
-      ],
-      "quellen": [
-        "Basketball Champions League",
-        "Telekom Baskets Bonn"
-      ],
-      "teams": [
-        "BON",
-        "HRZ",
-        "AJB",
-        "FCP",
-        "REG",
-        "JUV",
-        "VLP",
-        "WGA",
-        "ULM"
-      ],
-      "spieler": []
-    },
-    {
-      "id": "2026-11-18-wolves-lyles-block-lillard",
-      "liga": "NBA",
-      "lang": "en",
-      "motiv": "duell",
-      "datum": "2026-11-18",
-      "tags": [],
-      "titel": "One point, one block: Minnesota beats Portland again",
-      "teaser": "Minnesota won 106-105. Trey Lyles blocked Damian Lillard with 1.3 seconds left.",
-      "text": [
-        "The Minnesota Timberwolves beat the Portland Trail Blazers 106-105. It was a very close game.",
-        "With 1.3 seconds left, Damian Lillard drove to the basket. But Trey Lyles jumped and blocked his layup. Portland got the ball back, but Toumani Camara missed the last shot.",
-        "Ayo Dosunmu was the top scorer with 30 points. He made 7 of 11 three-pointers. Jaden McDaniels scored 22 points.",
-        "For Portland, Lillard had 25 points and Jrue Holiday had 23. The two teams also played the night before. Minnesota won both games and now has 11 wins and 4 losses."
-      ],
-      "vokabeln": [
-        {
-          "en": "close game",
-          "de": "knappes Spiel"
-        },
-        {
-          "en": "to block a shot",
-          "de": "einen Wurf blocken"
-        },
-        {
-          "en": "layup",
-          "de": "Korbleger"
-        },
-        {
-          "en": "to miss",
-          "de": "verfehlen, danebenwerfen"
-        }
-      ],
-      "fakten": [
-        "Final score: Minnesota Timberwolves 106, Portland Trail Blazers 105",
-        "Trey Lyles blocked Damian Lillard with 1.3 seconds left",
-        "Ayo Dosunmu: 30 points, 7 of 11 threes",
-        "Jaden McDaniels: 22 points",
-        "Damian Lillard (POR): 25 points",
-        "Jrue Holiday (POR): 23 points"
-      ],
-      "quellen": [
-        "ESPN"
-      ],
-      "teams": [
-        "MIN",
-        "POR"
-      ],
-      "spieler": [
-        "Trey Lyles",
-        "Damian Lillard",
-        "Ayo Dosunmu",
-        "Jaden McDaniels",
-        "Jrue Holiday",
-        "Toumani Camara",
-        "LaMelo Ball",
-        "Donovan Clingan"
-      ]
-    },
-    {
-      "id": "2026-11-18-dbb-kader-wm-quali-lettland-polen",
-      "liga": "DBB",
-      "lang": "de",
-      "motiv": "ball",
-      "datum": "2026-11-18",
-      "tags": [],
-      "titel": "WM-Quali: Bundestrainer Mumbrú nominiert 16 Spieler für Lettland und Polen",
-      "teaser": "Ende November geht es für die Herren-Nationalmannschaft um viel. Ein Sieg fehlt noch für die WM 2027. Der Kader steht.",
-      "text": [
-        "Die deutschen Basketballer stehen kurz vor der WM 2027 in Katar. Laut DBB fehlt nur noch ein Sieg. In der Gruppe K haben Deutschland, Kroatien und Polen je 7 Siege und 1 Niederlage.",
-        "Bundestrainer Álex Mumbrú hat dafür 16 Spieler nominiert. Vom FC Bayern sind Oscar da Silva, Justus Hollatz und Andreas Obst dabei, von ALBA Berlin Malte Delow, Jack Kayil und Jonas Mattisseck. Auch Michael Kessens aus Bonn und Michael Rataj aus Ulm stehen im Kader.",
-        "Das Team trifft sich am Montag, 23. November, in Frankfurt. Am Freitag, 27. November, spielt Deutschland um 18:30 Uhr in Riga gegen Lettland. Am Montag, 30. November, kommt Polen nach Frankfurt, Anwurf ist um 19:30 Uhr.",
-        "Beide Spiele laufen live bei MagentaSport. Die NBA-Spieler wie Dennis Schröder oder Franz Wagner sind nicht dabei, weil in der NBA zur selben Zeit gespielt wird."
-      ],
-      "fakten": [
-        "Lettland – Deutschland: Freitag, 27.11., 18:30 Uhr in Riga",
-        "Deutschland – Polen: Montag, 30.11., 19:30 Uhr in Frankfurt",
-        "Gruppe K: Deutschland, Kroatien und Polen je 7-1, Lettland 4-4",
-        "16 Spieler im Kader, u. a. Obst, da Silva, Hollatz, Mattisseck, Delow",
-        "Vorbereitung ab 23.11. in Frankfurt"
-      ],
-      "quellen": [
-        "Deutscher Basketball Bund"
-      ],
-      "teams": [
-        "GER",
-        "LAT",
-        "POL",
-        "CRO",
-        "FCB",
-        "ALBA",
-        "BON",
-        "ULM"
-      ],
-      "spieler": [
-        "Dennis Schröder",
-        "Franz Wagner"
-      ]
-    },
-    {
-      "id": "2026-11-18-euroleague-vezenkov-37",
-      "liga": "EL",
-      "lang": "de",
-      "motiv": "zahlen",
-      "datum": "2026-11-18",
-      "tags": [],
-      "titel": "Euroleague: 37 Punkte von Vezenkov – Paris siegt in Barcelona",
-      "teaser": "Am Dienstag gab es in der Euroleague zwei Verlängerungen. Olympiakos gewann in Tel Aviv, Valencia bleibt Tabellenführer.",
-      "text": [
-        "Neun Spiele, zwei Verlängerungen: Der Dienstag in der Euroleague hatte es in sich. Neben dem FC Bayern in Kaunas musste auch Olympiakos Piräus in die Extra-Zeit.",
-        "Bei Maccabi Tel Aviv gewann Olympiakos mit 97:95 nach Verlängerung. Sasha Vezenkov war nicht zu stoppen: Er machte 37 Punkte und holte 9 Rebounds.",
-        "Paris Basketball gewann beim FC Barcelona mit 89:86. Nadir Hifi war mit 25 Punkten der beste Werfer. Valencia siegte 76:64 bei Partizan Belgrad und bleibt mit 9 Siegen Tabellenführer, gemeinsam mit Olympiakos.",
-        "Außerdem: Fenerbahçe schlug ASVEL deutlich mit 115:81. Dubai gewann 80:75 gegen Anadolu Efes, Mfiondu Kabengele kam auf 18 Punkte und 18 Rebounds. Mailand siegte 91:77 gegen Roter Stern, Hapoel Tel Aviv 85:82 in Baskonia und Bologna 84:79 gegen Panathinaikos. Am Mittwoch spielt noch Beşiktaş gegen Real Madrid."
-      ],
-      "fakten": [
-        "Maccabi Tel Aviv – Olympiakos 95:97 n. V. (Vezenkov 37 Punkte)",
-        "FC Barcelona – Paris 86:89 (Hifi 25 Punkte)",
-        "Partizan – Valencia 64:76",
-        "Fenerbahçe – ASVEL 115:81",
-        "Dubai – Anadolu Efes 80:75",
-        "Mailand – Roter Stern 91:77",
-        "Baskonia – Hapoel Tel Aviv 82:85",
-        "Virtus Bologna – Panathinaikos 84:79"
-      ],
-      "quellen": [
-        "Euroleague"
-      ],
-      "teams": [
-        "OLY",
-        "MTA",
-        "PBB",
-        "BAR",
-        "VAL",
-        "PAR",
-        "FEN",
-        "ASV",
-        "DUB",
-        "EFS",
-        "EA7",
-        "CZV",
-        "BAS",
-        "HTA",
-        "VIR",
-        "PAO",
-        "BES",
-        "RMA"
-      ],
-      "spieler": []
-    },
-    {
-      "id": "2026-11-18-knicks-brunson-31-toronto",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "zahlen",
-      "datum": "2026-11-18",
-      "tags": [],
-      "titel": "Starkes Schlussviertel: Brunson führt die Knicks zum Sieg in Toronto",
-      "teaser": "Die Knicks gewannen in Toronto mit 111:102. Jalen Brunson machte 31 Punkte, Karl-Anthony Towns holte 16 Rebounds.",
-      "text": [
-        "Die New York Knicks haben bei den Toronto Raptors mit 111:102 gewonnen. Lange sah es nicht danach aus.",
-        "Toronto führte nach dem ersten Viertel und auch vor dem letzten Viertel mit 83:80. Dann drehten die Knicks auf: Sie gewannen das Schlussviertel mit 31:19.",
-        "Jalen Brunson machte 31 Punkte. Karl-Anthony Towns traf 7 von 9 Würfen, kam auf 16 Punkte, 16 Rebounds und 8 Assists. Mikal Bridges steuerte 17 Punkte bei, OG Anunoby 16.",
-        "Bei Toronto glänzte Ja'Kobe Walter mit 25 Punkten. Er traf 7 von 12 Dreiern. RJ Barrett machte 22 Punkte, Scottie Barnes 20. Die Knicks spielen als Nächstes in Minnesota, Toronto empfängt Washington."
-      ],
-      "fakten": [
-        "Endstand: Toronto Raptors – New York Knicks 102:111",
-        "Letztes Viertel: 31:19 für New York",
-        "Jalen Brunson: 31 Punkte",
-        "Karl-Anthony Towns: 16 Punkte, 16 Rebounds, 8 Assists",
-        "Ja'Kobe Walter (TOR): 25 Punkte, 7 von 12 Dreiern",
-        "Knicks: 8 Siege, 6 Niederlagen"
-      ],
-      "quellen": [
-        "ESPN"
-      ],
-      "teams": [
-        "NYK",
-        "TOR",
-        "MIN",
-        "WAS"
-      ],
-      "spieler": [
-        "Jalen Brunson",
-        "Karl-Anthony Towns",
-        "Mikal Bridges",
-        "OG Anunoby",
-        "Ja'Kobe Walter",
-        "RJ Barrett",
-        "Scottie Barnes",
-        "Immanuel Quickley",
-        "Jakob Poeltl"
-      ]
-    },
-    {
-      "id": "2026-11-18-pistons-stoppen-spurs",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "ball",
-      "datum": "2026-11-18",
-      "tags": [],
-      "titel": "Detroit gewinnt in San Antonio – Ausar Thompson verteilt 12 Assists",
-      "teaser": "Die Pistons haben die Spurs mit 105:93 geschlagen. Cade Cunningham machte 27 Punkte, Ausar Thompson war fast überall auf dem Feld zu finden.",
-      "text": [
-        "Die Detroit Pistons haben bei den San Antonio Spurs mit 105:93 gewonnen. Für die Spurs war es erst die dritte Niederlage der Saison.",
-        "San Antonio startete stark und führte nach dem ersten Viertel mit 33:26. Doch Detroit holte auf und lag zur Pause schon knapp vorne. Im letzten Viertel machten die Pistons alles klar: Daniss Jenkins traf einen Dreier zum 103:93, danach dunkte Ausar Thompson zum Endstand.",
-        "Cade Cunningham war mit 27 Punkten der Topscorer, Jenkins kam auf 25. Ausar Thompson machte 14 Punkte, holte 9 Rebounds, verteilte 12 Assists und schnappte sich 5 Steals. Zum Triple-Double fehlte nur ein einziger Rebound.",
-        "Victor Wembanyama machte 25 Punkte und holte 18 Rebounds. Von der Dreierlinie traf er aber nur einmal bei acht Versuchen. Spurs-Rookie Dylan Harper kam auf 20 Punkte. Im Westen sind jetzt die Lakers knapp vor San Antonio."
-      ],
-      "fakten": [
-        "Endstand: San Antonio Spurs – Detroit Pistons 93:105",
-        "Cade Cunningham: 27 Punkte",
-        "Daniss Jenkins: 25 Punkte",
-        "Ausar Thompson: 14 Punkte, 9 Rebounds, 12 Assists, 5 Steals",
-        "Victor Wembanyama: 25 Punkte, 18 Rebounds, 1 von 8 Dreiern",
-        "Dylan Harper (SAS): 20 Punkte",
-        "Spurs: 12 Siege, 3 Niederlagen"
-      ],
-      "quellen": [
-        "ESPN"
-      ],
-      "teams": [
-        "DET",
-        "SAS",
-        "LAL"
-      ],
-      "spieler": [
-        "Ausar Thompson",
-        "Cade Cunningham",
-        "Daniss Jenkins",
-        "Victor Wembanyama",
-        "Dylan Harper",
-        "Stephon Castle",
-        "Devin Vassell",
-        "Paul Reed"
-      ]
-    },
-    {
-      "id": "2026-11-18-grimes-47-lakers-jazz-sensabaugh",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "korb",
-      "datum": "2026-11-18",
-      "tags": [],
-      "titel": "Grimes trifft 10 Dreier – Lakers gewinnen nach Verlängerung gegen Charlotte",
-      "teaser": "Quentin Grimes machte 47 Punkte und holte mit den Lakers einen 13-Punkte-Rückstand auf. In Los Angeles schoss außerdem Brice Sensabaugh die Utah Jazz mit 40 Punkten zum Sieg bei den Clippers.",
-      "text": [
-        "Die Los Angeles Lakers haben die Charlotte Hornets mit 118:114 nach Verlängerung geschlagen. Der Held des Abends war nicht Luka Dončić, sondern Quentin Grimes. Er machte 47 Punkte und traf 10 von 14 Dreiern.",
-        "Lange sah es gar nicht gut aus für die Lakers. Charlotte führte vor dem letzten Viertel mit 94:81. Doch dann gewannen die Lakers das Schlussviertel mit 30:17. Nach 48 Minuten stand es 111:111. In der Verlängerung ließen die Lakers nur 3 Punkte zu und gewannen die fünf Extra-Minuten mit 7:3.",
-        "Zehn Dreier in einem Spiel – das hat in der Geschichte der Lakers vor Grimes nur ein einziger Spieler geschafft. Luka Dončić kam auf 36 Punkte und 7 Assists. Die Lakers haben jetzt 13 Siege und nur 2 Niederlagen und stehen ganz oben im Westen.",
-        "Bei Charlotte war Brandon Miller mit 28 Punkten der beste Werfer, Naz Reid machte 23 Punkte und 11 Rebounds. Moussa Diabaté holte 16 Rebounds. Dennis Schröder fiel verletzt aus.",
-        "Auch die Utah Jazz feierten in Los Angeles. Sie gewannen bei den Clippers mit 132:107. Brice Sensabaugh kam von der Bank und machte 40 Punkte. Er traf 16 von 21 Würfen, davon 8 Dreier. Im letzten Viertel machte Utah allein 44 Punkte. Für die Jazz war es erst der zweite Sieg der Saison."
-      ],
-      "fakten": [
-        "Lakers – Charlotte 118:114 nach Verlängerung (111:111 nach 48 Minuten)",
-        "Quentin Grimes: 47 Punkte, 10 von 14 Dreiern",
-        "Luka Dončić: 36 Punkte, 7 Assists",
-        "Brandon Miller (CHA): 28 Punkte",
-        "Lakers-Bilanz: 13 Siege, 2 Niederlagen",
-        "Clippers – Utah 107:132, Brice Sensabaugh 40 Punkte (16 von 21 Würfen)"
-      ],
-      "quellen": [
-        "ESPN"
-      ],
-      "teams": [
-        "LAL",
-        "CHA",
-        "UTA",
-        "LAC"
-      ],
-      "spieler": [
-        "Quentin Grimes",
-        "Luka Dončić",
-        "Brandon Miller",
-        "Naz Reid",
-        "Moussa Diabaté",
-        "Dennis Schröder",
-        "Brice Sensabaugh",
-        "Keyonte George",
-        "Brook Lopez"
       ]
     }
   ]
