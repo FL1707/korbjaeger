@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-12-17T06:12:57+01:00",
-  "ausgabe": "Morgenausgabe",
-  "gruss": "Guten Morgen am Donnerstag! ALBA BERLIN hat in Braunschweig 103:88 gewonnen – schon nach dem ersten Viertel stand es 32:13. In der Nacht hat OKC gegen Sacramento den dritten Sieg in Folge geholt, Rookie Aday Mara traf 10 von 13 Würfen. Die Knicks gewannen in New Orleans mit einem Punkt, Devin Booker machte 40 Punkte. Heute Abend beginnt die 18. Runde der Euroleague, am Freitag spielt der FC Bayern gegen Panathinaikos.",
+  "aktualisiert": "2026-12-17T16:05:08+01:00",
+  "ausgabe": "Nachmittagsausgabe",
+  "gruss": "Hallo am Donnerstagnachmittag! In der Nacht gab es noch ein spätes Spiel: Die Lakers gewannen in Minnesota 121:118. Luka Dončić machte 42 Punkte, Austin Reaves 35. Heute Abend beginnt die 18. Runde der Euroleague, unter anderem spielt Real Madrid gegen Valencia. Am Freitag empfängt der FC Bayern Panathinaikos, und in der BBL spielen die Hamburg Towers gegen Ludwigsburg.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
   "quizId": "2026-12-17",
   "zahlDesTages": {
-    "zahl": "8",
-    "text": "So viele Würfe hat Victor Wembanyama beim 106:93 der Spurs in Toronto geblockt – fünf davon allein im zweiten Viertel."
+    "zahl": "49",
+    "text": "So viele Punkte machten die Lakers allein im ersten Viertel in Minnesota. Am Ende gewannen sie trotzdem nur knapp mit 121:118."
   },
   "spielerDerWoche": {
     "name": "Jayson Tatum",
@@ -576,6 +576,46 @@
         "Anthony Davis",
         "AJ Dybantsa",
         "Mike Conley"
+      ]
+    },
+    {
+      "id": "2026-12-17-lakers-doncic-reaves-minnesota",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-17",
+      "titel": "77 Punkte zu zweit: Dončić und Reaves gewinnen in Minnesota",
+      "teaser": "Die Lakers gewannen 121:118 bei den Timberwolves. Luka Dončić machte 42 Punkte, Austin Reaves 35 – und ein Block in der letzten Sekunde rettete den Sieg.",
+      "text": [
+        "Die Los Angeles Lakers haben in Minneapolis mit 121:118 gewonnen. Das Spiel begann erst spät in der Nacht und endete in Deutschland, als viele schon schliefen.",
+        "Schon im ersten Viertel legten die Lakers los wie verrückt: 49 Punkte in nur zwölf Minuten! Danach kämpfte sich Minnesota aber Stück für Stück zurück. Am Ende wurde es noch einmal richtig eng.",
+        "Luka Dončić war der beste Werfer auf dem Feld. Er machte 42 Punkte und traf 8 Dreier. Austin Reaves kam auf 35 Punkte und 10 Rebounds. Zusammen schafften die beiden 77 Punkte.",
+        "Kurz vor Schluss traf Reaves zwei Freiwürfe zum 121:118. Dann versuchte LaMelo Ball mit einem weiten Dreier den Ausgleich. Doch Walker Kessler sprang hoch und blockte den Wurf. Bei Minnesota war Ayo Dosunmu mit 28 Punkten bester Werfer, LaMelo Ball verteilte 17 Assists.",
+        "Die Lakers stehen jetzt bei 20 Siegen und 6 Niederlagen. Im Westen sind nur die San Antonio Spurs noch besser."
+      ],
+      "fakten": [
+        "Timberwolves 118, Lakers 121",
+        "1. Viertel: 49 Punkte für die Lakers",
+        "Luka Dončić: 42 Punkte, 8 Dreier",
+        "Austin Reaves: 35 Punkte, 10 Rebounds",
+        "LaMelo Ball (MIN): 17 Assists",
+        "Lakers: 20 Siege, 6 Niederlagen"
+      ],
+      "quellen": [
+        "ESPN"
+      ],
+      "tags": [],
+      "teams": [
+        "LAL",
+        "MIN",
+        "SAS"
+      ],
+      "spieler": [
+        "Luka Dončić",
+        "Austin Reaves",
+        "Walker Kessler",
+        "LaMelo Ball",
+        "Ayo Dosunmu"
       ]
     },
     {
@@ -1243,6 +1283,28 @@
           "Brayden Burries (MIL): 18 Punkte"
         ]
       }
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-12-16",
+      "runde": "Regular Season",
+      "heim": "MIN",
+      "gast": "LAL",
+      "heimPkt": 118,
+      "gastPkt": 121,
+      "bericht": {
+        "text": [
+          "Die Lakers starteten mit 49 Punkten im ersten Viertel. Minnesota kam danach immer näher heran, am Ende wurde es knapp.",
+          "12 Sekunden vor Schluss traf Austin Reaves zwei Freiwürfe zum 121:118. Den letzten Dreier von LaMelo Ball blockte Walker Kessler."
+        ],
+        "highlights": [
+          "Luka Dončić (LAL): 42 Punkte, 8 Dreier",
+          "Austin Reaves (LAL): 35 Punkte, 10 Rebounds",
+          "Ayo Dosunmu (MIN): 28 Punkte, 10 Rebounds",
+          "LaMelo Ball (MIN): 22 Punkte, 17 Assists"
+        ]
+      },
+      "newsId": "2026-12-17-lakers-doncic-reaves-minnesota"
     },
     {
       "liga": "BBL",
@@ -1926,12 +1988,6 @@
     }
   ],
   "spielplan": [
-    {
-      "liga": "NBA",
-      "zeit": "2026-12-17T03:30:00+01:00",
-      "heim": "MIN",
-      "gast": "LAL"
-    },
     {
       "liga": "EL",
       "zeit": "2026-12-17T19:00:00+01:00",
@@ -2618,7 +2674,7 @@
   "tabellen": {
     "nbaWest": {
       "name": "NBA West",
-      "stand": "Stand: 17.12., 6 Uhr · nach den Spielen vom 16.12. (US-Zeit), Lakers – Minnesota lief noch",
+      "stand": "Stand: 17.12., 16 Uhr · nach allen Spielen vom 16.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2642,18 +2698,18 @@
         },
         {
           "team": "LAL",
-          "s": 19,
-          "n": 6
-        },
-        {
-          "team": "MIN",
           "s": 20,
-          "n": 7
+          "n": 6
         },
         {
           "team": "HOU",
           "s": 20,
           "n": 7
+        },
+        {
+          "team": "MIN",
+          "s": 20,
+          "n": 8
         },
         {
           "team": "MEM",
@@ -2714,7 +2770,7 @@
     },
     "nbaOst": {
       "name": "NBA Ost",
-      "stand": "Stand: 17.12., 6 Uhr · nach den Spielen vom 16.12. (US-Zeit), Lakers – Minnesota lief noch",
+      "stand": "Stand: 17.12., 16 Uhr · nach allen Spielen vom 16.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -3321,8 +3377,8 @@
       "position": "Guard",
       "favorit": true,
       "stats": {
-        "spiele": 24,
-        "pkt": 31.3,
+        "spiele": 25,
+        "pkt": 31.2,
         "reb": 4.2,
         "ast": 5.2
       },
@@ -3352,7 +3408,7 @@
       "stats": {
         "spiele": 23,
         "pkt": 24.7,
-        "reb": 6.7,
+        "reb": 6.8,
         "ast": 7.7
       },
       "notiz": "Fehlte verletzt beim 112:130 gegen Cleveland."
@@ -3378,10 +3434,10 @@
       "deutsch": true,
       "favorit": true,
       "stats": {
-        "spiele": 13,
-        "pkt": 8.8,
+        "spiele": 14,
+        "pkt": 8.6,
         "reb": 2.8,
-        "ast": 4.1
+        "ast": 3.9
       },
       "notiz": "5 Punkte in 18 Minuten beim 109:86 gegen die Clippers – dritter Hornets-Sieg in Folge."
     },
@@ -3406,9 +3462,9 @@
       "position": "Forward",
       "deutsch": true,
       "stats": {
-        "spiele": 22,
-        "pkt": 14.5,
-        "reb": 3.7,
+        "spiele": 23,
+        "pkt": 14.1,
+        "reb": 3.6,
         "ast": 1.6
       },
       "notiz": "7 Punkte beim 112:130 gegen Cleveland."
@@ -3445,10 +3501,10 @@
       "nummer": "11",
       "position": "Guard",
       "stats": {
-        "spiele": 26,
+        "spiele": 27,
         "pkt": 25.3,
-        "reb": 3.0,
-        "ast": 5.9
+        "reb": 2.9,
+        "ast": 6.1
       },
       "notiz": "25 Punkte und der Siegtreffer 29 Sekunden vor Schluss beim 114:113 in New Orleans."
     },
@@ -3458,10 +3514,10 @@
       "nummer": "77",
       "position": "Guard",
       "stats": {
-        "spiele": 21,
-        "pkt": 35.9,
-        "reb": 6.8,
-        "ast": 7.9
+        "spiele": 22,
+        "pkt": 36.1,
+        "reb": 6.6,
+        "ast": 7.7
       },
       "notiz": "27 Punkte und 10 Rebounds beim 117:113-Sieg der Lakers in Oklahoma City."
     },
@@ -3497,9 +3553,9 @@
       "nummer": "1",
       "position": "Center",
       "stats": {
-        "spiele": 25,
-        "pkt": 32.4,
-        "reb": 12.4,
+        "spiele": 26,
+        "pkt": 32.2,
+        "reb": 12.5,
         "ast": 3.2
       },
       "notiz": "26 Punkte, 16 Rebounds und 8 Blocks beim 106:93 in Toronto."
@@ -4831,6 +4887,16 @@
       "art": "spieler",
       "liga": "NBA",
       "datum": "2026-12-16",
+      "titel": "Luka Dončić",
+      "team": "LAL",
+      "wert": "42 Punkte",
+      "grund": "Er traf 8 Dreier und war der beste Werfer beim knappen 121:118 der Lakers in Minnesota. Zusammen mit Austin Reaves (35) kam er auf 77 Punkte.",
+      "newsId": "2026-12-17-lakers-doncic-reaves-minnesota"
+    },
+    {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-12-16",
       "titel": "Devin Booker",
       "team": "PHX",
       "wert": "40 Punkte",
@@ -4875,16 +4941,6 @@
       "wert": "32:13 im 1. Viertel",
       "grund": "ALBA BERLIN startete in Braunschweig wie die Feuerwehr und lag schon nach zehn Minuten 19 Punkte vorne. Am Ende stand ein 103:88-Sieg.",
       "newsId": "2026-12-17-alba-siegt-in-braunschweig"
-    },
-    {
-      "art": "spiel",
-      "liga": "BCL",
-      "datum": "2026-12-16",
-      "heim": "BON",
-      "gast": "AJB",
-      "wert": "10 von 13 Dreiern",
-      "grund": "Nach der Pause trafen die Spanier aus Badalona 10 ihrer ersten 13 Dreier. Bonn konnte da nicht mehr mithalten und muss jetzt ins Play-In.",
-      "newsId": "2026-12-17-bonn-badalona-play-in"
     }
   ],
   "legacyGestellt": [
