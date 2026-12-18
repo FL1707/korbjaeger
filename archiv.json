@@ -2,6 +2,44 @@
   "hinweis": "Ältere Artikel, die aus data.json herausgefallen sind. Gleicher Aufbau wie data.json/news. Neueste zuerst; Artikel älter als 4 Wochen werden gelöscht.",
   "news": [
     {
+      "id": "2026-12-17-warriors-ohne-curry",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "dreier",
+      "datum": "2026-12-17",
+      "tags": [],
+      "titel": "Ohne Curry chancenlos: Warriors verlieren in Indiana",
+      "teaser": "Golden State verlor bei den Indiana Pacers mit 106:129. Stephen Curry fehlte, Kelly Oubre Jr. traf 8 Dreier.",
+      "text": [
+        "Zwei Tage nach seinen 40 Punkten in Memphis musste Stephen Curry zuschauen. Er fiel verletzt aus. Ohne ihren Star hatten die Golden State Warriors in Indiana keine Chance. Sie verloren mit 106:129.",
+        "Bei den Pacers lief es dagegen super. Kelly Oubre Jr. traf 8 von 12 Dreiern und machte 33 Punkte. Schon nach dem dritten Viertel führte Indiana mit 96:71.",
+        "Bester Werfer der Warriors war Brandin Podziemski mit 26 Punkten. Draymond Green machte keinen Punkt. Golden State hat jetzt 14 Siege und 12 Niederlagen. In der Nacht auf Samstag geht es in Toronto weiter – das Spiel zeigt auch Prime Video."
+      ],
+      "fakten": [
+        "Pacers 129, Warriors 106",
+        "Kelly Oubre Jr.: 33 Punkte, 8 von 12 Dreiern",
+        "Brandin Podziemski: 26 Punkte",
+        "Stephen Curry fehlte",
+        "Warriors: 14 Siege, 12 Niederlagen"
+      ],
+      "quellen": [
+        "ESPN"
+      ],
+      "teams": [
+        "GSW",
+        "IND",
+        "TOR"
+      ],
+      "spieler": [
+        "Stephen Curry",
+        "Kelly Oubre Jr.",
+        "Brandin Podziemski",
+        "Draymond Green",
+        "Tyrese Haliburton",
+        "Pascal Siakam"
+      ]
+    },
+    {
       "id": "2026-12-17-knicks-celtics-krimis",
       "liga": "NBA",
       "lang": "de",
