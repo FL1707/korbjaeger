@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-12-20T06:12:27+01:00",
-  "ausgabe": "Morgenausgabe",
-  "gruss": "Guten Morgen am vierten Advent! In der Nacht machte Cooper Flagg 48 Punkte – in seinem letzten Spiel als Teenager. Portland gewann in Charlotte nach Verlängerung, und in der BBL traf der Oldenburger Demajeo Wiggins 13 von 14 Würfen. Heute um 16:30 Uhr empfängt ALBA Berlin die RASTA Vechta, schon um 15 Uhr spielt der FC Bayern in Jena. Am Abend ist Moritz Wagner mit Brooklyn gegen Washington dran, in der Nacht spielen Isaiah Hartenstein und OKC in Atlanta. Das neue Quiz wartet auf dich!",
+  "aktualisiert": "2026-12-20T16:10:00+01:00",
+  "ausgabe": "Nachmittagsausgabe",
+  "gruss": "Hallo am Sonntagnachmittag! Gerade läuft der 12. Spieltag der BBL: Tabellenführer FC Bayern spielt in Jena, und in Trier treffen der Zweite und der Dritte aufeinander. Um 16:30 Uhr empfängt ALBA Berlin die RASTA Vechta. Am Abend ist Moritz Wagner mit Brooklyn gegen Washington dran, in der Nacht spielen Isaiah Hartenstein und OKC in Atlanta und Stephen Curry mit Golden State in Milwaukee. Die Ergebnisse gibt es in der Morgenausgabe. Hast du das Quiz von heute schon gespielt?",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
   "quizId": "2026-12-20",
   "zahlDesTages": {
-    "zahl": "48",
-    "text": "So viele Punkte machte Cooper Flagg beim 128:107 gegen Chicago – in seinem letzten Spiel vor seinem 20. Geburtstag."
+    "zahl": "10",
+    "text": "So viele Siege hat der FC Bayern in der BBL schon – bei nur einer Niederlage. Heute spielt der Tabellenführer beim Tabellenletzten Jena."
   },
   "spielerDerWoche": {
     "name": "Jayson Tatum",
@@ -414,6 +414,45 @@
     "Cory Joseph"
   ],
   "news": [
+    {
+      "id": "2026-12-20-sonntag-bbl-trier-rostock",
+      "liga": "BBL",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-20",
+      "titel": "Großer Sonntag: Spitzenspiel in Trier, ALBA gegen Vechta",
+      "teaser": "Sechs Spiele der BBL stehen heute an. In Trier kämpfen der Zweite und der Dritte, ALBA will gegen Vechta nach oben klettern.",
+      "text": [
+        "Der Sonntag ist der große Tag des 12. Spieltags in der BBL. Gleich sechs Spiele stehen auf dem Plan.",
+        "Um 15 Uhr beginnt das Spitzenspiel: Die Gladiators Trier empfangen die Rostock Seawolves. Trier ist Zweiter mit 8 Siegen und 2 Niederlagen, Rostock Dritter mit 8 Siegen und 3 Niederlagen. Zur gleichen Zeit spielt Tabellenführer FC Bayern beim Letzten Jena. Die Bayern haben erst ein Spiel verloren. Außerdem treffen Bonn und Frankfurt aufeinander.",
+        "Um 16:30 Uhr ist ALBA Berlin dran. Die Berliner haben 7 Siege und 5 Niederlagen und stehen auf Platz 9. Gegner ist die RASTA Vechta, die direkt dahinter auf Platz 10 steht. Mit einem Sieg kann ALBA den Abstand vergrößern.",
+        "Zum Schluss spielt um 18 Uhr Braunschweig gegen Ulm. Alle Spiele laufen live bei DYN."
+      ],
+      "fakten": [
+        "Trier – Rostock: Platz 2 gegen Platz 3, 15 Uhr",
+        "Jena – FC Bayern: 15 Uhr",
+        "Bonn – Frankfurt: 15 Uhr",
+        "ALBA – Vechta: 16:30 Uhr",
+        "Braunschweig – Ulm: 18 Uhr"
+      ],
+      "quellen": [
+        "easycredit-bbl.de"
+      ],
+      "tags": [],
+      "teams": [
+        "TRI",
+        "ROS",
+        "FCB",
+        "JEN",
+        "BON",
+        "FRA",
+        "ALBA",
+        "VEC",
+        "BRA",
+        "ULM"
+      ],
+      "spieler": []
+    },
     {
       "id": "2026-12-20-blazers-camara-verlaengerung",
       "liga": "NBA",
@@ -1521,149 +1560,6 @@
           "David Joplin (LUD): 26 Punkte",
           "Ludwigsburg gewann jedes Viertel",
           "3108 Zuschauer in Hamburg"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-17",
-      "runde": "Regular Season",
-      "heim": "PHI",
-      "gast": "DAL",
-      "heimPkt": 111,
-      "gastPkt": 108,
-      "newsId": "2026-12-18-flagg-erstes-triple-double",
-      "bericht": {
-        "text": [
-          "Cooper Flagg schaffte sein erstes Triple-Double in der NBA. Trotzdem gewannen die 76ers knapp.",
-          "Im letzten Viertel trafen LeBron James und VJ Edgecombe wichtige Dreier. Tyrese Maxey machte 31 Punkte, Joel Embiid 30."
-        ],
-        "highlights": [
-          "Cooper Flagg (DAL): 19 Punkte, 13 Rebounds, 13 Assists",
-          "Tyrese Maxey (PHI): 31 Punkte",
-          "Joel Embiid (PHI): 30 Punkte",
-          "Santi Aldama (DAL): 23 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-17",
-      "runde": "Regular Season",
-      "heim": "IND",
-      "gast": "POR",
-      "heimPkt": 100,
-      "gastPkt": 108,
-      "bericht": {
-        "text": [
-          "Portland gewann in Indiana und beendete eine Serie von vier Niederlagen. Ja Morant machte 21 Punkte und gab 13 Assists, Deni Avdija kam auf 22 Punkte und 10 Rebounds.",
-          "Toumani Camara traf 6 Dreier. Die Pacers trafen nur 10 von 35 Dreiern. Bei Indiana war Aaron Nesmith mit 22 Punkten bester Werfer."
-        ],
-        "highlights": [
-          "Deni Avdija (POR): 22 Punkte, 10 Rebounds",
-          "Ja Morant (POR): 21 Punkte, 13 Assists",
-          "Toumani Camara (POR): 6 Dreier, 18 Punkte",
-          "Aaron Nesmith (IND): 22 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-17",
-      "runde": "Regular Season",
-      "heim": "DEN",
-      "gast": "ATL",
-      "heimPkt": 115,
-      "gastPkt": 122,
-      "newsId": "2026-12-18-hawks-comeback-denver",
-      "bericht": {
-        "text": [
-          "Denver führte im zweiten Viertel schon mit 62:43. Doch Atlanta kämpfte sich zurück: Nach drei Vierteln stand es 91:91, im Schlussviertel zogen die Hawks davon.",
-          "Nickeil Alexander-Walker machte 32 Punkte. Bei Denver kamen Jamal Murray auf 33 und Nikola Jokić auf 29 Punkte."
-        ],
-        "highlights": [
-          "Nickeil Alexander-Walker (ATL): 32 Punkte",
-          "Dyson Daniels (ATL): 11 Rebounds, 8 Assists, 5 Steals",
-          "Jamal Murray (DEN): 33 Punkte, 10 Assists",
-          "Aufholjagd: 19 Punkte Rückstand"
-        ]
-      }
-    },
-    {
-      "liga": "EL",
-      "datum": "2026-12-17",
-      "runde": "18. Runde",
-      "heim": "HTA",
-      "gast": "ZAL",
-      "heimPkt": 109,
-      "gastPkt": 110,
-      "bericht": {
-        "text": [
-          "Ein Krimi bis zur letzten Sekunde: Nach drei Vierteln stand es 80:80. 9 Sekunden vor Schluss traf Dustin Sleva zum 108:104 für Žalgiris.",
-          "Hapoels Dreier mit der Schlusssirene brachte nur noch das 109:110."
-        ],
-        "highlights": [
-          "Elijah Bryant (HTA): 25 Punkte",
-          "Carsen Edwards (ZAL): 21 Punkte",
-          "Jonas Valančiūnas (ZAL): 11 Punkte, 10 Rebounds",
-          "Sieg mit 1 Punkt"
-        ]
-      }
-    },
-    {
-      "liga": "EL",
-      "datum": "2026-12-17",
-      "runde": "18. Runde",
-      "heim": "RMA",
-      "gast": "VAL",
-      "heimPkt": 107,
-      "gastPkt": 101,
-      "bericht": {
-        "text": [
-          "Real Madrid führte nach drei Vierteln mit 86:71. Valencia machte im letzten Viertel 30 Punkte, kam aber nicht mehr ganz heran."
-        ],
-        "highlights": [
-          "Armoni Brooks (VAL): 34 Punkte, 5 Dreier",
-          "Andrés Feliz (RMA): 24 Punkte",
-          "Théo Maledon (RMA): 17 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "EL",
-      "datum": "2026-12-17",
-      "runde": "18. Runde",
-      "heim": "FEN",
-      "gast": "MTA",
-      "heimPkt": 98,
-      "gastPkt": 85,
-      "bericht": {
-        "text": [
-          "Nach drei Vierteln stand es nur 67:65. Im Schlussviertel gewann Fenerbahçe mit 31:20."
-        ],
-        "highlights": [
-          "Talen Horton-Tucker (FEN): 28 Punkte, 6 Dreier",
-          "Shavon Shields (FEN): 22 Punkte",
-          "O'Shae Brissett (MTA): 19 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "EL",
-      "datum": "2026-12-17",
-      "runde": "18. Runde",
-      "heim": "ASV",
-      "gast": "DUB",
-      "heimPkt": 85,
-      "gastPkt": 101,
-      "bericht": {
-        "text": [
-          "Dubai führte zur Halbzeit schon mit 54:35 und gewann sicher in Frankreich."
-        ],
-        "highlights": [
-          "Filip Petrušev (DUB): 21 Punkte, 7 Rebounds",
-          "Marcelinho Huertas (DUB): 12 Assists",
-          "Jaron Blossomgame (DUB): 17 Punkte, 8 von 8 Zweiern"
         ]
       }
     },
