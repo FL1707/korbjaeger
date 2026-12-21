@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-12-21T06:15:00+01:00",
-  "ausgabe": "Morgenausgabe",
-  "gruss": "Guten Morgen und einen guten Start in die Weihnachtswoche! ALBA BERLIN hat Vechta mit 102:88 geschlagen – schon zum dritten Mal hintereinander über 100 Punkte. In der NBA machte Shai Gilgeous-Alexander 34 Punkte beim Sieg von OKC in Atlanta, Isaiah Hartenstein holte 16 Rebounds. Stephen Curry traf 6 Dreier in Milwaukee. Spieler der Woche ist Cooper Flagg, der heute 20 Jahre alt wird. Am Dienstag spielen ALBA in der Champions League und der FC Bayern in der Euroleague. Viel Spaß beim neuen Quiz!",
+  "aktualisiert": "2026-12-21T16:05:00+01:00",
+  "ausgabe": "Nachmittagsausgabe",
+  "gruss": "Hallo zur Nachmittagsausgabe! In der Nacht haben noch die Indiana Pacers bei den LA Clippers gewonnen: 132:124, Pascal Siakam machte 24 Punkte. Heute Nacht geht es in der NBA weiter, unter anderem mit den Charlotte Hornets gegen Philadelphia und den Orlando Magic gegen Sacramento. Am Dienstag spielen ALBA BERLIN in der Champions League und der FC Bayern in der Euroleague. Viel Spaß beim Quiz!",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
   "quizId": "2026-12-21",
   "zahlDesTages": {
-    "zahl": "20.000",
-    "text": "So viele Punkte hat Anthony Davis jetzt in seiner NBA-Karriere geschafft. Die Marke knackte er beim Spiel in Brooklyn."
+    "zahl": "7",
+    "text": "So viele Dreier traf Max Strus von den LA Clippers gegen Indiana – bei nur 11 Versuchen."
   },
   "spielerDerWoche": {
     "name": "Cooper Flagg",
@@ -569,6 +569,43 @@
         "Charles Bassey",
         "Cooper Flagg",
         "Gary Trent"
+      ]
+    },
+    {
+      "id": "2026-12-21-pacers-siakam-clippers",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "jubel",
+      "datum": "2026-12-21",
+      "titel": "Pacers drehen in Los Angeles auf",
+      "teaser": "Die Indiana Pacers haben bei den LA Clippers mit 132:124 gewonnen. Ein starkes drittes Viertel brachte die Entscheidung.",
+      "text": [
+        "Das letzte Spiel der Nacht fand in Los Angeles statt. Die Indiana Pacers gewannen bei den Clippers mit 132:124.",
+        "Lange war es ganz eng. Zur Halbzeit stand es 67:67. Dann kam das dritte Viertel: Indiana machte darin 38 Punkte und die Clippers nur 31. Diesen Vorsprung gaben die Pacers nicht mehr her.",
+        "Pascal Siakam war mit 24 Punkten der Topscorer der Pacers. Andrew Nembhard schaffte ein Double-Double: 21 Punkte und 10 Assists. Von der Bank kam Obi Toppin und traf 4 von 6 Dreiern.",
+        "Bei den Clippers war Max Strus richtig heiß. Er traf 7 von 11 Dreiern und machte 25 Punkte. Brandon Ingram kam auf 22 Punkte. Trotzdem verloren die Clippers – sie haben erst 5 Siege und schon 22 Niederlagen. Indiana steht jetzt bei 12 Siegen und 16 Niederlagen."
+      ],
+      "fakten": [
+        "Endstand: Clippers 124, Pacers 132",
+        "Halbzeit: 67:67",
+        "Pascal Siakam: 24 Punkte",
+        "Andrew Nembhard: 21 Punkte, 10 Assists",
+        "Max Strus (Clippers): 25 Punkte, 7 Dreier"
+      ],
+      "quellen": [
+        "ESPN"
+      ],
+      "tags": [],
+      "teams": [
+        "IND",
+        "LAC"
+      ],
+      "spieler": [
+        "Pascal Siakam",
+        "Andrew Nembhard",
+        "Obi Toppin",
+        "Max Strus",
+        "Brandon Ingram"
       ]
     },
     {
@@ -1427,394 +1464,6 @@
       }
     },
     {
-      "liga": "NBA",
-      "datum": "2026-12-18",
-      "runde": "Regular Season",
-      "heim": "CHA",
-      "gast": "OKC",
-      "heimPkt": 121,
-      "gastPkt": 109,
-      "newsId": "2026-12-19-hornets-dreier-okc",
-      "bericht": {
-        "text": [
-          "Charlotte traf 23 Dreier – Saisonbestwert – und gewann zum vierten Mal in Folge. Nach einem 15-Punkte-Rückstand im ersten Viertel drehten die Hornets das Spiel mit vielen Dreiern im zweiten Viertel.",
-          "Shai Gilgeous-Alexander traf nur 5 von 21 Würfen. Isaiah Hartenstein machte 11 Punkte und traf seinen ersten Dreier seit vier Jahren. Dennis Schröder kam auf 6 Punkte und 6 Assists."
-        ],
-        "highlights": [
-          "Grayson Allen (CHA): 28 Punkte, 5 Dreier",
-          "Jared McCain (OKC): 23 Punkte",
-          "Shai Gilgeous-Alexander (OKC): 20 Punkte",
-          "Charlotte: 23 von 50 Dreiern"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-18",
-      "runde": "Regular Season",
-      "heim": "WAS",
-      "gast": "NYK",
-      "heimPkt": 108,
-      "gastPkt": 105,
-      "bericht": {
-        "text": [
-          "Washington lag das ganze Spiel nie hinten und schlug den Meister aus New York knapp. Spannend wurde es am Ende: Jalen Brunson traf beim Stand von 101:104 nur einen von drei Freiwürfen.",
-          "Kyshawn George machte 2,2 Sekunden vor Schluss zwei Freiwürfe und blockte danach Brunsons letzten Wurf."
-        ],
-        "highlights": [
-          "Kyshawn George, AJ Dybantsa und Alex Sarr (WAS): je 18 Punkte",
-          "Jalen Brunson (NYK): 28 Punkte",
-          "Karl-Anthony Towns (NYK): 23 Punkte, 15 Rebounds"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-18",
-      "runde": "Regular Season",
-      "heim": "TOR",
-      "gast": "GSW",
-      "heimPkt": 115,
-      "gastPkt": 112,
-      "newsId": "2026-12-19-curry-platz-15",
-      "bericht": {
-        "text": [
-          "Stephen Curry war zurück, machte aber alle 19 Punkte erst nach der Pause. Mit seinen Punkten kletterte er auf Platz 15 der ewigen NBA-Punkteliste.",
-          "RJ Barrett traf 51 Sekunden vor Schluss zur Führung für Toronto. Brandin Podziemskis Dreier zum Ausgleich ging 2 Sekunden vor dem Ende daneben."
-        ],
-        "highlights": [
-          "Immanuel Quickley (TOR): 30 Punkte – Saisonbestwert",
-          "Stephen Curry (GSW): 19 Punkte",
-          "Gary Payton II (GSW): 18 Punkte",
-          "Warriors: dritte Niederlage in Folge"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-18",
-      "runde": "Regular Season",
-      "heim": "BOS",
-      "gast": "UTA",
-      "heimPkt": 144,
-      "gastPkt": 129,
-      "newsId": "2026-12-19-celtics-28-dreier",
-      "bericht": {
-        "text": [
-          "Boston traf 28 Dreier und verpasste den NBA-Rekord von 29 nur knapp. Zwischendurch fielen 20 von 24 Dreierversuchen.",
-          "Die Celtics führten zeitweise mit 39 Punkten und feierten den achten Sieg in Folge."
-        ],
-        "highlights": [
-          "Jayson Tatum (BOS): 35 Punkte, 11 Assists",
-          "Paul George (BOS): 23 Punkte",
-          "Brice Sensabaugh (UTA): 20 Punkte",
-          "Boston: 28 von 57 Dreiern"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-18",
-      "runde": "Regular Season",
-      "heim": "BKN",
-      "gast": "ORL",
-      "heimPkt": 97,
-      "gastPkt": 101,
-      "newsId": "2026-12-19-suggs-45-punkte",
-      "bericht": {
-        "text": [
-          "Jalen Suggs machte 45 Punkte – Karrierebestwert. Beim Stand von 95:95 traf er 50 Sekunden vor Schluss zur Führung und machte danach noch vier Freiwürfe.",
-          "Orlando spielte ohne Franz Wagner und Paolo Banchero und gewann trotzdem zum sechsten Mal in Folge auswärts. Tristan da Silva machte 12 Punkte."
-        ],
-        "highlights": [
-          "Jalen Suggs (ORL): 45 Punkte, 7 Rebounds, 7 Assists",
-          "Tristan da Silva (ORL): 12 Punkte",
-          "Julius Randle (BKN): 24 Punkte",
-          "Mikel Brown Jr. (BKN): 20 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-18",
-      "runde": "Regular Season",
-      "heim": "DET",
-      "gast": "CLE",
-      "heimPkt": 118,
-      "gastPkt": 109,
-      "bericht": {
-        "text": [
-          "Detroit beendete eine Serie von drei Niederlagen. Sieben Pistons-Spieler machten 10 Punkte oder mehr.",
-          "Cleveland traf nur 21 von 34 Freiwürfen und hat 9 der letzten 11 Spiele verloren."
-        ],
-        "highlights": [
-          "Ausar Thompson (DET): 18 Punkte, 13 Rebounds",
-          "Kevin Huerter (DET): 17 Punkte",
-          "Donovan Mitchell (CLE): 26 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-18",
-      "runde": "Regular Season",
-      "heim": "MIA",
-      "gast": "LAC",
-      "heimPkt": 117,
-      "gastPkt": 106,
-      "bericht": {
-        "text": [
-          "Miami lag am Anfang mit 10 Punkten hinten, führte später aber mit bis zu 23 Punkten. Giannis Antetokounmpo machte zum zehnten Mal in dieser Saison 30 Punkte.",
-          "Klay Thompson traf 4 Dreier. Ihm fehlen jetzt nur noch 7 Dreier bis 3000 in seiner Karriere."
-        ],
-        "highlights": [
-          "Giannis Antetokounmpo (MIA): 30 Punkte, 14 Rebounds",
-          "Bam Adebayo (MIA): 18 Punkte, 10 Rebounds",
-          "Keaton Wagler (LAC): 20 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-18",
-      "runde": "Regular Season",
-      "heim": "MEM",
-      "gast": "HOU",
-      "heimPkt": 104,
-      "gastPkt": 131,
-      "bericht": {
-        "text": [
-          "Houston führte vom Anfang bis zum Ende und lag zeitweise 32 Punkte vorn. Die Grizzlies trafen am Anfang nur einen ihrer ersten 17 Würfe.",
-          "Damit endete eine Siegesserie von drei Spielen für Memphis."
-        ],
-        "highlights": [
-          "Alperen Sengun (HOU): 25 Punkte, 7 Assists",
-          "Marcus Smart (HOU): 22 Punkte",
-          "Cam Spencer (MEM): 25 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-18",
-      "runde": "Regular Season",
-      "heim": "MIL",
-      "gast": "PHX",
-      "heimPkt": 113,
-      "gastPkt": 119,
-      "bericht": {
-        "text": [
-          "Phoenix gewann zum dritten Mal in Folge. Devin Booker machte allein im dritten Viertel 19 Punkte und traf dabei 5 von 6 Dreiern.",
-          "Khaman Maluach traf alle 7 Würfe. Milwaukee fehlten viele Spieler und verlor zum sechsten Mal in Folge."
-        ],
-        "highlights": [
-          "Devin Booker (PHX): 34 Punkte",
-          "Miles Bridges (PHX): 26 Punkte",
-          "Khaman Maluach (PHX): 14 Punkte, 7 von 7 Würfen",
-          "Kel'el Ware (MIL): 27 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-18",
-      "runde": "Regular Season",
-      "heim": "MIN",
-      "gast": "LAL",
-      "heimPkt": 116,
-      "gastPkt": 131,
-      "bericht": {
-        "text": [
-          "Wie schon am Mittwoch machten Luka Dončić und Austin Reaves zusammen 77 Punkte – und wieder gewannen die Lakers in Minnesota.",
-          "Minnesota ging im dritten Viertel mit einem 21:3-Lauf in Führung, doch im letzten Viertel übernahm Dončić mit 16 Punkten."
-        ],
-        "highlights": [
-          "Luka Dončić (LAL): 42 Punkte, 11 Assists",
-          "Austin Reaves (LAL): 35 Punkte",
-          "LaMelo Ball (MIN): 28 Punkte",
-          "Jaden McDaniels (MIN): 24 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-18",
-      "runde": "Regular Season",
-      "heim": "NOP",
-      "gast": "SAC",
-      "heimPkt": 112,
-      "gastPkt": 123,
-      "bericht": {
-        "text": [
-          "Sacramento führte seit Ende des zweiten Viertels und gewann sicher. Domantas Sabonis und Precious Achiuwa schafften beide ein Double-Double.",
-          "Zion Williamson traf alle 12 Freiwürfe."
-        ],
-        "highlights": [
-          "Domantas Sabonis (SAC): 22 Punkte, 19 Rebounds",
-          "Precious Achiuwa (SAC): 21 Punkte, 11 Rebounds",
-          "Michael Porter Jr. (NOP): 24 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-18",
-      "runde": "Regular Season",
-      "heim": "SAS",
-      "gast": "CHI",
-      "heimPkt": 107,
-      "gastPkt": 111,
-      "bericht": {
-        "text": [
-          "Chicago beendete die Serie von sechs Spurs-Siegen. Dylan Harper glich mit sieben Punkten in 47 Sekunden zum 105:105 aus.",
-          "Doch Norman Powell traf danach einen Dreier und drei Freiwürfe – die letzten sechs Bulls-Punkte."
-        ],
-        "highlights": [
-          "Norman Powell (CHI): 24 Punkte",
-          "Victor Wembanyama (SAS): 28 Punkte, 13 Rebounds, 5 Blocks",
-          "Dylan Harper (SAS): 25 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "EL",
-      "datum": "2026-12-18",
-      "runde": "18. Runde",
-      "heim": "FCB",
-      "gast": "PAO",
-      "heimPkt": 70,
-      "gastPkt": 85,
-      "newsId": "2026-12-19-bayern-bonga-panathinaikos",
-      "bericht": {
-        "text": [
-          "Bayern lag schon nach dem ersten Viertel 17:24 hinten und zur Halbzeit 35:46. Panathinaikos ließ sich den Sieg nicht mehr nehmen.",
-          "Der deutsche Weltmeister Isaac Bonga traf für Athen alle fünf Dreier."
-        ],
-        "highlights": [
-          "Sylvain Francisco (PAO): 17 Punkte",
-          "Isaac Bonga (PAO): 15 Punkte, 5 von 5 Dreiern",
-          "Duane Washington (FCB): 23 Punkte",
-          "Andreas Obst (FCB): 11 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "EL",
-      "datum": "2026-12-18",
-      "runde": "18. Runde",
-      "heim": "EFS",
-      "gast": "EA7",
-      "heimPkt": 72,
-      "gastPkt": 77,
-      "bericht": {
-        "text": [
-          "Mailand führte nach drei Vierteln schon 66:51. Im letzten Viertel holte Efes noch auf, aber es reichte nicht."
-        ],
-        "highlights": [
-          "Matthew Strazel (Efes): 16 Punkte",
-          "Moses Wright (Mailand): 14 Punkte",
-          "RJ Cole (Mailand): 13 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "EL",
-      "datum": "2026-12-18",
-      "runde": "18. Runde",
-      "heim": "OLY",
-      "gast": "PAR",
-      "heimPkt": 80,
-      "gastPkt": 71,
-      "bericht": {
-        "text": [
-          "Nach drei Vierteln lag Partizan noch knapp vorn. Im letzten Viertel gewann Olympiakos 27:17 und bleibt Tabellenführer."
-        ],
-        "highlights": [
-          "Evan Fournier (OLY): 19 Punkte",
-          "Sasha Vezenkov (OLY): 18 Punkte",
-          "Lamar Stevens (PAR): 14 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "EL",
-      "datum": "2026-12-18",
-      "runde": "18. Runde",
-      "heim": "BAS",
-      "gast": "PBB",
-      "heimPkt": 100,
-      "gastPkt": 83,
-      "bericht": {
-        "text": [
-          "Baskonia machte in der ersten Halbzeit 63 Punkte und führte zur Pause schon mit 19 Punkten."
-        ],
-        "highlights": [
-          "A.J. Lawson (BAS): 17 Punkte",
-          "Tadas Sedekerskis (BAS): 15 Punkte",
-          "Nadir Hifi (Paris): 16 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "EL",
-      "datum": "2026-12-18",
-      "runde": "18. Runde",
-      "heim": "CZV",
-      "gast": "BES",
-      "heimPkt": 113,
-      "gastPkt": 73,
-      "bericht": {
-        "text": [
-          "Roter Stern Belgrad führte zur Halbzeit 58:37 und gewann am Ende mit 40 Punkten Vorsprung."
-        ],
-        "highlights": [
-          "Chris Jones (CZV): 19 Punkte, 12 Assists",
-          "Scottie Wilbekin (BES): 14 Punkte",
-          "Furkan Korkmaz (BES): 14 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "EL",
-      "datum": "2026-12-18",
-      "runde": "18. Runde",
-      "heim": "BAR",
-      "gast": "VIR",
-      "heimPkt": 97,
-      "gastPkt": 106,
-      "bericht": {
-        "text": [
-          "Virtus Bologna gewann in Barcelona. Die Italiener lagen nach dem ersten Viertel 26:20 vorn und gaben die Führung bis zum Schluss nicht mehr ab."
-        ],
-        "highlights": [
-          "Marcus Carr (VIR): 21 Punkte, 9 Assists",
-          "Aliou Diarra (VIR): 17 Punkte",
-          "Umoja Gibson (BAR): 21 Punkte",
-          "Olek Balcerowski (BAR): 20 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "BBL",
-      "datum": "2026-12-18",
-      "runde": "Bundesliga · 12. Spieltag",
-      "heim": "HAM",
-      "gast": "LUD",
-      "heimPkt": 72,
-      "gastPkt": 87,
-      "newsId": "2026-12-19-ludwigsburg-hamburg-alba-vechta",
-      "bericht": {
-        "text": [
-          "Ludwigsburg führte nach dem ersten Viertel 27:20 und gab die Führung danach nicht mehr ab. Mit dem Sieg kletterten die Riesen auf Platz 4."
-        ],
-        "highlights": [
-          "David Joplin (LUD): 26 Punkte",
-          "Ludwigsburg gewann jedes Viertel",
-          "3108 Zuschauer in Hamburg"
-        ]
-      }
-    },
-    {
       "liga": "DBB",
       "datum": "2026-11-30",
       "runde": "WM-Quali · Gruppe K",
@@ -1855,15 +1504,31 @@
           "Portugal nur 52 Punkte"
         ]
       }
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-12-20",
+      "runde": "Regular Season",
+      "heim": "LAC",
+      "gast": "IND",
+      "heimPkt": 124,
+      "gastPkt": 132,
+      "newsId": "2026-12-21-pacers-siakam-clippers",
+      "bericht": {
+        "text": [
+          "Zur Halbzeit stand es 67:67 – alles offen. Im dritten Viertel machten die Indiana Pacers 38 Punkte und setzten sich ab.",
+          "Pascal Siakam war mit 24 Punkten bester Werfer der Pacers. Andrew Nembhard schaffte ein Double-Double mit 21 Punkten und 10 Assists."
+        ],
+        "highlights": [
+          "Max Strus (LAC): 25 Punkte, 7 von 11 Dreiern",
+          "Pascal Siakam (IND): 24 Punkte",
+          "Andrew Nembhard (IND): 21 Punkte, 10 Assists",
+          "Obi Toppin (IND): 16 Punkte von der Bank, 4 Dreier"
+        ]
+      }
     }
   ],
   "spielplan": [
-    {
-      "liga": "NBA",
-      "zeit": "2026-12-21T04:00:00+01:00",
-      "heim": "LAC",
-      "gast": "IND"
-    },
     {
       "liga": "NBA",
       "zeit": "2026-12-22T01:00:00+01:00",
@@ -2461,7 +2126,7 @@
   "tabellen": {
     "nbaWest": {
       "name": "NBA West",
-      "stand": "Stand: 21.12., 6 Uhr · nach den Spielen vom 20.12. (US-Zeit), ohne Clippers – Pacers",
+      "stand": "Stand: 21.12., 16 Uhr · nach allen Spielen vom 20.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2546,7 +2211,7 @@
         {
           "team": "LAC",
           "s": 5,
-          "n": 21
+          "n": 22
         },
         {
           "team": "SAC",
@@ -2557,7 +2222,7 @@
     },
     "nbaOst": {
       "name": "NBA Ost",
-      "stand": "Stand: 21.12., 6 Uhr · nach den Spielen vom 20.12. (US-Zeit), ohne Clippers – Pacers",
+      "stand": "Stand: 21.12., 16 Uhr · nach allen Spielen vom 20.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2620,14 +2285,14 @@
           "n": 16
         },
         {
+          "team": "IND",
+          "s": 12,
+          "n": 16
+        },
+        {
           "team": "CLE",
           "s": 12,
           "n": 17
-        },
-        {
-          "team": "IND",
-          "s": 11,
-          "n": 16
         },
         {
           "team": "BKN",
@@ -4706,6 +4371,16 @@
       "newsId": "2026-12-21-giannis-adebayo-heat"
     },
     {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-12-20",
+      "titel": "Max Strus",
+      "team": "LAC",
+      "wert": "7 von 11 Dreiern",
+      "grund": "Strus traf fast zwei Drittel seiner Dreier und machte 25 Punkte – so viele wie kein anderer Spieler in diesem Spiel. Gewonnen haben trotzdem die Pacers.",
+      "newsId": "2026-12-21-pacers-siakam-clippers"
+    },
+    {
       "art": "spiel",
       "liga": "BBL",
       "datum": "2026-12-20",
@@ -4714,16 +4389,6 @@
       "wert": "Verlängerung",
       "grund": "Bonn verspielte 18 Punkte Vorsprung. 5,9 Sekunden vor Schluss rettete Alijah Comithier sein Team mit zwei Freiwürfen in die Verlängerung – dort gewann Bonn.",
       "newsId": "2026-12-21-bbl-rostock-gewinnt-spitzenspiel"
-    },
-    {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-12-20",
-      "titel": "Jayson Tatum",
-      "team": "BOS",
-      "wert": "14 der letzten 16",
-      "grund": "Im engen Spiel gegen Detroit machte er am Ende fast alle Boston-Punkte allein. Es war sein fünftes Spiel in Folge mit mindestens 30 Punkten.",
-      "newsId": "2026-12-21-tatum-celtics-neun-siege"
     },
     {
       "art": "spiel",
