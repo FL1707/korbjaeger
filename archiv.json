@@ -2,6 +2,457 @@
   "hinweis": "Ältere Artikel, die aus data.json herausgefallen sind. Gleicher Aufbau wie data.json/news. Neueste zuerst; Artikel älter als 4 Wochen werden gelöscht.",
   "news": [
     {
+      "id": "2026-12-20-sonntag-bbl-trier-rostock",
+      "liga": "BBL",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-20",
+      "titel": "Großer Sonntag: Spitzenspiel in Trier, ALBA gegen Vechta",
+      "teaser": "Sechs Spiele der BBL stehen heute an. In Trier kämpfen der Zweite und der Dritte, ALBA will gegen Vechta nach oben klettern.",
+      "text": [
+        "Der Sonntag ist der große Tag des 12. Spieltags in der BBL. Gleich sechs Spiele stehen auf dem Plan.",
+        "Um 15 Uhr beginnt das Spitzenspiel: Die Gladiators Trier empfangen die Rostock Seawolves. Trier ist Zweiter mit 8 Siegen und 2 Niederlagen, Rostock Dritter mit 8 Siegen und 3 Niederlagen. Zur gleichen Zeit spielt Tabellenführer FC Bayern beim Letzten Jena. Die Bayern haben erst ein Spiel verloren. Außerdem treffen Bonn und Frankfurt aufeinander.",
+        "Um 16:30 Uhr ist ALBA Berlin dran. Die Berliner haben 7 Siege und 5 Niederlagen und stehen auf Platz 9. Gegner ist die RASTA Vechta, die direkt dahinter auf Platz 10 steht. Mit einem Sieg kann ALBA den Abstand vergrößern.",
+        "Zum Schluss spielt um 18 Uhr Braunschweig gegen Ulm. Alle Spiele laufen live bei DYN."
+      ],
+      "fakten": [
+        "Trier – Rostock: Platz 2 gegen Platz 3, 15 Uhr",
+        "Jena – FC Bayern: 15 Uhr",
+        "Bonn – Frankfurt: 15 Uhr",
+        "ALBA – Vechta: 16:30 Uhr",
+        "Braunschweig – Ulm: 18 Uhr"
+      ],
+      "quellen": [
+        "easycredit-bbl.de"
+      ],
+      "tags": [],
+      "teams": [
+        "TRI",
+        "ROS",
+        "FCB",
+        "JEN",
+        "BON",
+        "FRA",
+        "ALBA",
+        "VEC",
+        "BRA",
+        "ULM"
+      ],
+      "spieler": []
+    },
+    {
+      "id": "2026-12-20-hawks-stop-magic",
+      "liga": "NBA",
+      "lang": "en",
+      "motiv": "duell",
+      "datum": "2026-12-20",
+      "titel": "Hawks stop the Magic – da Silva scores 17",
+      "teaser": "Atlanta beat Orlando 99-91. Before this game, the Magic had won six road games in a row.",
+      "text": [
+        "The Atlanta Hawks won 99-91 against the Orlando Magic. Before this game, Orlando had won six road games in a row. Now the streak is over.",
+        "Nickeil Alexander-Walker was the best player on the court. He scored 24 points. Atlanta led by 12 points in the second half. In the fourth quarter, Orlando came back to 87-89. But then Alexander-Walker made a big three-pointer.",
+        "Desmond Bane scored 22 points for Orlando. Jalen Suggs had 21 points. One night before, he scored 45 points in Brooklyn! The German player Tristan da Silva scored 17 points and made 3 three-pointers. Franz Wagner and Paolo Banchero did not play. They are injured.",
+        "Orlando now has 14 wins and 13 losses. On Monday, the Magic play at home against Sacramento. Atlanta plays Oklahoma City on Sunday."
+      ],
+      "fakten": [
+        "Final score: Hawks 99, Magic 91",
+        "Nickeil Alexander-Walker: 24 points",
+        "Desmond Bane (ORL): 22 points",
+        "Jalen Suggs: 21 points",
+        "Tristan da Silva: 17 points, 3 three-pointers"
+      ],
+      "quellen": [
+        "AP",
+        "ESPN"
+      ],
+      "tags": [],
+      "teams": [
+        "ATL",
+        "ORL",
+        "OKC",
+        "SAC"
+      ],
+      "spieler": [
+        "Nickeil Alexander-Walker",
+        "Corey Kispert",
+        "Desmond Bane",
+        "Jalen Suggs",
+        "Tristan da Silva",
+        "Franz Wagner",
+        "Paolo Banchero"
+      ],
+      "vokabeln": [
+        {
+          "en": "road game",
+          "de": "Auswärtsspiel"
+        },
+        {
+          "en": "in a row",
+          "de": "hintereinander"
+        },
+        {
+          "en": "streak",
+          "de": "Serie"
+        },
+        {
+          "en": "injured",
+          "de": "verletzt"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-hornets-dreier-okc",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "dreier",
+      "datum": "2026-12-19",
+      "titel": "23 Dreier! Charlotte stoppt OKC – und Hartenstein trifft von draußen",
+      "teaser": "Die Hornets trafen so viele Dreier wie noch nie in dieser Saison und gewannen 121:109 gegen Oklahoma City. Dennis Schröder und Isaiah Hartenstein standen sich gegenüber.",
+      "text": [
+        "Was für ein Dreier-Regen in Charlotte! Die Hornets trafen 23 von 50 Dreiern – so viele wie noch nie in dieser Saison. Am Ende gewannen sie 121:109 gegen die Oklahoma City Thunder. Für Charlotte war es der vierte Sieg in Folge.",
+        "Dabei fing das Spiel schlecht an: Im ersten Viertel lag Charlotte mit 15 Punkten zurück. Doch im zweiten Viertel fielen die Dreier fast im Minutentakt. Zur Halbzeit führten die Hornets schon 58:57.",
+        "Bester Werfer war Grayson Allen mit 28 Punkten und 5 Dreiern. Die Spieler von der Bank machten zusammen 59 Punkte. Die jungen Christian Anderson (16 Punkte) und Tidjane Salaün (12) trafen zusammen 8 Dreier. Salaün verwandelte alle 4 Versuche.",
+        "Bei OKC lief es für Shai Gilgeous-Alexander nicht rund. Er traf nur 5 von 21 Würfen und kam auf 20 Punkte. Bester Thunder-Werfer war Jared McCain mit 23. Isaiah Hartenstein machte 11 Punkte und traf dabei sogar einen Dreier – seinen ersten seit vier Jahren!",
+        "Dennis Schröder kam für Charlotte auf 6 Punkte und 6 Assists. Hannes Steinbach wurde nicht eingesetzt. OKC hat jetzt 14 Siege und 13 Niederlagen und spielt am Sonntag in Atlanta. Charlotte empfängt schon heute Nacht Portland."
+      ],
+      "fakten": [
+        "Endstand: Hornets 121, Thunder 109",
+        "Charlotte: 23 Dreier – Saisonbestwert",
+        "Grayson Allen: 28 Punkte, 5 Dreier",
+        "Shai Gilgeous-Alexander: 20 Punkte (5 von 21 Würfen)",
+        "Isaiah Hartenstein: 11 Punkte und sein erster Dreier seit vier Jahren",
+        "Dennis Schröder: 6 Punkte, 6 Assists"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "tags": [],
+      "teams": [
+        "CHA",
+        "OKC",
+        "ATL",
+        "POR"
+      ],
+      "spieler": [
+        "Grayson Allen",
+        "Ryan Kalkbrenner",
+        "Christian Anderson",
+        "Tidjane Salaün",
+        "Shai Gilgeous-Alexander",
+        "Jared McCain",
+        "Isaiah Hartenstein",
+        "Dennis Schröder",
+        "Hannes Steinbach"
+      ]
+    },
+    {
+      "id": "2026-12-19-suggs-45-punkte",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "korb",
+      "datum": "2026-12-19",
+      "titel": "45 Punkte! Jalen Suggs schießt Orlando zum Sieg in Brooklyn",
+      "teaser": "So viele Punkte hatte Jalen Suggs in der NBA noch nie gemacht. Am Ende entschied er das Spiel gegen die Nets fast allein.",
+      "text": [
+        "Jalen Suggs von den Orlando Magic hatte am Freitag einen Abend, den er nie vergessen wird. Er machte 45 Punkte – das ist sein Karrierebestwert! Orlando gewann bei den Brooklyn Nets mit 101:97.",
+        "Suggs traf 17 von 28 Würfen. Allein im zweiten Viertel machte er 19 Punkte. Dazu holte er 7 Rebounds und gab 7 Assists.",
+        "Spannend wurde es am Ende: 50 Sekunden vor Schluss stand es 95:95. Dann traf Suggs einen Sprungwurf zur Führung. Danach verwandelte er noch vier Freiwürfe. Brooklyn kam nicht mehr heran.",
+        "Orlando musste wieder ohne Franz Wagner auskommen, er fällt verletzt aus. Auch Paolo Banchero fehlte. Tristan da Silva machte 12 Punkte, genauso viele wie Desmond Bane. Für die Magic war es der sechste Auswärtssieg in Folge.",
+        "Bei den Nets war Julius Randle mit 24 Punkten bester Werfer. Mikel Brown Jr. kam auf 20. Brooklyn hat drei der letzten vier Spiele verloren."
+      ],
+      "fakten": [
+        "Endstand: Magic 101, Nets 97",
+        "Jalen Suggs: 45 Punkte – Karrierebestwert",
+        "Suggs traf 17 von 28 Würfen",
+        "19 Punkte allein im zweiten Viertel",
+        "Tristan da Silva: 12 Punkte",
+        "Orlando: sechster Auswärtssieg in Folge"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "tags": [],
+      "teams": [
+        "ORL",
+        "BKN"
+      ],
+      "spieler": [
+        "Jalen Suggs",
+        "Tristan da Silva",
+        "Desmond Bane",
+        "Franz Wagner",
+        "Paolo Banchero",
+        "Goga Bitadze",
+        "Julius Randle",
+        "Mikel Brown Jr."
+      ]
+    },
+    {
+      "id": "2026-12-19-curry-platz-15",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "wurf",
+      "datum": "2026-12-19",
+      "titel": "Curry klettert auf Platz 15 – doch Golden State verliert in Toronto",
+      "teaser": "Stephen Curry ist zurück und überholt zwei berühmte Spieler in der ewigen Punkteliste. Das Spiel geht trotzdem knapp verloren.",
+      "text": [
+        "Stephen Curry war wieder dabei! Am Mittwoch in Indiana hatte er noch gefehlt. In Toronto spielte er wieder – aber die Golden State Warriors verloren knapp mit 112:115.",
+        "In der ersten Halbzeit traf Curry keinen einzigen seiner drei Würfe. Alle seine 19 Punkte machte er erst nach der Pause.",
+        "Trotzdem gab es einen Meilenstein: Curry hat jetzt 26.959 Punkte in seiner NBA-Karriere. Damit überholte er Hakeem Olajuwon und DeMar DeRozan. In der ewigen Bestenliste der NBA steht er jetzt auf Platz 15.",
+        "Das Spiel blieb bis zum Schluss spannend. Golden State lag am Anfang 0:13 zurück, ging dann aber mit einem 17:2-Lauf in Führung. 51 Sekunden vor Schluss traf RJ Barrett für Toronto zur Führung. Brandin Podziemski hatte 2 Sekunden vor dem Ende noch die Chance zum Ausgleich, doch sein Dreier ging daneben.",
+        "Bester Werfer war Torontos Immanuel Quickley mit 30 Punkten. Für die Warriors war es die dritte Niederlage in Folge. Sie haben jetzt 14 Siege und 13 Niederlagen. Am Sonntag spielt Golden State in Milwaukee."
+      ],
+      "fakten": [
+        "Endstand: Raptors 115, Warriors 112",
+        "Stephen Curry: 19 Punkte, alle nach der Pause",
+        "Curry: 26.959 Karrierepunkte – Platz 15 in der NBA-Geschichte",
+        "Immanuel Quickley: 30 Punkte",
+        "Warriors: dritte Niederlage in Folge"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "tags": [],
+      "teams": [
+        "GSW",
+        "TOR",
+        "MIL"
+      ],
+      "spieler": [
+        "Stephen Curry",
+        "DeMar DeRozan",
+        "Gary Payton",
+        "Brandin Podziemski",
+        "Immanuel Quickley",
+        "RJ Barrett"
+      ]
+    },
+    {
+      "id": "2026-12-19-celtics-28-dreier",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "zahlen",
+      "datum": "2026-12-19",
+      "titel": "28 Dreier! Boston feiert den achten Sieg in Folge",
+      "teaser": "Die Celtics trafen gegen Utah fast jeden zweiten Dreier. Den NBA-Rekord verpassten sie nur knapp.",
+      "text": [
+        "Die Boston Celtics sind gerade kaum zu stoppen. Gegen die Utah Jazz gewannen sie 144:129. Es war ihr achter Sieg in Folge.",
+        "Unglaublich war die Quote von draußen: Boston traf 28 von 57 Dreiern. Zwischendurch fielen sogar 20 von 24 Versuchen! Der NBA-Rekord liegt bei 29 Dreiern in einem Spiel. Den halten die Celtics selbst – zusammen mit Milwaukee und Memphis. Im letzten Viertel wurden die Würfe aber kälter.",
+        "Jayson Tatum machte 35 Punkte und gab 11 Assists. Paul George kam auf 23 Punkte. Zeitweise führte Boston mit 39 Punkten Vorsprung.",
+        "Mit 20 Siegen und 8 Niederlagen sind die Celtics Erster im Osten. Für Utah war es die vierte Niederlage in Folge. Am Sonntag empfängt Boston die Detroit Pistons."
+      ],
+      "fakten": [
+        "Endstand: Celtics 144, Jazz 129",
+        "Boston: 28 von 57 Dreiern – Saisonbestwert",
+        "NBA-Rekord: 29 Dreier in einem Spiel",
+        "Jayson Tatum: 35 Punkte, 11 Assists",
+        "Celtics: 8 Siege in Folge, Platz 1 im Osten"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "tags": [],
+      "teams": [
+        "BOS",
+        "UTA",
+        "MIL",
+        "MEM",
+        "DET"
+      ],
+      "spieler": [
+        "Jayson Tatum",
+        "Paul George",
+        "Payton Pritchard",
+        "Brice Sensabaugh",
+        "Ace Bailey"
+      ]
+    },
+    {
+      "id": "2026-12-19-ludwigsburg-hamburg-alba-vechta",
+      "liga": "BBL",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-19",
+      "titel": "Ludwigsburg gewinnt in Hamburg – am Sonntag empfängt ALBA Vechta",
+      "teaser": "Der 12. Spieltag der BBL hat begonnen. Ludwigsburg siegte deutlich, am Wochenende folgen sieben weitere Spiele.",
+      "text": [
+        "Die MHP Riesen Ludwigsburg haben den 12. Spieltag der BBL eröffnet – mit einem klaren Sieg. Bei den Veolia Towers Hamburg gewannen sie 87:72.",
+        "Ludwigsburg war vom Start weg besser und führte nach dem ersten Viertel 27:20. Danach gab das Team die Führung nicht mehr her. Bester Werfer war David Joplin mit 26 Punkten. 3108 Fans sahen das Spiel in Hamburg.",
+        "Mit 8 Siegen und 4 Niederlagen ist Ludwigsburg jetzt Vierter. Hamburg steht mit 4 Siegen und 8 Niederlagen auf Platz 15.",
+        "Heute geht es weiter: Bamberg spielt gegen Hagen, Chemnitz gegen Oldenburg (beide 18:30 Uhr) und Würzburg gegen den MBC (20 Uhr). Am Sonntag um 16:30 Uhr empfängt ALBA Berlin die RASTA Vechta. Nach dem Sieg in Braunschweig ist ALBA Siebter. Tabellenführer FC Bayern spielt schon um 15 Uhr in Jena."
+      ],
+      "fakten": [
+        "Endstand: Hamburg 72, Ludwigsburg 87",
+        "David Joplin: 26 Punkte",
+        "Ludwigsburg: Platz 4 (8 Siege, 4 Niederlagen)",
+        "ALBA – Vechta: Sonntag, 16:30 Uhr, live bei DYN",
+        "Jena – FC Bayern: Sonntag, 15 Uhr"
+      ],
+      "quellen": [
+        "easycredit-bbl.de"
+      ],
+      "tags": [],
+      "teams": [
+        "LUD",
+        "HAM",
+        "ALBA",
+        "VEC",
+        "BAM",
+        "HAG",
+        "CHE",
+        "OLD",
+        "WUE",
+        "MBC",
+        "FCB",
+        "JEN",
+        "BRA"
+      ],
+      "spieler": []
+    },
+    {
+      "id": "2026-12-18-doncic-36-punkte",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "dreier",
+      "datum": "2026-12-18",
+      "titel": "36,1 Punkte pro Spiel: Luka Dončić wirft und wirft",
+      "teaser": "Kein NBA-Spieler macht im Moment so viele Punkte wie Luka Dončić. Heute Nacht treffen die Lakers schon wieder auf Minnesota.",
+      "text": [
+        "Luka Dončić von den Los Angeles Lakers ist gerade der beste Werfer der NBA. Er macht im Schnitt 36,1 Punkte pro Spiel. Dazu holt er 6,6 Rebounds und verteilt 7,7 Assists.",
+        "In seinen letzten Spielen war er kaum zu bremsen: In fünf von sieben Spielen schaffte er 40 Punkte oder mehr. Am Mittwoch machte er in Minnesota 42 Punkte – 31 davon schon im ersten Viertel!",
+        "Dončić wirft auch sehr viele Dreier: 13,1 Versuche pro Spiel. Zum Vergleich: Stephen Curry, der beste Dreierschütze der Geschichte, kommt in dieser Saison auf 10,1.",
+        "Dončić selbst sagt, er wolle gar nicht so viele Punkte wie möglich machen. Er hofft, dass seine neuen Mitspieler bald noch öfter selbst abschließen. Seinen Rekord vergisst er aber nicht: 2024 machte er für Dallas 73 Punkte in einem Spiel. Nur 11 Spieler in der NBA-Geschichte haben 70 Punkte oder mehr geschafft.",
+        "Heute Nacht um 2 Uhr deutscher Zeit spielen die Lakers wieder in Minnesota. Die Timberwolves wollen Revanche für das 118:121 vom Mittwoch."
+      ],
+      "fakten": [
+        "Dončić: 36,1 Punkte pro Spiel – Platz 1 der NBA",
+        "13,1 Dreierversuche pro Spiel",
+        "Karrierebestwert: 73 Punkte (2024 gegen Atlanta)",
+        "Lakers: 20 Siege, 6 Niederlagen",
+        "Nächstes Spiel: heute Nacht, 2 Uhr, in Minnesota"
+      ],
+      "quellen": [
+        "ESPN",
+        "NBA.com"
+      ],
+      "tags": [],
+      "teams": [
+        "LAL",
+        "MIN",
+        "DAL",
+        "ATL",
+        "GSW"
+      ],
+      "spieler": [
+        "Luka Dončić",
+        "Stephen Curry"
+      ]
+    },
+    {
+      "id": "2026-12-18-flagg-erstes-triple-double",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "zahlen",
+      "datum": "2026-12-18",
+      "tags": [],
+      "titel": "Erstes Triple-Double für Cooper Flagg – doch die 76ers jubeln",
+      "teaser": "Cooper Flagg sammelte 19 Punkte, 13 Rebounds und 13 Assists. Trotzdem gewann Philadelphia mit 111:108 gegen Dallas.",
+      "text": [
+        "Cooper Flagg von den Dallas Mavericks ist erst 19 Jahre alt. In Philadelphia schaffte er etwas Besonderes: sein erstes Triple-Double in der NBA. Er machte 19 Punkte, holte 13 Rebounds und gab 13 Assists.",
+        "Vor ihm hatten erst fünf Teenager in der NBA ein Triple-Double geschafft. Flagg ist also der sechste. Und er ist der erste Teenager, dem das gegen LeBron James gelungen ist. LeBron ist 41 Jahre alt und spielt jetzt für die 76ers.",
+        "Gewonnen hat aber Philadelphia. Im letzten Viertel traf LeBron einen Dreier zum 96:98. Kurz danach brachte VJ Edgecombe die 76ers mit einem Dreier in Führung. 14 Sekunden vor Schluss kam Dallas noch einmal auf 106:108 heran, doch es reichte nicht. Endstand: 111:108.",
+        "Tyrese Maxey machte 31 Punkte, Joel Embiid 30. Für die 76ers endete damit eine Serie von vier Niederlagen. Am Samstag hat Flagg gegen Chicago die nächste Chance auf einen Rekord: Mit seinem 20. Spiel mit mindestens 30 Punkten würde er LeBron einholen – das sind die meisten 30-Punkte-Spiele als Teenager."
+      ],
+      "fakten": [
+        "76ers 111, Mavericks 108",
+        "Cooper Flagg: 19 Punkte, 13 Rebounds, 13 Assists",
+        "Tyrese Maxey: 31 Punkte",
+        "Joel Embiid: 30 Punkte",
+        "LeBron James: 21 Punkte",
+        "Flagg ist der 6. Teenager mit einem Triple-Double"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "teams": [
+        "PHI",
+        "DAL"
+      ],
+      "spieler": [
+        "Cooper Flagg",
+        "LeBron James",
+        "Tyrese Maxey",
+        "Joel Embiid",
+        "VJ Edgecombe",
+        "Santi Aldama",
+        "Daniel Gafford"
+      ]
+    },
+    {
+      "id": "2026-12-18-hawks-comeback-denver",
+      "liga": "NBA",
+      "lang": "en",
+      "motiv": "jubel",
+      "datum": "2026-12-18",
+      "tags": [],
+      "titel": "Hawks come back from 19 points down in Denver",
+      "teaser": "The Atlanta Hawks were behind by 19 points. Then they came back and beat the Denver Nuggets 122-115.",
+      "text": [
+        "The Denver Nuggets started very well. In the second quarter they led 62-43. That is 19 points! But the Atlanta Hawks did not give up.",
+        "At halftime, Atlanta was only 10 points behind. After three quarters the score was 91-91. In the fourth quarter the Hawks went on a 15-5 run. Atlanta won 122-115.",
+        "Nickeil Alexander-Walker was the best scorer with 32 points. Rookie Kingston Flemings added 19 points. Dyson Daniels had 12 points, 11 rebounds, 8 assists and 5 steals.",
+        "For Denver, Jamal Murray scored 33 points and had 10 assists. Nikola Jokić had 29 points and 9 assists. Denver played without Aaron Gordon. He now plays for the Los Angeles Clippers."
+      ],
+      "fakten": [
+        "Hawks 122, Nuggets 115",
+        "Denver led by 19 points",
+        "Nickeil Alexander-Walker: 32 points",
+        "Jamal Murray: 33 points, 10 assists",
+        "Nikola Jokić: 29 points, 9 assists"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "teams": [
+        "ATL",
+        "DEN",
+        "LAC"
+      ],
+      "spieler": [
+        "Nickeil Alexander-Walker",
+        "Kingston Flemings",
+        "Dyson Daniels",
+        "Onyeka Okongwu",
+        "Jamal Murray",
+        "Nikola Jokić",
+        "Aaron Gordon"
+      ],
+      "vokabeln": [
+        {
+          "en": "come back",
+          "de": "aufholen"
+        },
+        {
+          "en": "behind",
+          "de": "im Rückstand"
+        },
+        {
+          "en": "give up",
+          "de": "aufgeben"
+        },
+        {
+          "en": "halftime",
+          "de": "Halbzeit"
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-zalgiris-krimi-tel-aviv",
       "liga": "EL",
       "lang": "de",
@@ -6855,284 +7306,6 @@
         "Pelle Larsson",
         "Ajay Mitchell"
       ]
-    },
-    {
-      "id": "2026-11-22-vorschau-alba-bayern",
-      "liga": "BBL",
-      "lang": "de",
-      "motiv": "duell",
-      "datum": "2026-11-22",
-      "tags": [],
-      "titel": "Top-Spiel in Berlin: ALBA empfängt den Tabellenführer",
-      "teaser": "Heute um 18 Uhr spielt ALBA BERLIN gegen den FC Bayern. In der Nacht ist OKC in Miami gefordert – danach kommt die Länderspielpause.",
-      "text": [
-        "Heute Abend um 18 Uhr steigt in Berlin das Top-Spiel des 10. Spieltags: ALBA BERLIN gegen den FC Bayern München. Die Bayern sind Tabellenführer der Bundesliga und haben 8 von 9 Spielen gewonnen. ALBA steht mit 5 Siegen und 4 Niederlagen auf Platz 8.",
-        "Für die Bayern ist es eine volle Woche: Am Donnerstag schlugen sie in der Euroleague Baskonia mit 100:81. Am Dienstag geht es in München gegen Maccabi Tel Aviv weiter. Am Sonntag spielen außerdem Hamburg gegen Hagen, Ludwigsburg gegen den MBC und Bonn gegen Ulm.",
-        "In der NBA spielt Oklahoma City mit Isaiah Hartenstein in der Nacht auf Montag um 0 Uhr in Miami. Franz Wagner und Tristan da Silva sind mit Orlando um 1 Uhr in Washington zu Gast. Um 2:30 Uhr empfangen die Golden State Warriors die Boston Celtics.",
-        "Danach macht die Bundesliga Pause, denn die Nationalmannschaft ist dran: In der WM-Qualifikation spielt Deutschland am Freitag (27.11.) in Riga gegen Lettland und am Montag (30.11.) in Frankfurt gegen Polen."
-      ],
-      "fakten": [
-        "ALBA BERLIN – FC Bayern München: heute, 18 Uhr (DYN)",
-        "Bayern: Tabellenführer mit 8 Siegen und 1 Niederlage",
-        "ALBA: Platz 8 mit 5 Siegen und 4 Niederlagen",
-        "Miami – Oklahoma City: Nacht auf Montag, 0 Uhr",
-        "WM-Quali: Lettland – Deutschland am 27.11., Deutschland – Polen am 30.11."
-      ],
-      "quellen": [
-        "easyCredit BBL",
-        "ESPN",
-        "Deutscher Basketball Bund"
-      ],
-      "teams": [
-        "ALBA",
-        "FCB",
-        "HAM",
-        "HAG",
-        "LUD",
-        "MBC",
-        "BON",
-        "ULM",
-        "OKC",
-        "MIA",
-        "ORL",
-        "WAS",
-        "GSW",
-        "BOS",
-        "GER",
-        "LAT",
-        "POL"
-      ],
-      "spieler": [
-        "Isaiah Hartenstein",
-        "Franz Wagner",
-        "Tristan da Silva"
-      ]
-    },
-    {
-      "id": "2026-11-22-kings-murray-tip-celtics",
-      "liga": "NBA",
-      "motiv": "korb",
-      "datum": "2026-11-22",
-      "tags": [],
-      "titel": "Tipp-Korb 5 Sekunden vor Schluss: Kings stoppen ihre Pleitenserie",
-      "teaser": "Sacramento schlägt Boston mit 97:96. Keegan Murray tippt den Ball in letzter Sekunde in den Korb – das Ende von acht Niederlagen in Folge.",
-      "text": [
-        "Die Sacramento Kings hatten zuletzt achtmal hintereinander verloren. Und zu Hause hatten sie in dieser Saison noch gar nicht gewonnen. Gegen die Boston Celtics sah es zuerst wieder schlecht aus: Boston führte schnell mit 10:0 und zur Halbzeit mit 54:41.",
-        "Dann kam das dritte Viertel. Die Kings verteidigten richtig stark. Boston warf in diesem Viertel 13 Dreier – und keiner ging rein! Sacramento gewann das Viertel mit 35:13 und lag plötzlich vorne.",
-        "Im letzten Viertel kämpfte Boston sich zurück. 11,8 Sekunden vor Schluss traf Payton Pritchard zum 96:95 für die Celtics. Dann zog Darius Acuff Jr. zum Korb, doch sein Korbleger fiel nicht. Keegan Murray sprang zwischen drei Gegnern hoch und tippte den Ball 5 Sekunden vor Schluss in den Korb – 97:96!",
-        "Pritchard hatte noch eine letzte Chance, aber sein Wurf mit der Schlusssirene ging daneben. Bester Werfer der Kings war der junge Acuff mit 21 Punkten und 8 Vorlagen. Bei Boston fehlten Jayson Tatum und Derrick White."
-      ],
-      "fakten": [
-        "Endstand: Sacramento Kings – Boston Celtics 97:96",
-        "Keegan Murray: 15 Punkte, 12 Rebounds, Siegkorb 5 Sekunden vor Schluss",
-        "Darius Acuff Jr.: 21 Punkte, 8 Assists",
-        "Paul George (Boston): 19 Punkte",
-        "Drittes Viertel: 35:13 für Sacramento, Boston traf 0 von 13 Dreiern",
-        "Erster Heimsieg der Kings in dieser Saison"
-      ],
-      "quellen": [
-        "ESPN",
-        "Associated Press"
-      ],
-      "teams": [
-        "SAC",
-        "BOS"
-      ],
-      "spieler": [
-        "Keegan Murray",
-        "Darius Acuff Jr.",
-        "Domantas Sabonis",
-        "De'Andre Hunter",
-        "Zach LaVine",
-        "Payton Pritchard",
-        "Paul George",
-        "Mike Conley",
-        "Neemias Queta",
-        "Jayson Tatum",
-        "Derrick White"
-      ]
-    },
-    {
-      "id": "2026-11-22-wembanyama-50-punkte",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "dunk",
-      "datum": "2026-11-22",
-      "tags": [],
-      "titel": "50 Punkte und 19 Rebounds: Wembanyama ist nicht zu stoppen",
-      "teaser": "Victor Wembanyama macht 50 Punkte beim 114:91 gegen New Orleans. 32 davon hatte er schon zur Pause.",
-      "text": [
-        "Die San Antonio Spurs haben die New Orleans Pelicans mit 114:91 besiegt. Der Mann des Abends war Victor Wembanyama. Der riesige Franzose machte 50 Punkte.",
-        "Schon zur Halbzeit hatte er 32 Punkte. Am Ende kamen noch 19 Rebounds, 5 Blocks und 4 Steals dazu. Er traf 20 von 29 Würfen, darunter 5 Dreier.",
-        "Mit einem Dreier zum 108:82 knackte er im letzten Viertel die 50 Punkte. Kurz danach durfte er sich auf die Bank setzen. Seinen Karrierebestwert verpasste er nur knapp: Am 4. November hatte er gegen Dallas 52 Punkte gemacht.",
-        "Stephon Castle half mit 19 Punkten und 6 Assists. Für die Spurs war es der 14. Sieg aus den letzten 15 Spielen. Mit 14 Siegen und 3 Niederlagen stehen sie jetzt zusammen mit den Lakers ganz oben im Westen."
-      ],
-      "fakten": [
-        "Endstand: San Antonio Spurs – New Orleans Pelicans 114:91",
-        "Victor Wembanyama: 50 Punkte, 19 Rebounds, 5 Blocks, 4 Steals",
-        "Stephon Castle: 19 Punkte, 6 Assists",
-        "Jeremiah Fears (Pelicans): 29 Punkte",
-        "Jordan Poole (Pelicans): 25 Punkte",
-        "Nächstes Spiel der Spurs: in Sacramento, Nacht auf Dienstag, 4 Uhr"
-      ],
-      "quellen": [
-        "ESPN",
-        "Associated Press"
-      ],
-      "teams": [
-        "SAS",
-        "NOP"
-      ],
-      "spieler": [
-        "Victor Wembanyama",
-        "Stephon Castle",
-        "De'Aaron Fox",
-        "Julian Champagnie",
-        "Jeremiah Fears",
-        "Jordan Poole"
-      ]
-    },
-    {
-      "id": "2026-11-22-herro-50-sixers-siegen",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "korb",
-      "datum": "2026-11-22",
-      "tags": [],
-      "titel": "Tyler Herro macht 50 Punkte – doch die Sixers gewinnen",
-      "teaser": "Karrierebestwert für Tyler Herro! Trotzdem verliert Milwaukee 129:132 in Philadelphia. Joel Embiid und LeBron James führen die 76ers zum fünften Sieg in Folge.",
-      "text": [
-        "Tyler Herro von den Milwaukee Bucks hatte in Philadelphia einen besonderen Abend. Er machte 50 Punkte – so viele wie noch nie in seiner NBA-Karriere. Sein alter Bestwert lag bei 41 Punkten. Er traf 15 von 23 Würfen und 7 Dreier. Dazu kamen 11 Rebounds und 7 Assists.",
-        "Philadelphia führte gut zwei Minuten vor Schluss noch mit 10 Punkten. Dann startete Milwaukee eine Aufholjagd. Brayden Burries traf 4,8 Sekunden vor dem Ende einen Dreier aus der Ecke zum 129:130.",
-        "Joel Embiid blieb ruhig und traf 1,5 Sekunden vor Schluss zwei Freiwürfe. Herro traf zwar noch einen weiten Wurf – aber erst nach der Schlusssirene. Der Korb zählte nicht. Philadelphia gewann 132:129.",
-        "Embiid kam auf 26 Punkte und 17 Rebounds. LeBron James machte 21 Punkte, 13 davon im letzten Viertel. Die 76ers sind mit 14 Siegen und 3 Niederlagen das beste Team im Osten. Für Milwaukee war es die 13. Niederlage in Folge."
-      ],
-      "fakten": [
-        "Endstand: Philadelphia 76ers – Milwaukee Bucks 132:129",
-        "Tyler Herro: 50 Punkte (Karrierebestwert), 11 Rebounds, 7 Assists",
-        "Joel Embiid: 26 Punkte, 17 Rebounds",
-        "LeBron James: 21 Punkte",
-        "Brayden Burries (Bucks): 26 Punkte",
-        "Philadelphia: 5 Siege in Folge"
-      ],
-      "quellen": [
-        "ESPN",
-        "Associated Press"
-      ],
-      "teams": [
-        "PHI",
-        "MIL"
-      ],
-      "spieler": [
-        "Tyler Herro",
-        "Joel Embiid",
-        "LeBron James",
-        "Tyrese Maxey",
-        "Anfernee Simons",
-        "Brayden Burries",
-        "Kyle Kuzma",
-        "Myles Turner"
-      ]
-    },
-    {
-      "id": "2026-11-22-bridges-buzzer-knicks",
-      "liga": "NBA",
-      "lang": "en",
-      "motiv": "dreier",
-      "datum": "2026-11-22",
-      "tags": [],
-      "titel": "Buzzer-beater! Mikal Bridges wins the game for New York",
-      "teaser": "The Knicks beat Portland 97:96. Bridges makes a three-pointer with no time left on the clock.",
-      "text": [
-        "The New York Knicks played at home against the Portland Trail Blazers. At half-time, New York was far ahead: 66:43.",
-        "But Portland came back. With 3.4 seconds left, Deni Avdija made two free throws. Now Portland was ahead 96:94.",
-        "New York had one last chance. Josh Hart passed the ball to Mikal Bridges. Bridges shot a three-pointer – and it went in at the buzzer! The Knicks won 97:96.",
-        "Jalen Brunson was the top scorer with 30 points. It was the fourth win in a row for the Knicks."
-      ],
-      "fakten": [
-        "Final score: New York Knicks – Portland Trail Blazers 97:96",
-        "Mikal Bridges: 12 points, winning three-pointer at the buzzer",
-        "Jalen Brunson: 30 points",
-        "Landry Shamet: 20 points",
-        "Donovan Clingan (Portland): 22 points, 13 rebounds"
-      ],
-      "vokabeln": [
-        {
-          "en": "buzzer",
-          "de": "Schlusssirene"
-        },
-        {
-          "en": "half-time",
-          "de": "Halbzeit"
-        },
-        {
-          "en": "to be ahead",
-          "de": "vorne liegen, führen"
-        },
-        {
-          "en": "last chance",
-          "de": "letzte Chance"
-        },
-        {
-          "en": "to pass",
-          "de": "passen, zuspielen"
-        }
-      ],
-      "quellen": [
-        "ESPN",
-        "Associated Press"
-      ],
-      "teams": [
-        "NYK",
-        "POR"
-      ],
-      "spieler": [
-        "Mikal Bridges",
-        "Jalen Brunson",
-        "Josh Hart",
-        "Landry Shamet",
-        "Deni Avdija",
-        "Donovan Clingan",
-        "Damian Lillard",
-        "Toumani Camara"
-      ]
-    },
-    {
-      "id": "2026-11-22-bbl-samstag-auswaertssiege",
-      "liga": "BBL",
-      "lang": "de",
-      "motiv": "jubel",
-      "datum": "2026-11-22",
-      "tags": [],
-      "titel": "Vier Spiele, vier Auswärtssiege: Rostock klettert auf Platz 3",
-      "teaser": "Am Samstag gewannen in der Bundesliga nur die Gäste: Rostock, Chemnitz, Bamberg und Frankfurt holten Siege in fremden Hallen.",
-      "text": [
-        "Am Samstag gab es in der Bundesliga vier Spiele – und jedes Mal gewann die Mannschaft, die auswärts spielte.",
-        "Die Rostock Seawolves siegten in Jena deutlich mit 86:67. TJ Crockett Jr. war mit 18 Punkten bester Werfer. Rostock hat jetzt 7 Siege und 3 Niederlagen und steht auf Platz 3. Jena bleibt mit 2 Siegen Tabellenletzter.",
-        "Die NINERS Chemnitz gewannen in Trier mit 93:80. Phlandrous Fleming Jr. machte 22 Punkte. Für Trier war es erst die zweite Niederlage der Saison – die Gladiators bleiben Zweiter.",
-        "Spannend wurde es in Braunschweig: Die Bamberg Baskets lagen nach drei Vierteln 53:61 hinten. Im letzten Viertel holten sie 29:14 Punkte und gewannen 82:75. Jordan Wright war mit 20 Punkten Topscorer. Frankfurt gewann in Oldenburg 86:74, Jeremy Roach machte 18 Punkte."
-      ],
-      "fakten": [
-        "Science City Jena – Rostock Seawolves 67:86",
-        "Gladiators Trier – NINERS Chemnitz 80:93",
-        "Basketball Löwen Braunschweig – Bamberg Baskets 75:82",
-        "EWE Baskets Oldenburg – SKYLINERS Frankfurt 74:86",
-        "Rostock jetzt Dritter (7 Siege, 3 Niederlagen)"
-      ],
-      "quellen": [
-        "easyCredit BBL"
-      ],
-      "teams": [
-        "ROS",
-        "JEN",
-        "CHE",
-        "TRI",
-        "BAM",
-        "BRA",
-        "FRA",
-        "OLD"
-      ],
-      "spieler": []
     }
   ]
 }
