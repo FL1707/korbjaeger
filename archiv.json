@@ -2,6 +2,63 @@
   "hinweis": "Ältere Artikel, die aus data.json herausgefallen sind. Gleicher Aufbau wie data.json/news. Neueste zuerst; Artikel älter als 4 Wochen werden gelöscht.",
   "news": [
     {
+      "id": "2026-12-21-weihnachtswoche-vorschau",
+      "liga": "BCL",
+      "lang": "de",
+      "motiv": "pokal",
+      "datum": "2026-12-21",
+      "titel": "Weihnachtswoche: Gruppenfinale in Europa und fünf NBA-Spiele am 25. Dezember",
+      "teaser": "ALBA, Vechta, Bonn und Bamberg spielen den letzten Spieltag der Champions League, der FC Bayern empfängt Olympiacos. An Weihnachten zeigt die NBA fünf Spiele.",
+      "text": [
+        "In dieser Woche ist viel los. In der Champions League steht am Dienstag und Mittwoch der letzte Spieltag der Gruppenphase an. Danach ist klar, wer direkt ins Achtelfinale kommt und wer im Januar ins Play-In muss.",
+        "ALBA BERLIN empfängt am Dienstag um 20 Uhr Slavia Prag. Schon um 18:30 Uhr spielen die Bamberg Baskets gegen Peristeri aus Griechenland. Am Mittwoch sind RASTA Vechta gegen Spartak Subotica und die Telekom Baskets Bonn beim FC Porto dran.",
+        "In der Euroleague hat der FC Bayern am Dienstag um 20 Uhr einen schweren Gegner zu Gast: Olympiacos Piräus ist Tabellenführer.",
+        "Am 25. Dezember ist in der NBA Weihnachtstag. Dann gibt es fünf Spiele hintereinander. Los geht es um 18 Uhr deutscher Zeit mit New York gegen San Antonio. Danach spielen Boston gegen Miami und die Lakers gegen Philadelphia. In der Nacht ist OKC mit Isaiah Hartenstein in Minnesota dran, zum Schluss empfängt Golden State die Denver Nuggets.",
+        "Die BBL spielt am 26. und 27. Dezember ihren 13. Spieltag. ALBA reist am Sonntag zu den Hamburg Towers. Übrigens: Cooper Flagg von den Dallas Mavericks wird heute 20 Jahre alt."
+      ],
+      "fakten": [
+        "ALBA – Slavia Prag: Dienstag, 20 Uhr",
+        "FC Bayern – Olympiacos: Dienstag, 20 Uhr",
+        "5 NBA-Spiele am 25. Dezember",
+        "BBL: 13. Spieltag am 26. und 27. Dezember"
+      ],
+      "quellen": [
+        "championsleague.basketball",
+        "euroleaguebasketball.net",
+        "ESPN",
+        "easycredit-bbl.de"
+      ],
+      "tags": [],
+      "teams": [
+        "ALBA",
+        "SKS",
+        "VEC",
+        "SPA",
+        "BON",
+        "FCP",
+        "FCB",
+        "OLY",
+        "NYK",
+        "SAS",
+        "BOS",
+        "MIA",
+        "LAL",
+        "PHI",
+        "MIN",
+        "OKC",
+        "GSW",
+        "DEN",
+        "HAM",
+        "DAL",
+        "BAM",
+        "PERI"
+      ],
+      "spieler": [
+        "Isaiah Hartenstein",
+        "Cooper Flagg"
+      ]
+    },
+    {
       "id": "2026-12-21-nba-sonntag-raptors-suns",
       "liga": "NBA",
       "lang": "de",

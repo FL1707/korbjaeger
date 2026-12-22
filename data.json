@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-12-22T06:30:00+01:00",
-  "ausgabe": "Morgenausgabe",
-  "gruss": "Guten Morgen zur Morgenausgabe! In der Nacht hat Klay Thompson seinen 3.000. Dreier getroffen – und zwar genau im richtigen Moment für Miami. Die Charlotte Hornets mit Dennis Schröder schlugen Philadelphia, die Orlando Magic mit Tristan da Silva machten 136 Punkte gegen Sacramento, und Moritz Wagner gewann mit Brooklyn gegen Portland. Heute Abend spielt ALBA BERLIN in der Champions League gegen Slavia Prag, und der FC Bayern trifft in der Euroleague auf Olympiakos Piräus. Viel Spaß beim neuen Quiz!",
+  "aktualisiert": "2026-12-22T16:05:00+01:00",
+  "ausgabe": "Nachmittagsausgabe",
+  "gruss": "Hallo zur Nachmittagsausgabe! In der Nacht gab es noch einen echten Krimi: Die Los Angeles Lakers mit Luka Dončić gewannen gegen die Indiana Pacers mit nur einem Punkt Vorsprung, 109:108. Die Denver Nuggets mit Nikola Jokić siegten bei den Clippers deutlich. Heute Abend ist viel los: ALBA BERLIN spielt in der Champions League gegen Slavia Prag, Bamberg trifft auf Peristeri, und der FC Bayern empfängt in der Euroleague Olympiakos Piräus. In der Nacht spielt OKC mit Isaiah Hartenstein gegen Detroit. Das Quiz von heute Morgen gilt weiter – viel Spaß!",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
   "quizId": "2026-12-22",
   "zahlDesTages": {
-    "zahl": "3.000",
-    "text": "So viele Dreier hat Klay Thompson jetzt in seiner NBA-Karriere getroffen. Der 3.000. glich gegen Chicago kurz vor Schluss das Spiel aus."
+    "zahl": "0",
+    "text": "So viele Feldkörbe trafen die Lakers und die Pacers zusammen in den letzten 2:25 Minuten. Die Lakers gewannen trotzdem knapp mit 109:108."
   },
   "spielerDerWoche": {
     "name": "Cooper Flagg",
@@ -419,6 +419,58 @@
     "Dolph Schayes"
   ],
   "news": [
+    {
+      "id": "2026-12-22-lakers-pacers-nuggets-clippers",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-22",
+      "titel": "Nur ein Punkt! Lakers zittern sich zum fünften Sieg in Serie",
+      "teaser": "Die Los Angeles Lakers haben die Indiana Pacers 109:108 geschlagen. Luka Dončić machte 39 Punkte. Am selben Abend überrollten die Denver Nuggets die Clippers.",
+      "text": [
+        "Spannender geht es kaum: Die Los Angeles Lakers gewannen gegen die Indiana Pacers mit 109:108. Es war ihr fünfter Sieg hintereinander.",
+        "Im Schlussviertel führte Indiana. Dann kam Luka Dončić zurück aufs Feld und startete sofort einen 9:0-Lauf. Danach wechselte die Führung hin und her. Austin Reaves traf 2:42 Minuten vor Schluss mit einem Floater zum 109:103.",
+        "Danach machten die Lakers keinen einzigen Punkt mehr. Die Pacers kamen bis auf einen Punkt heran. In den letzten 2:25 Minuten traf aber keine Mannschaft mehr aus dem Feld. Beim letzten Angriff der Pacers verlor Andrew Nembhard den Ball unter Druck von Jake LaRavia – Indiana bekam keinen Wurf mehr hin.",
+        "Dončić kam auf 39 Punkte und 7 Assists. Center Walker Kessler holte 20 Rebounds, so viele wie noch nie in dieser Saison. Bei Indiana war Aaron Nesmith mit 23 Punkten bester Werfer, Pascal Siakam machte 22.",
+        "Ganz anders lief es in der gleichen Nacht bei den Clippers: Die Denver Nuggets gewannen dort 126:88. Rui Hachimura, der erst wenige Tage vorher von den Clippers nach Denver gewechselt war, machte gegen sein altes Team 23 Punkte. Nikola Jokić verteilte 12 Assists. Aaron Gordon, der den umgekehrten Weg ging, spielte zum ersten Mal für die Clippers und machte 13 Punkte. Für die Clippers war es die achte Niederlage in Folge."
+      ],
+      "fakten": [
+        "Endstand: Lakers 109, Pacers 108",
+        "Luka Dončić: 39 Punkte, 7 Assists",
+        "Walker Kessler: 17 Punkte, 20 Rebounds (Saisonbestwert)",
+        "Endstand: Clippers 88, Nuggets 126",
+        "Rui Hachimura (Denver): 23 Punkte gegen sein altes Team"
+      ],
+      "quellen": [
+        "AP",
+        "ESPN"
+      ],
+      "tags": [],
+      "teams": [
+        "LAL",
+        "IND",
+        "DEN",
+        "LAC"
+      ],
+      "spieler": [
+        "Luka Dončić",
+        "Austin Reaves",
+        "Walker Kessler",
+        "Jake LaRavia",
+        "Aaron Nesmith",
+        "Pascal Siakam",
+        "Andrew Nembhard",
+        "Obi Toppin",
+        "Rui Hachimura",
+        "Nikola Jokić",
+        "Jamal Murray",
+        "Julian Strawther",
+        "Derrick Jones Jr.",
+        "Kris Dunn",
+        "Aaron Gordon",
+        "Brook Lopez"
+      ]
+    },
     {
       "id": "2026-12-22-klay-3000-dreier",
       "liga": "NBA",
@@ -936,63 +988,6 @@
         "Trae Young",
         "Egor Dëmin"
       ]
-    },
-    {
-      "id": "2026-12-21-weihnachtswoche-vorschau",
-      "liga": "BCL",
-      "lang": "de",
-      "motiv": "pokal",
-      "datum": "2026-12-21",
-      "titel": "Weihnachtswoche: Gruppenfinale in Europa und fünf NBA-Spiele am 25. Dezember",
-      "teaser": "ALBA, Vechta, Bonn und Bamberg spielen den letzten Spieltag der Champions League, der FC Bayern empfängt Olympiacos. An Weihnachten zeigt die NBA fünf Spiele.",
-      "text": [
-        "In dieser Woche ist viel los. In der Champions League steht am Dienstag und Mittwoch der letzte Spieltag der Gruppenphase an. Danach ist klar, wer direkt ins Achtelfinale kommt und wer im Januar ins Play-In muss.",
-        "ALBA BERLIN empfängt am Dienstag um 20 Uhr Slavia Prag. Schon um 18:30 Uhr spielen die Bamberg Baskets gegen Peristeri aus Griechenland. Am Mittwoch sind RASTA Vechta gegen Spartak Subotica und die Telekom Baskets Bonn beim FC Porto dran.",
-        "In der Euroleague hat der FC Bayern am Dienstag um 20 Uhr einen schweren Gegner zu Gast: Olympiacos Piräus ist Tabellenführer.",
-        "Am 25. Dezember ist in der NBA Weihnachtstag. Dann gibt es fünf Spiele hintereinander. Los geht es um 18 Uhr deutscher Zeit mit New York gegen San Antonio. Danach spielen Boston gegen Miami und die Lakers gegen Philadelphia. In der Nacht ist OKC mit Isaiah Hartenstein in Minnesota dran, zum Schluss empfängt Golden State die Denver Nuggets.",
-        "Die BBL spielt am 26. und 27. Dezember ihren 13. Spieltag. ALBA reist am Sonntag zu den Hamburg Towers. Übrigens: Cooper Flagg von den Dallas Mavericks wird heute 20 Jahre alt."
-      ],
-      "fakten": [
-        "ALBA – Slavia Prag: Dienstag, 20 Uhr",
-        "FC Bayern – Olympiacos: Dienstag, 20 Uhr",
-        "5 NBA-Spiele am 25. Dezember",
-        "BBL: 13. Spieltag am 26. und 27. Dezember"
-      ],
-      "quellen": [
-        "championsleague.basketball",
-        "euroleaguebasketball.net",
-        "ESPN",
-        "easycredit-bbl.de"
-      ],
-      "tags": [],
-      "teams": [
-        "ALBA",
-        "SKS",
-        "VEC",
-        "SPA",
-        "BON",
-        "FCP",
-        "FCB",
-        "OLY",
-        "NYK",
-        "SAS",
-        "BOS",
-        "MIA",
-        "LAL",
-        "PHI",
-        "MIN",
-        "OKC",
-        "GSW",
-        "DEN",
-        "HAM",
-        "DAL",
-        "BAM",
-        "PERI"
-      ],
-      "spieler": [
-        "Isaiah Hartenstein",
-        "Cooper Flagg"
-      ]
     }
   ],
   "ergebnisse": [
@@ -1165,6 +1160,48 @@
           "Stephon Castle (SAS): 25 Punkte",
           "Carter Bryant (SAS): 19 Punkte, 5 Steals (Karrierebestwerte)",
           "Ryan Rollins (MIL): 20 Punkte"
+        ]
+      }
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-12-21",
+      "runde": "Regular Season",
+      "heim": "LAL",
+      "gast": "IND",
+      "heimPkt": 109,
+      "gastPkt": 108,
+      "newsId": "2026-12-22-lakers-pacers-nuggets-clippers",
+      "bericht": {
+        "text": [
+          "Indiana führte im Schlussviertel, bis Luka Dončić zurückkam und einen 9:0-Lauf startete. Austin Reaves traf 2:42 Minuten vor Schluss zum letzten Mal für die Lakers – danach gelang keinem Team mehr ein Feldkorb. Die Pacers bekamen beim letzten Angriff keinen Wurf mehr hin."
+        ],
+        "highlights": [
+          "Luka Dončić (LAL): 39 Punkte, 7 Assists",
+          "Walker Kessler (LAL): 17 Punkte, 20 Rebounds",
+          "Aaron Nesmith (IND): 23 Punkte",
+          "Fünfter Lakers-Sieg in Serie"
+        ]
+      }
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-12-21",
+      "runde": "Regular Season",
+      "heim": "LAC",
+      "gast": "DEN",
+      "heimPkt": 88,
+      "gastPkt": 126,
+      "newsId": "2026-12-22-lakers-pacers-nuggets-clippers",
+      "bericht": {
+        "text": [
+          "Denver führte schon nach drei Minuten 12:0 und gab das Spiel nie mehr aus der Hand. Im letzten Viertel lagen die Nuggets sogar mit mehr als 40 Punkten vorne."
+        ],
+        "highlights": [
+          "Rui Hachimura (DEN): 23 Punkte gegen sein altes Team",
+          "Nikola Jokić (DEN): 13 Punkte, 12 Assists",
+          "Aaron Gordon (LAC): 13 Punkte im ersten Clippers-Spiel",
+          "Achte Clippers-Niederlage in Folge"
         ]
       }
     },
@@ -1458,152 +1495,6 @@
       }
     },
     {
-      "liga": "NBA",
-      "datum": "2026-12-19",
-      "runde": "Regular Season",
-      "heim": "CHA",
-      "gast": "POR",
-      "heimPkt": 108,
-      "gastPkt": 119,
-      "info": "nach Verlängerung",
-      "newsId": "2026-12-20-blazers-camara-verlaengerung",
-      "bericht": {
-        "text": [
-          "Charlotte führte im dritten Viertel mit 12 Punkten und 8 Sekunden vor Schluss noch 106:103. Dann traf Toumani Camara 3,3 Sekunden vor dem Ende den Dreier zum Ausgleich.",
-          "In der Verlängerung gewann Portland 13:2. Dennis Schröder kam auf 2 Punkte und 4 Assists, Hannes Steinbach wurde nicht eingesetzt."
-        ],
-        "highlights": [
-          "Ja Morant (POR): 31 Punkte – Saisonbestwert",
-          "Toumani Camara (POR): 23 Punkte, 7 Dreier, Ausgleich 3,3 Sekunden vor Schluss",
-          "Coby White (CHA): 30 Punkte",
-          "Naz Reid (CHA): 28 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-19",
-      "runde": "Regular Season",
-      "heim": "ATL",
-      "gast": "ORL",
-      "heimPkt": 99,
-      "gastPkt": 91,
-      "newsId": "2026-12-20-hawks-stop-magic",
-      "bericht": {
-        "text": [
-          "Atlanta führte in der zweiten Halbzeit schon mit 12 Punkten. Orlando kam im letzten Viertel noch auf 87:89 heran, doch Nickeil Alexander-Walker antwortete mit einem Dreier.",
-          "Für Orlando endete eine Serie von sechs Auswärtssiegen. Tristan da Silva machte 17 Punkte, Franz Wagner fehlte verletzt."
-        ],
-        "highlights": [
-          "Nickeil Alexander-Walker (ATL): 24 Punkte",
-          "Desmond Bane (ORL): 22 Punkte",
-          "Jalen Suggs (ORL): 21 Punkte",
-          "Tristan da Silva (ORL): 17 Punkte, 3 Dreier"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-19",
-      "runde": "Regular Season",
-      "heim": "DAL",
-      "gast": "CHI",
-      "heimPkt": 128,
-      "gastPkt": 107,
-      "newsId": "2026-12-20-flagg-48-punkte",
-      "bericht": {
-        "text": [
-          "Dallas startete mit einem 20:2 in den ersten fünf Minuten. Cooper Flagg hatte schon zur Halbzeit 25 Punkte und machte am Ende 48 – im letzten Spiel vor seinem 20. Geburtstag."
-        ],
-        "highlights": [
-          "Cooper Flagg (DAL): 48 Punkte, 8 Assists, 7 Rebounds, 18 von 24 Würfen",
-          "Tre Jones (CHI): 23 Punkte von der Bank",
-          "Zaccharie Risacher (DAL): 15 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-19",
-      "runde": "Regular Season",
-      "heim": "DEN",
-      "gast": "LAL",
-      "heimPkt": 106,
-      "gastPkt": 114,
-      "bericht": {
-        "text": [
-          "Denver gewann das erste Viertel 34:26 und lag vor dem letzten Viertel noch 86:84 vorne. Im Schlussviertel holten die Lakers dann 30:20 und gewannen in Denver."
-        ],
-        "highlights": [
-          "Austin Reaves (LAL): 27 Punkte, 8 Assists",
-          "Quentin Grimes (LAL): 25 Punkte",
-          "Jamal Murray (DEN): 29 Punkte, 10 Assists",
-          "Nikola Jokić (DEN): 18 Punkte, 7 Assists"
-        ]
-      }
-    },
-    {
-      "liga": "BBL",
-      "datum": "2026-12-19",
-      "runde": "Bundesliga · 12. Spieltag",
-      "heim": "WUE",
-      "gast": "MBC",
-      "heimPkt": 95,
-      "gastPkt": 98,
-      "newsId": "2026-12-20-bbl-wiggins-bamberg-weissenfels",
-      "bericht": {
-        "text": [
-          "Weißenfels führte im zweiten Viertel schon mit 12 Punkten, im letzten Viertel wechselte die Führung dreimal. In den letzten 41 Sekunden sicherte der MBC den Sieg an der Freiwurflinie. Für Würzburg war es die sechste Niederlage in Folge."
-        ],
-        "highlights": [
-          "Borisa Simanic (MBC): 22 Punkte, 5 Dreier",
-          "Kostja Mushidi (MBC): 19 Punkte",
-          "Calvin Wishart (WUE): 20 Punkte",
-          "Weißenfels traf 12 von 24 Dreiern"
-        ]
-      }
-    },
-    {
-      "liga": "BBL",
-      "datum": "2026-12-19",
-      "runde": "Bundesliga · 12. Spieltag",
-      "heim": "CHE",
-      "gast": "OLD",
-      "heimPkt": 92,
-      "gastPkt": 73,
-      "newsId": "2026-12-20-bbl-wiggins-bamberg-weissenfels",
-      "bericht": {
-        "text": [
-          "Oldenburg führte zuerst 16:8, dann drehte Chemnitz mit einem 16:0-Lauf das Spiel. Danach kamen die Gäste nicht mehr heran. Oldenburg traf nur 5 von 31 Dreiern."
-        ],
-        "highlights": [
-          "Phlandrous Fleming (CHE): 28 Punkte",
-          "Demajeo Wiggins (OLD): 27 Punkte, 13 von 14 Würfen",
-          "Mateo Seric (CHE): 150. Spiel in der BBL"
-        ]
-      }
-    },
-    {
-      "liga": "BBL",
-      "datum": "2026-12-19",
-      "runde": "Bundesliga · 12. Spieltag",
-      "heim": "BAM",
-      "gast": "HAG",
-      "heimPkt": 98,
-      "gastPkt": 84,
-      "newsId": "2026-12-20-bbl-wiggins-bamberg-weissenfels",
-      "bericht": {
-        "text": [
-          "In der 28. Minute stand es nur 66:63 für Bamberg. Danach setzten sich die Bamberger Schritt für Schritt ab – auch dank 20 Dreiern. Es war ihr dritter Sieg in Folge."
-        ],
-        "highlights": [
-          "Demarcus Demonia (BAM): 19 Punkte, 7 Rebounds",
-          "Yuval Hochstadter (BAM): 17 Punkte, 12 Rebounds",
-          "Bamberg: 20 Dreier, Hagen: 10"
-        ]
-      }
-    },
-    {
       "liga": "DBB",
       "datum": "2026-11-30",
       "runde": "WM-Quali · Gruppe K",
@@ -1669,18 +1560,6 @@
     }
   ],
   "spielplan": [
-    {
-      "liga": "NBA",
-      "zeit": "2026-12-22T04:00:00+01:00",
-      "heim": "LAL",
-      "gast": "IND"
-    },
-    {
-      "liga": "NBA",
-      "zeit": "2026-12-22T04:30:00+01:00",
-      "heim": "LAC",
-      "gast": "DEN"
-    },
     {
       "liga": "BCL",
       "zeit": "2026-12-22T18:00:00+01:00",
@@ -2298,7 +2177,7 @@
   "tabellen": {
     "nbaWest": {
       "name": "NBA West",
-      "stand": "Stand: 22.12., 6 Uhr · nach den Spielen vom 21.12. (US-Zeit), ohne Lakers–Pacers und Clippers–Nuggets",
+      "stand": "Stand: 22.12., 16 Uhr · nach allen Spielen vom 21.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2322,7 +2201,7 @@
         },
         {
           "team": "LAL",
-          "s": 22,
+          "s": 23,
           "n": 6
         },
         {
@@ -2352,7 +2231,7 @@
         },
         {
           "team": "DEN",
-          "s": 14,
+          "s": 15,
           "n": 12
         },
         {
@@ -2383,7 +2262,7 @@
         {
           "team": "LAC",
           "s": 5,
-          "n": 22
+          "n": 23
         },
         {
           "team": "SAC",
@@ -2394,7 +2273,7 @@
     },
     "nbaOst": {
       "name": "NBA Ost",
-      "stand": "Stand: 22.12., 6 Uhr · nach den Spielen vom 21.12. (US-Zeit), ohne Lakers–Pacers und Clippers–Nuggets",
+      "stand": "Stand: 22.12., 16 Uhr · nach allen Spielen vom 21.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2457,12 +2336,12 @@
           "n": 16
         },
         {
-          "team": "IND",
+          "team": "CHI",
           "s": 12,
-          "n": 16
+          "n": 17
         },
         {
-          "team": "CHI",
+          "team": "IND",
           "s": 12,
           "n": 17
         },
@@ -4538,6 +4417,36 @@
   },
   "auffaellig": [
     {
+      "art": "spiel",
+      "liga": "NBA",
+      "datum": "2026-12-21",
+      "heim": "LAL",
+      "gast": "IND",
+      "wert": "Nur 1 Punkt!",
+      "grund": "Die Lakers gewannen 109:108, obwohl sie in den letzten 2:42 Minuten keinen Punkt mehr machten. Am Ende bekam Indiana beim letzten Angriff keinen Wurf mehr hin.",
+      "newsId": "2026-12-22-lakers-pacers-nuggets-clippers"
+    },
+    {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-12-21",
+      "titel": "Walker Kessler",
+      "team": "LAL",
+      "wert": "20 Rebounds",
+      "grund": "So viele Rebounds hat der Lakers-Center in dieser Saison noch nie geholt. Dazu traf er 7 von 9 Würfen.",
+      "newsId": "2026-12-22-lakers-pacers-nuggets-clippers"
+    },
+    {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-12-21",
+      "titel": "Rui Hachimura",
+      "team": "DEN",
+      "wert": "23 Punkte",
+      "grund": "Erst wenige Tage vorher war er von den Clippers nach Denver gewechselt – und gleich gegen sein altes Team war er der beste Werfer beim 126:88.",
+      "newsId": "2026-12-22-lakers-pacers-nuggets-clippers"
+    },
+    {
       "art": "spieler",
       "liga": "NBA",
       "datum": "2026-12-21",
@@ -4548,16 +4457,6 @@
       "newsId": "2026-12-22-klay-3000-dreier"
     },
     {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-12-21",
-      "titel": "Sam Merrill",
-      "team": "CLE",
-      "wert": "8 Dreier",
-      "grund": "Merrill traf 8 von 13 Dreiern und machte 26 Punkte, so viele wie noch nie in dieser Saison. Schon zum fünften Mal in seiner Karriere schaffte er 8 oder mehr Dreier in einem Spiel.",
-      "newsId": "2026-12-22-nba-montag-spurs-cavs"
-    },
-    {
       "art": "spiel",
       "liga": "NBA",
       "datum": "2026-12-21",
@@ -4566,26 +4465,6 @@
       "wert": "40 gegen 39",
       "grund": "Devin Booker (40 Punkte) und LaMelo Ball (39 Punkte) lieferten sich ein Punkte-Duell. Phoenix lag 4:30 Minuten vor Schluss noch mit 7 Punkten hinten und gewann trotzdem.",
       "newsId": "2026-12-22-booker-40-suns"
-    },
-    {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-12-21",
-      "titel": "Desmond Bane",
-      "team": "ORL",
-      "wert": "7 von 9 Dreiern",
-      "grund": "Bane machte 30 Punkte, so viele wie noch nie in dieser Saison. Orlando kam mit 136 Punkten auf einen Saisonbestwert.",
-      "newsId": "2026-12-22-magic-bane-kings"
-    },
-    {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-12-21",
-      "titel": "Carter Bryant",
-      "team": "SAS",
-      "wert": "19 Punkte, 5 Steals",
-      "grund": "Erst sein zweites Spiel in der Startaufstellung – und gleich zwei Karrierebestwerte. Die Spurs gewannen auch ohne Victor Wembanyama.",
-      "newsId": "2026-12-22-nba-montag-spurs-cavs"
     },
     {
       "art": "spiel",
