@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-12-23T06:14:01+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-23",
-  "gruss": "Guten Morgen zur Morgenausgabe! ALBA BERLIN hat in der Champions League Slavia Prag 87:79 geschlagen – nach einem Rückstand vor dem letzten Viertel. Weil Bilbao den direkten Vergleich gewonnen hat, spielt ALBA im Januar im Play-In. Der FC Bayern verlor in der Euroleague 71:94 gegen Olympiakos. In der NBA unterlag OKC trotz 19 Punkten und 12 Rebounds von Isaiah Hartenstein den Detroit Pistons, die 20 Dreier trafen. Heute Abend spielen Bonn und Vechta in der Champions League, und in der Nacht treffen Orlando mit Tristan da Silva und Charlotte mit Dennis Schröder aufeinander. Viel Spaß beim neuen Quiz!",
+  "aktualisiert": "2026-12-23T16:05:28+01:00",
+  "ausgabe": "Nachmittagsausgabe",
+  "gruss": "Hallo zur Nachmittagsausgabe! In der Nacht verlor Golden State ohne Stephen Curry 118:128 gegen Dallas – Cooper Flagg machte 29 Punkte, Brandin Podziemski traf für die Warriors 7 von 9 Dreiern. Heute Abend spielen Bonn und Vechta in der Champions League, in der Euroleague sind unter anderem Panathinaikos und Mailand dran. In der Nacht treffen Orlando mit Tristan da Silva und Charlotte mit Dennis Schröder und Hannes Steinbach aufeinander, OKC mit Isaiah Hartenstein spielt in New Orleans. Das Quiz von heute Morgen wartet noch auf dich!",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
   "quizId": "2026-12-23",
   "zahlDesTages": {
-    "zahl": "20",
-    "text": "So viele Dreier trafen die Detroit Pistons beim 127:117 in Oklahoma City – bei 42 Versuchen."
+    "zahl": "10",
+    "text": "So viele Punkte fehlen Stephen Curry noch bis 27.000 Karrierepunkte. Das haben in der NBA erst 14 Spieler geschafft."
   },
   "spielerDerWoche": {
     "name": "Cooper Flagg",
@@ -636,6 +636,48 @@
       "spieler": []
     },
     {
+      "id": "2026-12-23-mavericks-warriors-flagg",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-23",
+      "titel": "Flagg zu stark: Mavericks gewinnen bei den Warriors ohne Curry",
+      "teaser": "Golden State musste auf Stephen Curry, Draymond Green und Al Horford verzichten. Cooper Flagg führte Dallas zum 128:118-Sieg.",
+      "text": [
+        "Eigentlich hatten sich viele auf das Duell Stephen Curry gegen Cooper Flagg gefreut. Doch Curry fehlte – genau wie Draymond Green und Al Horford. Golden State schonte die drei erfahrenen Spieler, weil die Warriors schon am nächsten Abend wieder spielen.",
+        "Cooper Flagg hatte einen Tag vorher seinen 20. Geburtstag gefeiert. Gegen Golden State machte er 29 Punkte, 7 Rebounds und 7 Assists. Schon zur Pause führte Dallas 66:58, nach drei Vierteln stand es sogar 103:90.",
+        "Für die Warriors kämpfte Brandin Podziemski. Er traf 7 von 9 Dreiern, machte 29 Punkte und verteilte 11 Assists – so viele wie noch nie in dieser Saison. Charles Bassey holte 13 Punkte und 13 Rebounds, ein Double-Double.",
+        "Bei Dallas punkteten neben Flagg auch Max Christie (22 Punkte, 6 Dreier) von der Bank und Zaccharie Risacher (20). Für die Mavericks war es der fünfte Sieg aus den letzten sechs Spielen.",
+        "Und Curry? Ihm fehlen nur noch 10 Punkte bis zur Marke von 27.000 Karrierepunkten. Das haben in der NBA-Geschichte erst 14 Spieler geschafft. Schon in der nächsten Nacht spielt Golden State bei den Los Angeles Clippers."
+      ],
+      "fakten": [
+        "Endstand: Warriors 118, Mavericks 128",
+        "Cooper Flagg (DAL): 29 Punkte, 7 Rebounds, 7 Assists",
+        "Brandin Podziemski (GSW): 29 Punkte, 11 Assists, 7 von 9 Dreiern",
+        "Max Christie (DAL): 22 Punkte von der Bank",
+        "Stephen Curry fehlen noch 10 Punkte bis 27.000"
+      ],
+      "quellen": [
+        "AP",
+        "ESPN"
+      ],
+      "tags": [],
+      "teams": [
+        "GSW",
+        "DAL"
+      ],
+      "spieler": [
+        "Cooper Flagg",
+        "Stephen Curry",
+        "Draymond Green",
+        "Al Horford",
+        "Brandin Podziemski",
+        "Charles Bassey",
+        "Max Christie",
+        "Zaccharie Risacher"
+      ]
+    },
+    {
       "id": "2026-12-22-lakers-pacers-nuggets-clippers",
       "liga": "NBA",
       "lang": "de",
@@ -1034,6 +1076,28 @@
           "Isaiah Hartenstein (OKC): 19 Punkte, 12 Rebounds",
           "Duncan Robinson (DET): 22 Punkte",
           "Pistons: 20 Dreier"
+        ]
+      }
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-12-22",
+      "runde": "Regular Season",
+      "heim": "GSW",
+      "gast": "DAL",
+      "heimPkt": 118,
+      "gastPkt": 128,
+      "newsId": "2026-12-23-mavericks-warriors-flagg",
+      "bericht": {
+        "text": [
+          "Golden State spielte ohne Stephen Curry, Draymond Green und Al Horford. Dallas lag zur Pause 66:58 vorn und baute den Vorsprung im dritten Viertel auf 103:90 aus.",
+          "Cooper Flagg führte die Mavericks einen Tag nach seinem 20. Geburtstag mit 29 Punkten an. Bei den Warriors traf Brandin Podziemski 7 von 9 Dreiern."
+        ],
+        "highlights": [
+          "Cooper Flagg (DAL): 29 Punkte, 7 Rebounds, 7 Assists",
+          "Brandin Podziemski (GSW): 29 Punkte, 11 Assists (Saisonbestwert)",
+          "Max Christie (DAL): 22 Punkte, 6 Dreier",
+          "Charles Bassey (GSW): 13 Punkte, 13 Rebounds"
         ]
       }
     },
@@ -1803,12 +1867,6 @@
   ],
   "spielplan": [
     {
-      "liga": "NBA",
-      "zeit": "2026-12-23T04:30:00+01:00",
-      "heim": "GSW",
-      "gast": "DAL"
-    },
-    {
       "liga": "EL",
       "zeit": "2026-12-23T17:00:00+01:00",
       "heim": "DUB",
@@ -2431,7 +2489,7 @@
   "tabellen": {
     "nbaWest": {
       "name": "NBA West",
-      "stand": "Stand: 23.12., 6 Uhr · nach den Spielen vom 22.12. (US-Zeit, ohne das laufende Spiel Golden State – Dallas)",
+      "stand": "Stand: 23.12., 16 Uhr · nach allen Spielen vom 22.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2475,7 +2533,7 @@
         },
         {
           "team": "DAL",
-          "s": 16,
+          "s": 17,
           "n": 11
         },
         {
@@ -2489,12 +2547,12 @@
           "n": 12
         },
         {
-          "team": "GSW",
+          "team": "OKC",
           "s": 15,
-          "n": 13
+          "n": 14
         },
         {
-          "team": "OKC",
+          "team": "GSW",
           "s": 15,
           "n": 14
         },
@@ -2527,7 +2585,7 @@
     },
     "nbaOst": {
       "name": "NBA Ost",
-      "stand": "Stand: 23.12., 6 Uhr · nach den Spielen vom 22.12. (US-Zeit, ohne das laufende Spiel Golden State – Dallas)",
+      "stand": "Stand: 23.12., 16 Uhr · nach allen Spielen vom 22.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -3134,10 +3192,10 @@
       "position": "Guard",
       "favorit": true,
       "stats": {
-        "spiele": 27,
+        "spiele": 28,
         "pkt": 30.9,
-        "reb": 4.2,
-        "ast": 5.2
+        "reb": 4.1,
+        "ast": 5.1
       },
       "notiz": "31 Punkte und 10 von 10 Freiwürfen bei der 117:127-Niederlage gegen Detroit."
     },
@@ -3153,7 +3211,7 @@
         "reb": 3.6,
         "ast": 4.1
       },
-      "notiz": "31 Punkte und 6 Dreier beim 116:101-Sieg in Milwaukee."
+      "notiz": "Fehlte bei der 118:128-Niederlage gegen Dallas. Ihm fehlen noch 10 Punkte bis 27.000 Karrierepunkte."
     },
     {
       "name": "Franz Wagner",
@@ -3205,8 +3263,8 @@
       "position": "Center",
       "deutsch": true,
       "stats": {
-        "spiele": 26,
-        "pkt": 8.0,
+        "spiele": 27,
+        "pkt": 8.4,
         "reb": 11.1,
         "ast": 3.5
       },
@@ -4679,21 +4737,31 @@
       "art": "spieler",
       "liga": "NBA",
       "datum": "2026-12-22",
-      "titel": "Immanuel Quickley",
-      "team": "TOR",
-      "wert": "40 Punkte",
-      "grund": "Damit stellte er seinen Karriere-Bestwert ein. Alle 16 Freiwürfe gingen rein – trotzdem verlor Toronto in Washington 102:109.",
-      "newsId": "2026-12-23-quickley-40-wizards"
+      "titel": "Brandin Podziemski",
+      "team": "GSW",
+      "wert": "7 von 9 Dreiern",
+      "grund": "Ohne Curry übernahm er die Führung: 29 Punkte und 11 Assists, so viele Vorlagen wie noch nie in dieser Saison. Golden State verlor trotzdem 118:128.",
+      "newsId": "2026-12-23-mavericks-warriors-flagg"
     },
     {
-      "art": "spiel",
+      "art": "spieler",
       "liga": "NBA",
       "datum": "2026-12-22",
-      "heim": "OKC",
-      "gast": "DET",
-      "wert": "20 Dreier",
-      "grund": "Die Pistons trafen 20 von 42 Dreiern – fast jeder zweite Wurf von draußen ging rein. So gewannen sie 127:117 in Oklahoma City.",
-      "newsId": "2026-12-23-pistons-okc-hartenstein"
+      "titel": "Cooper Flagg",
+      "team": "DAL",
+      "wert": "29 Punkte",
+      "grund": "Einen Tag nach seinem 20. Geburtstag führte er Dallas mit 29 Punkten, 7 Rebounds und 7 Assists zum Sieg bei den Warriors.",
+      "newsId": "2026-12-23-mavericks-warriors-flagg"
+    },
+    {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-12-22",
+      "titel": "Immanuel Quickley",
+      "team": "TOR",
+      "wert": "16 von 16 Freiwürfen",
+      "grund": "Kein einziger Freiwurf ging daneben. Mit 40 Punkten stellte er seinen Karriere-Bestwert ein – Toronto verlor trotzdem in Washington.",
+      "newsId": "2026-12-23-quickley-40-wizards"
     },
     {
       "art": "spiel",
@@ -4701,29 +4769,29 @@
       "datum": "2026-12-22",
       "heim": "ALBA",
       "gast": "SKS",
-      "wert": "25:16 im letzten Viertel",
-      "grund": "Nach drei Vierteln lag ALBA 62:63 hinten. Dann startete Joe Wieskamp mit einem Dreier einen 15:2-Lauf, und ALBA gewann 87:79.",
+      "wert": "Wende im Schlussviertel",
+      "grund": "Nach drei Vierteln lag ALBA 62:63 hinten. Mit einem 15:2-Lauf drehte ALBA das Spiel und gewann 87:79.",
       "newsId": "2026-12-23-alba-slavia-play-in"
     },
     {
-      "art": "spieler",
-      "liga": "EL",
-      "datum": "2026-12-22",
-      "titel": "Carlik Jones",
-      "team": "PAR",
-      "wert": "33 Punkte",
-      "grund": "So viele Punkte machte an diesem Euroleague-Abend kein anderer Spieler. Partizan verlor trotzdem 90:101 bei Hapoel Tel Aviv.",
-      "newsId": "2026-12-23-bayern-olympiakos"
+      "art": "spiel",
+      "liga": "NBA",
+      "datum": "2026-12-21",
+      "heim": "LAL",
+      "gast": "IND",
+      "wert": "Nur 1 Punkt!",
+      "grund": "Die Lakers gewannen 109:108 gegen Indiana – knapper geht es nicht. Luka Dončić machte 39 Punkte.",
+      "newsId": "2026-12-22-lakers-pacers-nuggets-clippers"
     },
     {
-      "art": "spiel",
-      "liga": "EL",
-      "datum": "2026-12-22",
-      "heim": "ASV",
-      "gast": "BAR",
-      "wert": "Aufholjagd",
-      "grund": "Barcelona lag nach dem ersten Viertel 13:28 hinten. Danach gewann Barça jedes Viertel und siegte noch 93:85.",
-      "newsId": "2026-12-23-bayern-olympiakos"
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-12-21",
+      "titel": "Klay Thompson",
+      "team": "MIA",
+      "wert": "3.000 Dreier",
+      "grund": "Beim 128:122 der Heat gegen Chicago traf er seinen 3.000. Dreier in der NBA. Das haben vor ihm nur ganz wenige Spieler geschafft.",
+      "newsId": "2026-12-22-klay-3000-dreier"
     }
   ],
   "legacyGestellt": [
