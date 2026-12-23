@@ -2,6 +2,220 @@
   "hinweis": "Ältere Artikel, die aus data.json herausgefallen sind. Gleicher Aufbau wie data.json/news. Neueste zuerst; Artikel älter als 4 Wochen werden gelöscht.",
   "news": [
     {
+      "id": "2026-12-21-bbl-rostock-gewinnt-spitzenspiel",
+      "liga": "BBL",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-21",
+      "titel": "Rostock gewinnt das Spitzenspiel deutlich – Bonn rettet sich in die Verlängerung",
+      "teaser": "Die Rostock Seawolves führten in Trier zwischendurch mit 38 Punkten und sind jetzt Zweiter. Bayern gewann in Jena, Bonn brauchte gegen Frankfurt eine Extraschicht.",
+      "text": [
+        "Das Spitzenspiel des 12. Spieltags war schnell entschieden. Die Rostock Seawolves gewannen bei den Gladiators Trier mit 94:73. Zur Halbzeit stand es schon 60:30 für Rostock. Im zweiten Viertel trafen die Seewölfe gleich 7 Dreier, zwischendurch führten sie mit 38 Punkten.",
+        "Todd Withers war mit 18 Punkten bester Werfer. Er traf 6 von 9 Dreiern. Rostock hat jetzt 9 Siege und 3 Niederlagen und ist neuer Tabellenzweiter. Trier rutscht auf Platz 3.",
+        "Tabellenführer FC Bayern gewann beim Letzten Jena locker mit 97:65. Die Münchner spielten sich den Ball schön zu und kamen auf 26 Assists. Justinian Jessup machte 15 Punkte, 10 davon im letzten Viertel. Für Bayern war es der sechste Sieg in Folge, für Jena die achte Niederlage hintereinander.",
+        "Richtig spannend wurde es in Bonn. Die Telekom Baskets führten gegen Frankfurt schon mit 18 Punkten, doch die Skyliners kämpften sich zurück. 5,9 Sekunden vor Schluss lag Bonn mit zwei Punkten hinten. Dann traf Alijah Comithier zwei Freiwürfe zum 76:76. In der Verlängerung gewann Bonn mit 90:86. Comithier machte 26 Punkte, so viele wie noch nie in dieser Saison.",
+        "Ulm gewann in Braunschweig 80:64. Für Braunschweig war es schon die zehnte Niederlage in Folge."
+      ],
+      "fakten": [
+        "Trier – Rostock 73:94",
+        "Jena – FC Bayern 65:97",
+        "Bonn – Frankfurt 90:86 nach Verlängerung",
+        "Braunschweig – Ulm 64:80",
+        "Rostock ist neuer Tabellenzweiter"
+      ],
+      "quellen": [
+        "easycredit-bbl.de"
+      ],
+      "tags": [],
+      "teams": [
+        "ROS",
+        "TRI",
+        "FCB",
+        "JEN",
+        "BON",
+        "FRA",
+        "ULM",
+        "BRA"
+      ],
+      "spieler": []
+    },
+    {
+      "id": "2026-12-21-okc-sieg-in-atlanta",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "jubel",
+      "datum": "2026-12-21",
+      "titel": "Shai macht 34 Punkte – OKC gewinnt in Atlanta",
+      "teaser": "Die Oklahoma City Thunder haben in Atlanta mit 120:110 gewonnen. Neben Shai Gilgeous-Alexander glänzte Jared McCain, Isaiah Hartenstein holte 16 Rebounds.",
+      "text": [
+        "Nach der Niederlage in Charlotte hat Oklahoma City zurückgeschlagen. In Atlanta gewann OKC mit 120:110. Shai Gilgeous-Alexander war mit 34 Punkten wieder der beste Werfer. Allein im zweiten Viertel machte er 12 Punkte.",
+        "Der Start war super: OKC führte schnell mit 17:2. Atlanta kam aber zurück und glich im zweiten Viertel zweimal aus. Zur Halbzeit stand es 54:52 für OKC. Am Ende des dritten Viertels gelang der Thunder ein 21:9-Lauf. Danach gab OKC die Führung nicht mehr her.",
+        "Jared McCain machte 25 Punkte – so viele wie noch nie in dieser Saison. Er traf 5 von 8 Dreiern. Der deutsche Center Isaiah Hartenstein kam auf 10 Punkte und 16 Rebounds, also ein Double-Double. Für Atlanta war Onyeka Okongwu mit 28 Punkten bester Werfer.",
+        "Beiden Teams fehlten mehrere Spieler. Bei OKC fällt Ajay Mitchell länger verletzt aus. Die Thunder haben jetzt 15 Siege und 13 Niederlagen. In der Nacht auf Mittwoch kommen die Detroit Pistons nach Oklahoma City."
+      ],
+      "fakten": [
+        "Endstand: Hawks 110, Thunder 120",
+        "Shai Gilgeous-Alexander: 34 Punkte",
+        "Jared McCain: 25 Punkte, Saisonbestwert",
+        "Isaiah Hartenstein: 10 Punkte, 16 Rebounds",
+        "OKC startete mit einem 17:2-Lauf"
+      ],
+      "quellen": [
+        "AP",
+        "ESPN"
+      ],
+      "tags": [],
+      "teams": [
+        "OKC",
+        "ATL",
+        "DET"
+      ],
+      "spieler": [
+        "Shai Gilgeous-Alexander",
+        "Jared McCain",
+        "Isaiah Hartenstein",
+        "Onyeka Okongwu",
+        "Nickeil Alexander-Walker",
+        "Ajay Mitchell"
+      ]
+    },
+    {
+      "id": "2026-12-21-curry-31-warriors-bucks",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "wurf",
+      "datum": "2026-12-21",
+      "titel": "Curry trifft 6 Dreier – Warriors gewinnen in Milwaukee",
+      "teaser": "Stephen Curry machte 31 Punkte beim 116:101 der Golden State Warriors bei den Bucks. Ein großes drittes Viertel drehte das Spiel.",
+      "text": [
+        "Zum Abschluss ihrer langen Auswärtsreise haben die Golden State Warriors noch einmal gewonnen. In Milwaukee siegten sie 116:101. Stephen Curry war mit 31 Punkten der beste Werfer. Er traf 9 von 16 Würfen, davon 6 von 11 Dreiern.",
+        "In der ersten Halbzeit lief es für Golden State gar nicht gut. Von 27 Dreiern trafen die Warriors nur 5. Zur Pause lagen sie 47:53 hinten. Dann kam das dritte Viertel: Die Warriors gewannen es 36:22 und übernahmen die Führung.",
+        "Neben Curry spielte der junge Yaxel Lendeborg stark. Er machte 26 Punkte. Brandin Podziemski kam auf 15 Punkte, Charles Bassey holte 13 Punkte und 13 Rebounds. Bei Milwaukee machte Gary Trent Jr. 26 Punkte.",
+        "Von den fünf Spielen der Reise gewann Golden State zwei. Die Warriors haben jetzt 15 Siege und 13 Niederlagen. Am Dienstag (in der Nacht auf Mittwoch) kommen die Dallas Mavericks mit Cooper Flagg zu Besuch."
+      ],
+      "fakten": [
+        "Endstand: Bucks 101, Warriors 116",
+        "Stephen Curry: 31 Punkte, 6 von 11 Dreiern",
+        "Yaxel Lendeborg: 26 Punkte",
+        "Drittes Viertel: 36:22 für Golden State",
+        "Warriors-Bilanz: 15 Siege, 13 Niederlagen"
+      ],
+      "quellen": [
+        "AP",
+        "ESPN"
+      ],
+      "tags": [],
+      "teams": [
+        "GSW",
+        "MIL",
+        "DAL"
+      ],
+      "spieler": [
+        "Stephen Curry",
+        "Yaxel Lendeborg",
+        "Brandin Podziemski",
+        "Charles Bassey",
+        "Cooper Flagg",
+        "Gary Trent"
+      ]
+    },
+    {
+      "id": "2026-12-21-tatum-celtics-neun-siege",
+      "liga": "NBA",
+      "lang": "en",
+      "motiv": "jubel",
+      "datum": "2026-12-21",
+      "titel": "Tatum scores 14 late points – nine wins in a row for Boston",
+      "teaser": "Jayson Tatum scored 35 points against Detroit. The Boston Celtics won 118-115 and are first in the East.",
+      "text": [
+        "The Boston Celtics beat the Detroit Pistons 118-115. It was their ninth win in a row.",
+        "The game was very close. The lead changed 16 times. At the end, Jayson Tatum took over. He scored 14 of Boston's last 16 points. He finished with 35 points.",
+        "It was Tatum's fifth game in a row with 30 points or more. Paul George also scored 30 points. He made 11 of his first 13 shots!",
+        "Boston now has 21 wins and 8 losses. That is the best record in the East. Daniss Jenkins scored 23 points for Detroit."
+      ],
+      "fakten": [
+        "Final score: Celtics 118, Pistons 115",
+        "Jayson Tatum: 35 points",
+        "Paul George: 30 points",
+        "9 wins in a row for Boston",
+        "16 lead changes"
+      ],
+      "quellen": [
+        "AP",
+        "ESPN"
+      ],
+      "tags": [],
+      "teams": [
+        "BOS",
+        "DET"
+      ],
+      "spieler": [
+        "Jayson Tatum",
+        "Paul George",
+        "Derrick White",
+        "Daniss Jenkins",
+        "John Collins"
+      ],
+      "vokabeln": [
+        {
+          "en": "lead",
+          "de": "Führung"
+        },
+        {
+          "en": "close",
+          "de": "knapp, eng"
+        },
+        {
+          "en": "to take over",
+          "de": "das Spiel an sich reißen"
+        },
+        {
+          "en": "record",
+          "de": "Bilanz"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-nets-wagner-davis-20000",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "korb",
+      "datum": "2026-12-21",
+      "titel": "Nets gewinnen knapp – Anthony Davis knackt die 20.000",
+      "teaser": "Brooklyn schlug Washington mit 105:102. Trey Murphy III klaute am Ende den entscheidenden Ball. Bei den Wizards erreichte Anthony Davis eine große Marke.",
+      "text": [
+        "Die Brooklyn Nets haben ein enges Spiel gegen die Washington Wizards gewonnen: 105:102. Trey Murphy III war mit 22 Punkten bester Werfer. Er ist erst seit ein paar Spielen bei den Nets.",
+        "Die Entscheidung fiel kurz vor Schluss. Trae Young hatte für Washington auf 100:102 verkürzt. 18,6 Sekunden vor dem Ende fing Murphy einen Pass von Young ab. Danach traf Mikel Brown Jr. zwei Freiwürfe. Brown machte insgesamt 20 Punkte, Egor Demin traf 5 Dreier.",
+        "Der Deutsche Moritz Wagner spielte 13 Minuten. Er kam auf 5 Punkte, 6 Rebounds und 4 Assists.",
+        "Bei Washington gab es trotzdem etwas zu feiern: Anthony Davis hat in seiner NBA-Karriere jetzt mehr als 20.000 Punkte gemacht. Er kam auf 23 Punkte, davon allerdings nur 2 nach der Pause. In der Nacht auf Dienstag spielen die Nets gegen Portland."
+      ],
+      "fakten": [
+        "Endstand: Nets 105, Wizards 102",
+        "Trey Murphy III: 22 Punkte und der entscheidende Steal",
+        "Mikel Brown Jr.: 20 Punkte",
+        "Moritz Wagner: 5 Punkte, 6 Rebounds, 4 Assists",
+        "Anthony Davis: über 20.000 Karrierepunkte"
+      ],
+      "quellen": [
+        "AP",
+        "ESPN"
+      ],
+      "tags": [],
+      "teams": [
+        "BKN",
+        "WAS",
+        "POR"
+      ],
+      "spieler": [
+        "Trey Murphy III",
+        "Mikel Brown Jr.",
+        "Moritz Wagner",
+        "Anthony Davis",
+        "Trae Young",
+        "Egor Dëmin"
+      ]
+    },
+    {
       "id": "2026-12-21-weihnachtswoche-vorschau",
       "liga": "BCL",
       "lang": "de",
@@ -7023,326 +7237,6 @@
         "GER"
       ],
       "spieler": []
-    },
-    {
-      "id": "2026-11-24-lakers-revanche-jazz",
-      "liga": "NBA",
-      "lang": "en",
-      "motiv": "duell",
-      "datum": "2026-11-24",
-      "tags": [],
-      "titel": "Revenge! Luka and the Lakers beat the Jazz",
-      "teaser": "Last week Utah won in Los Angeles. This time the Lakers win 109:94. Luka Dončić scores 28 points.",
-      "text": [
-        "Five days ago the Utah Jazz surprised the Los Angeles Lakers. Utah won in Los Angeles. On Monday the two teams played again in the same arena.",
-        "Luka Dončić scored 14 points in the first quarter. Then he got his fourth foul and had to sit on the bench for a while. Utah came back and took the lead after halftime.",
-        "In the fourth quarter the Lakers woke up. They started with a 17:5 run and won 109:94. Dončić finished with 28 points and 8 assists. Jake LaRavia had 15 points and 10 rebounds.",
-        "For Utah, Kyle Filipowski scored 21 points and grabbed 12 rebounds. The Lakers have won 11 of their last 12 games. They are 15-3, just like the Spurs."
-      ],
-      "fakten": [
-        "Final score: Los Angeles Lakers – Utah Jazz 109:94",
-        "Luka Dončić: 28 points, 8 assists",
-        "Jake LaRavia: 15 points, 10 rebounds",
-        "Kyle Filipowski (Utah): 21 points, 12 rebounds",
-        "Lakers: 15 wins, 3 losses"
-      ],
-      "quellen": [
-        "ESPN",
-        "Associated Press"
-      ],
-      "teams": [
-        "LAL",
-        "UTA"
-      ],
-      "spieler": [
-        "Luka Dončić",
-        "Jake LaRavia",
-        "Matisse Thybulle",
-        "Kyle Filipowski",
-        "Ace Bailey",
-        "Darryn Peterson"
-      ],
-      "vokabeln": [
-        {
-          "en": "revenge",
-          "de": "Revanche"
-        },
-        {
-          "en": "foul",
-          "de": "Foul, Regelverstoß"
-        },
-        {
-          "en": "to take the lead",
-          "de": "in Führung gehen"
-        },
-        {
-          "en": "to wake up",
-          "de": "aufwachen"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-24-spurs-ohne-wemby-kings",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "jubel",
-      "datum": "2026-11-24",
-      "tags": [],
-      "titel": "Auch ohne Wembanyama: Die Spurs bleiben auswärts ungeschlagen",
-      "teaser": "San Antonio gewinnt 123:107 in Sacramento. Stephon Castle macht 28 Punkte und 11 Assists.",
-      "text": [
-        "Victor Wembanyama hatte am Samstag noch 50 Punkte gemacht. In Sacramento musste er wegen Rückenproblemen pausieren. Auch De’Aaron Fox und Dylan Harper fehlten. Trotzdem gewannen die San Antonio Spurs klar mit 123:107.",
-        "Am Anfang lagen die Kings sogar mit 12 Punkten vorne. Dann wurde Julian Champagnie heiß: Im zweiten Viertel machte er allein 17 Punkte und traf vier Dreier. Zur Pause führten die Spurs 60:51.",
-        "Im dritten Viertel zog San Antonio davon. Stephon Castle machte neun Punkte hintereinander. Am Ende hatte er 28 Punkte, 11 Assists und 8 Rebounds.",
-        "Auswärts haben die Spurs jetzt alle 8 Spiele gewonnen. Mit 15 Siegen und 3 Niederlagen stehen sie ganz oben im Westen. Bei den Kings traf Domantas Sabonis 8 von 9 Würfen und machte 20 Punkte."
-      ],
-      "fakten": [
-        "Endstand: Sacramento Kings – San Antonio Spurs 107:123",
-        "Stephon Castle: 28 Punkte, 11 Assists, 8 Rebounds",
-        "Julian Champagnie: 22 Punkte, 6 Dreier",
-        "Luke Kornet: 18 Punkte, 11 Rebounds",
-        "Spurs auswärts: 8 Siege, 0 Niederlagen"
-      ],
-      "quellen": [
-        "ESPN",
-        "Associated Press"
-      ],
-      "teams": [
-        "SAS",
-        "SAC"
-      ],
-      "spieler": [
-        "Stephon Castle",
-        "Julian Champagnie",
-        "Luke Kornet",
-        "Devin Vassell",
-        "Victor Wembanyama",
-        "Domantas Sabonis",
-        "Zach LaVine"
-      ]
-    },
-    {
-      "id": "2026-11-24-okc-verliert-in-indiana",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "duell",
-      "datum": "2026-11-24",
-      "tags": [],
-      "titel": "38 Punkte von Shai reichen nicht: OKC verliert in Indiana",
-      "teaser": "Shai Gilgeous-Alexander ist zurück und trifft viel. Doch die Pacers gewinnen 125:120. Isaiah Hartenstein macht 18 Punkte.",
-      "text": [
-        "Nach einem Spiel Pause war Shai Gilgeous-Alexander wieder dabei. Der Star der Oklahoma City Thunder machte in Indiana 38 Punkte und 7 Assists. Trotzdem verlor OKC mit 120:125.",
-        "Die Pacers lagen fast das ganze Spiel vorne. Im letzten Viertel kam OKC noch einmal heran. Isaiah Hartenstein traf unter dem Korb immer wieder. Sechs Minuten vor Schluss führte Indiana nur noch 106:105.",
-        "Doch die Pacers hatten eine Antwort. Andrew Nembhard traf wichtige Würfe. 45 Sekunden vor Schluss versenkte Pascal Siakam einen Dreier zum 123:119. Das war die Entscheidung.",
-        "Hartenstein kam auf 18 Punkte und 9 Rebounds. Kenrich Williams traf 4 Dreier und machte 20 Punkte. Bei OKC fehlten weiter mehrere Spieler verletzt, zum Beispiel Jalen Williams und Alex Caruso. Es war die zweite Niederlage in Folge. Im Westen stehen die Thunder mit 10 Siegen und 8 Niederlagen auf Platz 10."
-      ],
-      "fakten": [
-        "Endstand: Indiana Pacers – Oklahoma City Thunder 125:120",
-        "Shai Gilgeous-Alexander: 38 Punkte, 7 Assists",
-        "Isaiah Hartenstein: 18 Punkte, 9 Rebounds",
-        "Kenrich Williams: 20 Punkte, 4 Dreier",
-        "Pascal Siakam (Indiana): 20 Punkte, Dreier 45 Sekunden vor Schluss",
-        "Nächstes Spiel von OKC: gegen Minnesota, Nacht auf Donnerstag, 1:30 Uhr (NBA Cup)"
-      ],
-      "quellen": [
-        "ESPN",
-        "Associated Press"
-      ],
-      "teams": [
-        "OKC",
-        "IND"
-      ],
-      "spieler": [
-        "Shai Gilgeous-Alexander",
-        "Isaiah Hartenstein",
-        "Kenrich Williams",
-        "Pascal Siakam",
-        "Andrew Nembhard",
-        "Jalen Williams",
-        "Alex Caruso"
-      ]
-    },
-    {
-      "id": "2026-11-24-bucks-serie-vorbei",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "jubel",
-      "datum": "2026-11-24",
-      "tags": [],
-      "titel": "Endlich wieder ein Sieg! Die Bucks beenden ihre lange Serie",
-      "teaser": "13 Spiele hintereinander hatte Milwaukee verloren. In Toronto gewinnen die Bucks 116:111 – dank Tyler Herro und Myles Turner.",
-      "text": [
-        "Für die Milwaukee Bucks waren es schwere Wochen. Seit dem 26. Oktober hatten sie kein Spiel mehr gewonnen. 13 Niederlagen hintereinander – eine so lange Serie gab es bei den Bucks erst einmal.",
-        "Auch in Toronto lief es zuerst nicht gut. Zur Halbzeit lagen die Bucks mit 49:53 hinten. Tyler Herro hatte erst 3 Punkte. Zwei Tage vorher hatte er noch 50 Punkte gemacht.",
-        "Dann kam das dritte Viertel. Herro traf 6 von 7 Würfen und machte allein in diesem Viertel 15 Punkte. Nach drei Vierteln führte Milwaukee 85:80. Im letzten Viertel hielten die Bucks dagegen und gewannen 116:111.",
-        "Am Ende hatte Herro 32 Punkte und 8 Assists. Alle 8 Freiwürfe gingen rein. Center Myles Turner traf 5 von 6 Dreiern und machte 27 Punkte. Bei Toronto war Scottie Barnes mit 31 Punkten der beste Werfer."
-      ],
-      "fakten": [
-        "Endstand: Toronto Raptors – Milwaukee Bucks 111:116",
-        "Tyler Herro: 32 Punkte, 8 Assists, 8 von 8 Freiwürfen",
-        "Myles Turner: 27 Punkte, 11 Rebounds, 5 Dreier",
-        "13 Niederlagen in Folge – die zweitlängste Serie der Bucks-Geschichte",
-        "Scottie Barnes (Toronto): 31 Punkte, 8 Assists"
-      ],
-      "quellen": [
-        "ESPN",
-        "Associated Press"
-      ],
-      "teams": [
-        "MIL",
-        "TOR"
-      ],
-      "spieler": [
-        "Tyler Herro",
-        "Myles Turner",
-        "Scottie Barnes"
-      ]
-    },
-    {
-      "id": "2026-11-24-wagner-nets-hornets",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "korb",
-      "datum": "2026-11-24",
-      "tags": [],
-      "titel": "Schwere Nacht für die Nets und die Hornets",
-      "teaser": "Brooklyn verliert in Minnesota 116:142, Moritz Wagner trifft fast alles. Charlotte unterliegt Memphis – ohne Dennis Schröder.",
-      "text": [
-        "Für die Brooklyn Nets lief in Minnesota wenig zusammen. Die Timberwolves gewannen 142:116. So viele Punkte hatte Brooklyn in dieser Saison noch nie zugelassen.",
-        "Moritz Wagner kam von der Bank und war einer der Lichtblicke. In 14 Minuten traf er 4 von 5 Würfen, darunter 2 Dreier. Er machte 11 Punkte und holte 2 Steals. Für die Nets war es trotzdem die fünfte Niederlage in Folge.",
-        "Der Star des Abends war Jaden McDaniels. Er machte 34 Punkte – so viele wie noch nie in seiner Karriere. Dazu kamen 10 Rebounds und 6 Assists.",
-        "Auch Charlotte verlor zum fünften Mal hintereinander, 111:117 gegen Memphis. Dennis Schröder fehlte verletzt. Rookie Hannes Steinbach spielte 4 Minuten und machte 3 Punkte. Ein anderer Rookie glänzte: Christian Anderson traf 6 von 8 Dreiern und kam auf 25 Punkte. Bei Memphis traf Ty Jerome 7 Dreier."
-      ],
-      "fakten": [
-        "Endstand: Minnesota Timberwolves – Brooklyn Nets 142:116",
-        "Moritz Wagner: 11 Punkte, 4 von 5 Würfen, 2 Steals",
-        "Jaden McDaniels (Minnesota): 34 Punkte – Karrierebestwert",
-        "Endstand: Charlotte Hornets – Memphis Grizzlies 111:117",
-        "Hannes Steinbach: 3 Punkte in 4 Minuten",
-        "Christian Anderson (Charlotte): 25 Punkte, 6 Dreier"
-      ],
-      "quellen": [
-        "ESPN",
-        "Associated Press"
-      ],
-      "teams": [
-        "BKN",
-        "MIN",
-        "CHA",
-        "MEM"
-      ],
-      "spieler": [
-        "Moritz Wagner",
-        "Jaden McDaniels",
-        "Dennis Schröder",
-        "Hannes Steinbach",
-        "Christian Anderson",
-        "Ty Jerome"
-      ]
-    },
-    {
-      "id": "2026-11-24-avdija-blazers-sixers",
-      "liga": "NBA",
-      "lang": "en",
-      "motiv": "dreier",
-      "datum": "2026-11-24",
-      "tags": [],
-      "titel": "19 threes! Avdija and the Blazers beat the 76ers",
-      "teaser": "Portland wins 128:111 in Philadelphia. Deni Avdija scores 31 points. LeBron James has his best game for the Sixers.",
-      "text": [
-        "The Portland Trail Blazers played in Philadelphia. The 76ers are the best team in the East. But on Monday, Portland was much better.",
-        "Deni Avdija was on fire. He made his first four three-pointers. He finished with 31 points and 7 assists. Many fans in the arena sang his name.",
-        "Portland made 19 three-pointers in the game. Donovan Clingan grabbed 18 rebounds. Damian Lillard and Jrue Holiday scored 18 points each.",
-        "LeBron James scored 23 points. That is his most in one game for Philadelphia. But it did not help. It was only the fourth loss of the season for the Sixers."
-      ],
-      "fakten": [
-        "Final score: Philadelphia 76ers – Portland Trail Blazers 111:128",
-        "Deni Avdija: 31 points, 7 assists",
-        "Portland: 19 three-pointers",
-        "Donovan Clingan: 15 points, 18 rebounds",
-        "LeBron James: 23 points"
-      ],
-      "quellen": [
-        "ESPN",
-        "Associated Press"
-      ],
-      "teams": [
-        "POR",
-        "PHI"
-      ],
-      "spieler": [
-        "Deni Avdija",
-        "Donovan Clingan",
-        "Damian Lillard",
-        "Jrue Holiday",
-        "LeBron James"
-      ],
-      "vokabeln": [
-        {
-          "en": "on fire",
-          "de": "heiß gelaufen, trifft alles"
-        },
-        {
-          "en": "three-pointer",
-          "de": "Dreier"
-        },
-        {
-          "en": "to grab",
-          "de": "schnappen, holen"
-        },
-        {
-          "en": "loss",
-          "de": "Niederlage"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-24-suns-verlaengerung",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "dunk",
-      "datum": "2026-11-24",
-      "tags": [],
-      "titel": "Krimi in New Orleans: Phoenix gewinnt in der Verlängerung",
-      "teaser": "Die Suns gewinnen 123:119 nach Verlängerung. Außerdem: Chicagos Bank glänzt gegen Cleveland, und Kevin Durant führt Houston zum Sieg.",
-      "text": [
-        "In New Orleans ging es bis zum Schluss hin und her. 31 Sekunden vor dem Ende brachte Devin Booker Phoenix mit 109:107 in Führung. Doch Jeremiah Fears glich mit einem Korbleger aus. Dann klaute Herbert Jones den Ball – es ging in die Verlängerung.",
-        "Dort war Phoenix stärker. Collin Gillespie machte 5 seiner 18 Punkte in der Verlängerung, Miles Bridges traf einen wichtigen Dreier. Jalen Green war mit 25 Punkten bester Werfer der Suns. Es war ihr vierter Sieg in Folge. Bei New Orleans machten Jordan Poole 28 und Zion Williamson 25 Punkte.",
-        "Die Chicago Bulls schlugen Cleveland mit 122:108. Ihre Bankspieler machten zusammen 63 Punkte! Jordan Hawkins war mit 19 Punkten bester Werfer. Bei den Cavaliers kam Donovan Mitchell auf 28 Punkte.",
-        "In Houston traf Kevin Durant kurz vor Schluss zwei Dreier hintereinander. Er machte 32 Punkte, die Rockets gewannen 116:104 gegen die LA Clippers. Brandon Ingram spielte zum ersten Mal für die Clippers und kam auf 16 Punkte."
-      ],
-      "fakten": [
-        "Endstand: New Orleans Pelicans – Phoenix Suns 119:123 nach Verlängerung",
-        "Jalen Green (Phoenix): 25 Punkte",
-        "Collin Gillespie (Phoenix): 18 Punkte, 5 davon in der Verlängerung",
-        "Endstand: Chicago Bulls – Cleveland Cavaliers 122:108 (63 Punkte von der Bank)",
-        "Endstand: Houston Rockets – LA Clippers 116:104, Kevin Durant 32 Punkte"
-      ],
-      "quellen": [
-        "ESPN",
-        "Associated Press"
-      ],
-      "teams": [
-        "PHX",
-        "NOP",
-        "CHI",
-        "CLE",
-        "HOU",
-        "LAC"
-      ],
-      "spieler": [
-        "Devin Booker",
-        "Jeremiah Fears",
-        "Herbert Jones",
-        "Collin Gillespie",
-        "Miles Bridges",
-        "Jalen Green",
-        "Jordan Poole",
-        "Zion Williamson",
-        "Jordan Hawkins",
-        "Donovan Mitchell",
-        "Kevin Durant"
-      ]
     }
   ]
 }
