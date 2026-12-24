@@ -2,6 +2,106 @@
   "hinweis": "Ältere Artikel, die aus data.json herausgefallen sind. Gleicher Aufbau wie data.json/news. Neueste zuerst; Artikel älter als 4 Wochen werden gelöscht.",
   "news": [
     {
+      "id": "2026-12-23-quickley-40-wizards",
+      "liga": "NBA",
+      "lang": "en",
+      "motiv": "zahlen",
+      "datum": "2026-12-23",
+      "titel": "Quickley scores 40, but the Wizards win",
+      "teaser": "Immanuel Quickley scored 40 points for Toronto. It was not enough: Washington won 109:102.",
+      "text": [
+        "The Toronto Raptors played in Washington. Two of their best players were missing: Scottie Barnes and Kawhi Leonard did not play.",
+        "Immanuel Quickley played a great game. He scored 40 points. That ties his career high. He also made all 16 of his free throws!",
+        "But the Wizards were stronger at the end. Toronto was ahead 83:78 after three quarters. Then Washington had a 16:2 run in the fourth quarter and won 109:102.",
+        "AJ Dybantsa and Kyshawn George scored 23 points each for Washington. Anthony Davis had 15 points and 16 rebounds. Trae Young had 11 assists."
+      ],
+      "fakten": [
+        "Final score: Wizards 109, Raptors 102",
+        "Immanuel Quickley: 40 points, 16 of 16 free throws",
+        "AJ Dybantsa and Kyshawn George: 23 points each",
+        "Anthony Davis: 15 points, 16 rebounds"
+      ],
+      "vokabeln": [
+        {
+          "en": "missing",
+          "de": "fehlend, nicht dabei"
+        },
+        {
+          "en": "career high",
+          "de": "persönlicher Bestwert"
+        },
+        {
+          "en": "free throw",
+          "de": "Freiwurf"
+        },
+        {
+          "en": "stronger",
+          "de": "stärker"
+        }
+      ],
+      "quellen": [
+        "AP",
+        "ESPN"
+      ],
+      "tags": [],
+      "teams": [
+        "TOR",
+        "WAS"
+      ],
+      "spieler": [
+        "Immanuel Quickley",
+        "Scottie Barnes",
+        "Kawhi Leonard",
+        "AJ Dybantsa",
+        "Kyshawn George",
+        "Anthony Davis",
+        "Trae Young",
+        "Collin Murray-Boyles"
+      ]
+    },
+    {
+      "id": "2026-12-23-mavericks-warriors-flagg",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-23",
+      "titel": "Flagg zu stark: Mavericks gewinnen bei den Warriors ohne Curry",
+      "teaser": "Golden State musste auf Stephen Curry, Draymond Green und Al Horford verzichten. Cooper Flagg führte Dallas zum 128:118-Sieg.",
+      "text": [
+        "Eigentlich hatten sich viele auf das Duell Stephen Curry gegen Cooper Flagg gefreut. Doch Curry fehlte – genau wie Draymond Green und Al Horford. Golden State schonte die drei erfahrenen Spieler, weil die Warriors schon am nächsten Abend wieder spielen.",
+        "Cooper Flagg hatte einen Tag vorher seinen 20. Geburtstag gefeiert. Gegen Golden State machte er 29 Punkte, 7 Rebounds und 7 Assists. Schon zur Pause führte Dallas 66:58, nach drei Vierteln stand es sogar 103:90.",
+        "Für die Warriors kämpfte Brandin Podziemski. Er traf 7 von 9 Dreiern, machte 29 Punkte und verteilte 11 Assists – so viele wie noch nie in dieser Saison. Charles Bassey holte 13 Punkte und 13 Rebounds, ein Double-Double.",
+        "Bei Dallas punkteten neben Flagg auch Max Christie (22 Punkte, 6 Dreier) von der Bank und Zaccharie Risacher (20). Für die Mavericks war es der fünfte Sieg aus den letzten sechs Spielen.",
+        "Und Curry? Ihm fehlen nur noch 10 Punkte bis zur Marke von 27.000 Karrierepunkten. Das haben in der NBA-Geschichte erst 14 Spieler geschafft. Schon in der nächsten Nacht spielt Golden State bei den Los Angeles Clippers."
+      ],
+      "fakten": [
+        "Endstand: Warriors 118, Mavericks 128",
+        "Cooper Flagg (DAL): 29 Punkte, 7 Rebounds, 7 Assists",
+        "Brandin Podziemski (GSW): 29 Punkte, 11 Assists, 7 von 9 Dreiern",
+        "Max Christie (DAL): 22 Punkte von der Bank",
+        "Stephen Curry fehlen noch 10 Punkte bis 27.000"
+      ],
+      "quellen": [
+        "AP",
+        "ESPN"
+      ],
+      "tags": [],
+      "teams": [
+        "GSW",
+        "DAL"
+      ],
+      "spieler": [
+        "Cooper Flagg",
+        "Stephen Curry",
+        "Draymond Green",
+        "Al Horford",
+        "Brandin Podziemski",
+        "Charles Bassey",
+        "Max Christie",
+        "Zaccharie Risacher"
+      ]
+    },
+    {
       "id": "2026-12-23-bamberg-peristeri-bcl",
       "liga": "BCL",
       "lang": "de",

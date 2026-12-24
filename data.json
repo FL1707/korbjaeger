@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-12-24T06:30:00+01:00",
-  "ausgabe": "Morgenausgabe",
-  "gruss": "Guten Morgen und frohe Weihnachten! In der Nacht gewann Charlotte 129:114 in Orlando – Dennis Schröder machte 19 Punkte, Brandon Miller sogar 35. OKC siegte in New Orleans, Isaiah Hartenstein schaffte ein Double-Double. Jayson Tatum rettete Boston 2,8 Sekunden vor Schluss in die Verlängerung. In der Champions League stehen ALBA, Bonn und Vechta im Play-In. Morgen gibt es fünf NBA-Weihnachtsspiele. Das neue Quiz wartet schon!",
+  "aktualisiert": "2026-12-24T16:05:00+01:00",
+  "ausgabe": "Nachmittagsausgabe",
+  "gruss": "Frohe Weihnachten! Die drei späten Spiele der Nacht sind jetzt drin: Stephen Curry knackte bei den Clippers die Marke von 27.000 Karrierepunkten – das Spiel verlor Golden State aber 109:114. Cooper Flagg schaffte 39 Punkte und 15 Assists für Dallas, und Jamal Murray traf 8 Dreier beim 132:110 der Nuggets bei den Lakers. Morgen gibt es fünf NBA-Weihnachtsspiele, ab dem 26.12. ist auch die BBL wieder dran.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
   "quizId": "2026-12-24",
   "zahlDesTages": {
-    "zahl": "2,8",
-    "text": "So viele Sekunden waren noch auf der Uhr, als Jayson Tatum Boston gegen Portland in die Verlängerung rettete."
+    "zahl": "27.000",
+    "text": "So viele Punkte hat Stephen Curry jetzt in seiner NBA-Karriere. Das haben erst 15 Spieler geschafft."
   },
   "spielerDerWoche": {
     "name": "Cooper Flagg",
@@ -502,6 +502,103 @@
       ]
     },
     {
+      "id": "2026-12-24-curry-27000-clippers",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "wurf",
+      "datum": "2026-12-24",
+      "titel": "Curry knackt 27.000 Punkte – doch die Clippers gewinnen",
+      "teaser": "Stephen Curry ist erst der 15. Spieler der NBA-Geschichte mit 27.000 Punkten. Das Spiel verlor Golden State aber 109:114 bei den Clippers.",
+      "text": [
+        "Einen Abend vorher hatte Stephen Curry noch gefehlt. Gegen die Los Angeles Clippers war er wieder dabei. Ihm fehlten nur noch 10 Punkte bis zu einer ganz besonderen Marke.",
+        "Kurz vor der Halbzeit war es so weit: Mit einem Freiwurf kam Curry auf 27.000 Punkte in seiner Karriere. Das haben in der langen Geschichte der NBA erst 15 Spieler geschafft.",
+        "Am Ende hatte Curry 32 Punkte und 10 Rebounds. Alle 11 Freiwürfe trafen. Von der Dreierlinie lief es aber nicht so gut: Nur 5 von 17 Versuchen gingen rein. Brandin Podziemski machte 24 Punkte.",
+        "Die Clippers lagen nach jedem Viertel vorne. Golden State holte im letzten Viertel noch 37 Punkte, doch es reichte nicht. Die Clippers gewannen 114:109. Für sie war es erst der sechste Sieg der Saison. Aaron Gordon machte in seinem zweiten Spiel für Los Angeles 19 Punkte.",
+        "Die Warriors haben jetzt 15 Siege und 15 Niederlagen. Am Weihnachtstag spielen sie zu Hause gegen Denver mit Nikola Jokić."
+      ],
+      "fakten": [
+        "Endstand: Clippers 114, Warriors 109",
+        "Stephen Curry: 32 Punkte, 10 Rebounds, 11 von 11 Freiwürfen",
+        "Curry ist der 15. Spieler mit 27.000 NBA-Punkten",
+        "Brandin Podziemski: 24 Punkte",
+        "Aaron Gordon (Clippers): 19 Punkte"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "tags": [],
+      "teams": [
+        "GSW",
+        "LAC",
+        "DEN"
+      ],
+      "spieler": [
+        "Stephen Curry",
+        "Brandin Podziemski",
+        "Aaron Gordon",
+        "Max Strus",
+        "Brook Lopez",
+        "Nikola Jokić"
+      ]
+    },
+    {
+      "id": "2026-12-24-flagg-15-assists-kings",
+      "liga": "NBA",
+      "lang": "en",
+      "motiv": "duell",
+      "datum": "2026-12-24",
+      "titel": "Cooper Flagg: 39 points and 15 assists",
+      "teaser": "Cooper Flagg scored 39 points and had 15 assists. Dallas won 117:111 in Sacramento.",
+      "text": [
+        "The Dallas Mavericks played in Sacramento against the Kings. Dallas started very well and led 11:2.",
+        "But the Kings came back. In the third quarter, the lead changed 12 times! The game was very close.",
+        "Cooper Flagg was the star. He scored 39 points and had 15 assists. That is his new career high in assists. He also had 7 rebounds.",
+        "Caleb Martin scored 26 points. He made a big three-pointer with 56 seconds left. Dallas won 117:111. For the Kings, Darius Acuff Jr. had 28 points and 11 assists."
+      ],
+      "fakten": [
+        "Final score: Kings 111, Mavericks 117",
+        "Cooper Flagg: 39 points, 15 assists, 7 rebounds",
+        "15 assists = Flagg's new career high",
+        "Caleb Martin: 26 points",
+        "Darius Acuff Jr.: 28 points, 11 assists"
+      ],
+      "vokabeln": [
+        {
+          "en": "career high",
+          "de": "persönlicher Bestwert"
+        },
+        {
+          "en": "lead",
+          "de": "Führung"
+        },
+        {
+          "en": "close",
+          "de": "knapp, eng"
+        },
+        {
+          "en": "to come back",
+          "de": "zurückkommen, aufholen"
+        }
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "tags": [],
+      "teams": [
+        "DAL",
+        "SAC"
+      ],
+      "spieler": [
+        "Cooper Flagg",
+        "Caleb Martin",
+        "Darius Acuff Jr.",
+        "Zach LaVine",
+        "Zaccharie Risacher"
+      ]
+    },
+    {
       "id": "2026-12-24-spurs-nets-aufholjagd",
       "liga": "NBA",
       "lang": "de",
@@ -905,106 +1002,6 @@
         "Jalen Williams",
         "Ajay Mitchell"
       ]
-    },
-    {
-      "id": "2026-12-23-quickley-40-wizards",
-      "liga": "NBA",
-      "lang": "en",
-      "motiv": "zahlen",
-      "datum": "2026-12-23",
-      "titel": "Quickley scores 40, but the Wizards win",
-      "teaser": "Immanuel Quickley scored 40 points for Toronto. It was not enough: Washington won 109:102.",
-      "text": [
-        "The Toronto Raptors played in Washington. Two of their best players were missing: Scottie Barnes and Kawhi Leonard did not play.",
-        "Immanuel Quickley played a great game. He scored 40 points. That ties his career high. He also made all 16 of his free throws!",
-        "But the Wizards were stronger at the end. Toronto was ahead 83:78 after three quarters. Then Washington had a 16:2 run in the fourth quarter and won 109:102.",
-        "AJ Dybantsa and Kyshawn George scored 23 points each for Washington. Anthony Davis had 15 points and 16 rebounds. Trae Young had 11 assists."
-      ],
-      "fakten": [
-        "Final score: Wizards 109, Raptors 102",
-        "Immanuel Quickley: 40 points, 16 of 16 free throws",
-        "AJ Dybantsa and Kyshawn George: 23 points each",
-        "Anthony Davis: 15 points, 16 rebounds"
-      ],
-      "vokabeln": [
-        {
-          "en": "missing",
-          "de": "fehlend, nicht dabei"
-        },
-        {
-          "en": "career high",
-          "de": "persönlicher Bestwert"
-        },
-        {
-          "en": "free throw",
-          "de": "Freiwurf"
-        },
-        {
-          "en": "stronger",
-          "de": "stärker"
-        }
-      ],
-      "quellen": [
-        "AP",
-        "ESPN"
-      ],
-      "tags": [],
-      "teams": [
-        "TOR",
-        "WAS"
-      ],
-      "spieler": [
-        "Immanuel Quickley",
-        "Scottie Barnes",
-        "Kawhi Leonard",
-        "AJ Dybantsa",
-        "Kyshawn George",
-        "Anthony Davis",
-        "Trae Young",
-        "Collin Murray-Boyles"
-      ]
-    },
-    {
-      "id": "2026-12-23-mavericks-warriors-flagg",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "duell",
-      "datum": "2026-12-23",
-      "titel": "Flagg zu stark: Mavericks gewinnen bei den Warriors ohne Curry",
-      "teaser": "Golden State musste auf Stephen Curry, Draymond Green und Al Horford verzichten. Cooper Flagg führte Dallas zum 128:118-Sieg.",
-      "text": [
-        "Eigentlich hatten sich viele auf das Duell Stephen Curry gegen Cooper Flagg gefreut. Doch Curry fehlte – genau wie Draymond Green und Al Horford. Golden State schonte die drei erfahrenen Spieler, weil die Warriors schon am nächsten Abend wieder spielen.",
-        "Cooper Flagg hatte einen Tag vorher seinen 20. Geburtstag gefeiert. Gegen Golden State machte er 29 Punkte, 7 Rebounds und 7 Assists. Schon zur Pause führte Dallas 66:58, nach drei Vierteln stand es sogar 103:90.",
-        "Für die Warriors kämpfte Brandin Podziemski. Er traf 7 von 9 Dreiern, machte 29 Punkte und verteilte 11 Assists – so viele wie noch nie in dieser Saison. Charles Bassey holte 13 Punkte und 13 Rebounds, ein Double-Double.",
-        "Bei Dallas punkteten neben Flagg auch Max Christie (22 Punkte, 6 Dreier) von der Bank und Zaccharie Risacher (20). Für die Mavericks war es der fünfte Sieg aus den letzten sechs Spielen.",
-        "Und Curry? Ihm fehlen nur noch 10 Punkte bis zur Marke von 27.000 Karrierepunkten. Das haben in der NBA-Geschichte erst 14 Spieler geschafft. Schon in der nächsten Nacht spielt Golden State bei den Los Angeles Clippers."
-      ],
-      "fakten": [
-        "Endstand: Warriors 118, Mavericks 128",
-        "Cooper Flagg (DAL): 29 Punkte, 7 Rebounds, 7 Assists",
-        "Brandin Podziemski (GSW): 29 Punkte, 11 Assists, 7 von 9 Dreiern",
-        "Max Christie (DAL): 22 Punkte von der Bank",
-        "Stephen Curry fehlen noch 10 Punkte bis 27.000"
-      ],
-      "quellen": [
-        "AP",
-        "ESPN"
-      ],
-      "tags": [],
-      "teams": [
-        "GSW",
-        "DAL"
-      ],
-      "spieler": [
-        "Cooper Flagg",
-        "Stephen Curry",
-        "Draymond Green",
-        "Al Horford",
-        "Brandin Podziemski",
-        "Charles Bassey",
-        "Max Christie",
-        "Zaccharie Risacher"
-      ]
     }
   ],
   "ergebnisse": [
@@ -1257,6 +1254,71 @@
         ]
       },
       "newsId": "2026-12-24-nba-bulls-143-jazz"
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-12-23",
+      "runde": "Regular Season",
+      "heim": "LAL",
+      "gast": "DEN",
+      "heimPkt": 110,
+      "gastPkt": 132,
+      "bericht": {
+        "text": [
+          "Denver war von Beginn an hellwach und führte zur Halbzeit 71:58. Im dritten Viertel machten die Nuggets 36 Punkte und zogen weit davon. Am Ende gewann Denver deutlich mit 132:110.",
+          "Jamal Murray war kaum zu stoppen: Er traf 12 von 16 Würfen, darunter 8 Dreier. Nikola Jokić verteilte 10 Assists."
+        ],
+        "highlights": [
+          "Jamal Murray (DEN): 39 Punkte, 8 Dreier",
+          "Nikola Jokić (DEN): 14 Punkte, 10 Assists",
+          "Luka Dončić (LAL): 24 Punkte, 8 Assists",
+          "Austin Reaves (LAL): 18 Punkte"
+        ]
+      }
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-12-23",
+      "runde": "Regular Season",
+      "heim": "SAC",
+      "gast": "DAL",
+      "heimPkt": 111,
+      "gastPkt": 117,
+      "bericht": {
+        "text": [
+          "Dallas startete mit 11:2, doch Sacramento kämpfte sich zurück. Im dritten Viertel wechselte die Führung zwölfmal.",
+          "Kurz vor Schluss traf Caleb Martin 56 Sekunden vor dem Ende einen wichtigen Dreier. Dallas gewann 117:111. Cooper Flagg verteilte 15 Assists – so viele wie noch nie in seiner Karriere."
+        ],
+        "highlights": [
+          "Cooper Flagg (DAL): 39 Punkte, 15 Assists, 7 Rebounds",
+          "Caleb Martin (DAL): 26 Punkte",
+          "Darius Acuff Jr. (SAC): 28 Punkte, 11 Assists",
+          "Zach LaVine (SAC): 25 Punkte"
+        ]
+      },
+      "newsId": "2026-12-24-flagg-15-assists-kings"
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-12-23",
+      "runde": "Regular Season",
+      "heim": "LAC",
+      "gast": "GSW",
+      "heimPkt": 114,
+      "gastPkt": 109,
+      "bericht": {
+        "text": [
+          "Die Clippers führten nach drei Vierteln 89:72. Golden State holte im Schlussviertel mit 37 Punkten noch auf, aber die Clippers gewannen 114:109.",
+          "Stephen Curry schaffte kurz vor der Halbzeit seinen 27.000. Karrierepunkt. Er ist erst der 15. Spieler der NBA-Geschichte, der das geschafft hat."
+        ],
+        "highlights": [
+          "Stephen Curry (GSW): 32 Punkte, 10 Rebounds, 11 von 11 Freiwürfen",
+          "Brandin Podziemski (GSW): 24 Punkte",
+          "Aaron Gordon (LAC): 19 Punkte",
+          "Max Strus und Brook Lopez (LAC): je 18 Punkte"
+        ]
+      },
+      "newsId": "2026-12-24-curry-27000-clippers"
     },
     {
       "liga": "EL",
@@ -2018,25 +2080,6 @@
   "spielplan": [
     {
       "liga": "NBA",
-      "zeit": "2026-12-24T04:00:00+01:00",
-      "heim": "LAL",
-      "gast": "DEN",
-      "tv": "PRIME"
-    },
-    {
-      "liga": "NBA",
-      "zeit": "2026-12-24T04:00:00+01:00",
-      "heim": "SAC",
-      "gast": "DAL"
-    },
-    {
-      "liga": "NBA",
-      "zeit": "2026-12-24T04:30:00+01:00",
-      "heim": "LAC",
-      "gast": "GSW"
-    },
-    {
-      "liga": "NBA",
       "zeit": "2026-12-25T18:00:00+01:00",
       "heim": "NYK",
       "gast": "SAS",
@@ -2575,7 +2618,7 @@
   "tabellen": {
     "nbaWest": {
       "name": "NBA West",
-      "stand": "Stand: 24.12., 6 Uhr · nach den Spielen vom 23.12. (US-Zeit), ohne die drei späten Spiele (Lakers–Nuggets, Kings–Mavericks, Clippers–Warriors liefen noch)",
+      "stand": "Stand: 24.12., 16 Uhr · nach allen Spielen vom 23.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2600,7 +2643,7 @@
         {
           "team": "LAL",
           "s": 23,
-          "n": 6
+          "n": 7
         },
         {
           "team": "HOU",
@@ -2619,18 +2662,18 @@
         },
         {
           "team": "DAL",
-          "s": 17,
+          "s": 18,
           "n": 11
+        },
+        {
+          "team": "DEN",
+          "s": 16,
+          "n": 12
         },
         {
           "team": "POR",
           "s": 17,
           "n": 13
-        },
-        {
-          "team": "DEN",
-          "s": 15,
-          "n": 12
         },
         {
           "team": "OKC",
@@ -2640,7 +2683,7 @@
         {
           "team": "GSW",
           "s": 15,
-          "n": 14
+          "n": 15
         },
         {
           "team": "PHX",
@@ -2659,19 +2702,19 @@
         },
         {
           "team": "LAC",
-          "s": 5,
+          "s": 6,
           "n": 23
         },
         {
           "team": "SAC",
           "s": 4,
-          "n": 24
+          "n": 25
         }
       ]
     },
     "nbaOst": {
       "name": "NBA Ost",
-      "stand": "Stand: 24.12., 6 Uhr · nach den Spielen vom 23.12. (US-Zeit), ohne die drei späten Spiele (Lakers–Nuggets, Kings–Mavericks, Clippers–Warriors liefen noch)",
+      "stand": "Stand: 24.12., 16 Uhr · nach allen Spielen vom 23.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -3278,8 +3321,8 @@
       "position": "Guard",
       "favorit": true,
       "stats": {
-        "spiele": 28,
-        "pkt": 30.9,
+        "spiele": 29,
+        "pkt": 30.5,
         "reb": 4.1,
         "ast": 5.1
       },
@@ -3292,12 +3335,12 @@
       "position": "Guard",
       "favorit": true,
       "stats": {
-        "spiele": 16,
-        "pkt": 28.9,
-        "reb": 3.6,
+        "spiele": 17,
+        "pkt": 29.1,
+        "reb": 3.9,
         "ast": 4.1
       },
-      "notiz": "Fehlte bei der 118:128-Niederlage gegen Dallas. Ihm fehlen noch 10 Punkte bis 27.000 Karrierepunkte."
+      "notiz": "32 Punkte und 10 Rebounds bei den Clippers – und sein 27.000. Karrierepunkt."
     },
     {
       "name": "Franz Wagner",
@@ -3321,9 +3364,9 @@
       "deutsch": true,
       "favorit": true,
       "stats": {
-        "spiele": 20,
-        "pkt": 8.9,
-        "reb": 3.3,
+        "spiele": 21,
+        "pkt": 8.6,
+        "reb": 3.2,
         "ast": 1.6
       },
       "notiz": "4 Punkte bei der 90:94-Niederlage gegen San Antonio."
@@ -3335,8 +3378,8 @@
       "deutsch": true,
       "favorit": true,
       "stats": {
-        "spiele": 17,
-        "pkt": 7.9,
+        "spiele": 18,
+        "pkt": 8.5,
         "reb": 2.7,
         "ast": 4.0
       },
@@ -3349,10 +3392,10 @@
       "position": "Center",
       "deutsch": true,
       "stats": {
-        "spiele": 27,
-        "pkt": 8.4,
+        "spiele": 28,
+        "pkt": 8.6,
         "reb": 11.1,
-        "ast": 3.5
+        "ast": 3.6
       },
       "notiz": "13 Punkte und 11 Rebounds beim 108:98 in New Orleans."
     },
@@ -3363,8 +3406,8 @@
       "position": "Forward",
       "deutsch": true,
       "stats": {
-        "spiele": 26,
-        "pkt": 14.1,
+        "spiele": 27,
+        "pkt": 14.0,
         "reb": 3.7,
         "ast": 1.6
       },
@@ -3376,10 +3419,10 @@
       "position": "Forward",
       "deutsch": true,
       "stats": {
-        "spiele": 8,
-        "pkt": 3.8,
-        "reb": 4.4,
-        "ast": 0.6
+        "spiele": 9,
+        "pkt": 4.0,
+        "reb": 4.3,
+        "ast": 0.7
       },
       "notiz": "6 Punkte und 4 Rebounds beim 129:114 in Orlando, beide Würfe getroffen."
     },
@@ -3402,10 +3445,10 @@
       "nummer": "11",
       "position": "Guard",
       "stats": {
-        "spiele": 28,
-        "pkt": 25.4,
-        "reb": 2.9,
-        "ast": 6.0
+        "spiele": 29,
+        "pkt": 25.5,
+        "reb": 2.8,
+        "ast": 6.1
       },
       "notiz": "29 Punkte bei der 114:127-Niederlage gegen Utah."
     },
@@ -3415,12 +3458,12 @@
       "nummer": "77",
       "position": "Guard",
       "stats": {
-        "spiele": 24,
-        "pkt": 36.5,
-        "reb": 6.7,
+        "spiele": 25,
+        "pkt": 36.0,
+        "reb": 6.5,
         "ast": 7.8
       },
-      "notiz": "Fehlte beim 114:106-Sieg der Lakers in Denver. Austin Reaves machte 27 Punkte."
+      "notiz": "24 Punkte bei der 110:132-Niederlage gegen Denver."
     },
     {
       "name": "Anthony Edwards",
@@ -3441,12 +3484,12 @@
       "nummer": "15",
       "position": "Center",
       "stats": {
-        "spiele": 27,
-        "pkt": 23.6,
-        "reb": 10.1,
+        "spiele": 28,
+        "pkt": 23.3,
+        "reb": 10.0,
         "ast": 8.9
       },
-      "notiz": "18 Punkte und 7 Assists bei der 106:114-Niederlage gegen die Lakers."
+      "notiz": "14 Punkte und 10 Assists beim 132:110-Sieg bei den Lakers."
     },
     {
       "name": "Victor Wembanyama",
@@ -3454,10 +3497,10 @@
       "nummer": "1",
       "position": "Center",
       "stats": {
-        "spiele": 28,
-        "pkt": 31.9,
-        "reb": 12.5,
-        "ast": 3.1
+        "spiele": 29,
+        "pkt": 31.6,
+        "reb": 12.7,
+        "ast": 3.0
       },
       "notiz": "25 Punkte und 16 Rebounds beim 94:90 in Brooklyn."
     },
@@ -4833,11 +4876,30 @@
       "art": "spieler",
       "liga": "NBA",
       "datum": "2026-12-23",
-      "titel": "Brandon Miller",
-      "team": "CHA",
-      "wert": "35 Punkte",
-      "grund": "Er traf 13 von 21 Würfen und war der beste Werfer beim 129:114-Sieg der Hornets in Orlando.",
-      "newsId": "2026-12-24-hornets-miller-magic"
+      "titel": "Stephen Curry",
+      "team": "GSW",
+      "wert": "27.000 Punkte",
+      "grund": "Mit einem Freiwurf kurz vor der Halbzeit erreichte er 27.000 Karrierepunkte. Das haben in der NBA erst 15 Spieler geschafft.",
+      "newsId": "2026-12-24-curry-27000-clippers"
+    },
+    {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-12-23",
+      "titel": "Cooper Flagg",
+      "team": "DAL",
+      "wert": "15 Assists",
+      "grund": "So viele Vorlagen hatte der 20-Jährige noch nie. Dazu machte er 39 Punkte beim 117:111 in Sacramento.",
+      "newsId": "2026-12-24-flagg-15-assists-kings"
+    },
+    {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-12-23",
+      "titel": "Jamal Murray",
+      "team": "DEN",
+      "wert": "8 Dreier",
+      "grund": "Er traf 12 von 16 Würfen und 8 von 12 Dreiern. Mit 39 Punkten führte er Denver zum 132:110 bei den Lakers."
     },
     {
       "art": "spiel",
@@ -4848,26 +4910,6 @@
       "wert": "Verlängerung",
       "grund": "Jayson Tatum glich 2,8 Sekunden vor Schluss zum 90:90 aus. In der Verlängerung gewann Boston 107:104.",
       "newsId": "2026-12-24-tatum-overtime-celtics"
-    },
-    {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-12-23",
-      "titel": "Keyonte George",
-      "team": "UTA",
-      "wert": "17 Assists",
-      "grund": "So viele Vorlagen schafft man ganz selten in einem Spiel. Utah gewann damit 127:114 bei den New York Knicks.",
-      "newsId": "2026-12-24-nba-bulls-143-jazz"
-    },
-    {
-      "art": "spiel",
-      "liga": "NBA",
-      "datum": "2026-12-23",
-      "heim": "MIA",
-      "gast": "CHI",
-      "wert": "143 Punkte",
-      "grund": "Chicago machte in Miami 143 Punkte, allein 44 davon im letzten Viertel. Buddy Hield traf 7 Dreier in nur 20 Minuten.",
-      "newsId": "2026-12-24-nba-bulls-143-jazz"
     },
     {
       "art": "spiel",
