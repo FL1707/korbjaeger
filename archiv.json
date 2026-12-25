@@ -2,6 +2,54 @@
   "hinweis": "Ältere Artikel, die aus data.json herausgefallen sind. Gleicher Aufbau wie data.json/news. Neueste zuerst; Artikel älter als 4 Wochen werden gelöscht.",
   "news": [
     {
+      "id": "2026-12-23-pistons-okc-hartenstein",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "dreier",
+      "datum": "2026-12-23",
+      "titel": "20 Dreier! Pistons schlagen OKC – Hartenstein mit Double-Double",
+      "teaser": "Oklahoma City hat zu Hause 117:127 gegen die Detroit Pistons verloren. Isaiah Hartenstein machte 19 Punkte und holte 12 Rebounds.",
+      "text": [
+        "Beiden Teams fehlten wichtige Spieler. Bei Detroit fielen Cade Cunningham und Jalen Duren aus, bei OKC unter anderem Chet Holmgren, Jalen Williams und Ajay Mitchell.",
+        "Die Pistons trafen von draußen fast jeden zweiten Wurf: 20 von 42 Dreiern gingen rein. Duncan Robinson war mit 22 Punkten bester Werfer, Daniss Jenkins machte 21. John Collins traf im dritten Viertel drei Dreier hintereinander. Danach führte Detroit 98:82.",
+        "OKC gab nicht auf. Im Schlussviertel kam das Team durch einen Dreier von Nikola Topić aus der Ecke bis auf 106:108 heran. Doch dann zog Detroit wieder davon.",
+        "Shai Gilgeous-Alexander machte 31 Punkte und traf alle 10 Freiwürfe. Isaiah Hartenstein kam auf 19 Punkte und 12 Rebounds, er traf 8 von 10 Würfen. Aday Mara machte 16 Punkte.",
+        "Ein besonderer Abend war es für Isaiah Joe. Er hatte 2025 mit OKC den Titel gewonnen und spielt jetzt für Detroit. Die Fans in Oklahoma City feierten ihn mit einem Video und viel Applaus. Joe machte 14 Punkte. OKC steht mit 15 Siegen und 14 Niederlagen im Westen auf Platz 10. Schon in der Nacht zu Donnerstag spielt OKC in New Orleans."
+      ],
+      "fakten": [
+        "Endstand: Thunder 117, Pistons 127",
+        "Pistons: 20 von 42 Dreiern",
+        "Shai Gilgeous-Alexander: 31 Punkte, 10 von 10 Freiwürfen",
+        "Isaiah Hartenstein: 19 Punkte, 12 Rebounds",
+        "Duncan Robinson (Detroit): 22 Punkte"
+      ],
+      "quellen": [
+        "AP",
+        "ESPN"
+      ],
+      "tags": [],
+      "teams": [
+        "OKC",
+        "DET",
+        "NOP"
+      ],
+      "spieler": [
+        "Isaiah Hartenstein",
+        "Shai Gilgeous-Alexander",
+        "Aday Mara",
+        "Nikola Topić",
+        "Duncan Robinson",
+        "Daniss Jenkins",
+        "John Collins",
+        "Isaiah Joe",
+        "Cade Cunningham",
+        "Jalen Duren",
+        "Chet Holmgren",
+        "Jalen Williams",
+        "Ajay Mitchell"
+      ]
+    },
+    {
       "id": "2026-12-23-quickley-40-wizards",
       "liga": "NBA",
       "lang": "en",
@@ -7080,412 +7128,6 @@
         "Moritz Wagner",
         "Deni Avdija"
       ]
-    },
-    {
-      "id": "2026-11-26-avdija-stoppt-wembanyama",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "wurf",
-      "datum": "2026-11-26",
-      "tags": [],
-      "titel": "44 Punkte reichen nicht: Portland stoppt Wembanyama",
-      "teaser": "Victor Wembanyama machte 44 Punkte und 16 Rebounds. Doch Deni Avdija traf kurz vor Schluss einen Dreier über das Brett – Portland gewann 116:111.",
-      "text": [
-        "Victor Wembanyama war in Portland kaum zu stoppen. Der Center der San Antonio Spurs machte 44 Punkte und holte 16 Rebounds. Er traf 17 von 30 Würfen.",
-        "Trotzdem jubelten am Ende die Portland Trail Blazers. Zwei Minuten vor Schluss glich Wembanyama mit einem Alley-oop-Dunk zum 109:109 aus. Dann übernahm Deni Avdija: Erst traf er zwei Freiwürfe, und 38 Sekunden vor dem Ende warf er einen Dreier, der über das Brett in den Korb ging. Damit stand es 114:109.",
-        "Avdija kam auf 33 Punkte, 12 Rebounds und 7 Assists. Damian Lillard machte 29 Punkte und traf alle 10 Freiwürfe. Für San Antonio war es die erste Niederlage in dieser Saison bei einem Auswärtsspiel. Die Spurs bleiben trotzdem Zweiter im Westen."
-      ],
-      "fakten": [
-        "Endstand: Portland Trail Blazers – San Antonio Spurs 116:111",
-        "Victor Wembanyama: 44 Punkte, 16 Rebounds",
-        "Deni Avdija: 33 Punkte, 12 Rebounds, 7 Assists",
-        "Damian Lillard: 29 Punkte, 10 von 10 Freiwürfen",
-        "Stephon Castle (SAS): 20 Punkte, 9 Assists",
-        "Spiel im NBA Cup (Gruppenphase)"
-      ],
-      "quellen": [
-        "ESPN",
-        "Associated Press"
-      ],
-      "teams": [
-        "POR",
-        "SAS"
-      ],
-      "spieler": [
-        "Victor Wembanyama",
-        "Deni Avdija",
-        "Damian Lillard",
-        "Stephon Castle",
-        "Devin Vassell",
-        "Sidy Cissoko"
-      ]
-    },
-    {
-      "id": "2026-11-26-okc-verliert-gegen-wolves",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "duell",
-      "datum": "2026-11-26",
-      "tags": [],
-      "titel": "OKC verliert gegen Minnesota – McDaniels trifft fast alles",
-      "teaser": "Zur Pause führte OKC noch. Dann drehte Jaden McDaniels mit 32 Punkten das Spiel. Die Thunder verloren zu Hause 106:113.",
-      "text": [
-        "Die Oklahoma City Thunder haben im NBA Cup zu Hause gegen die Minnesota Timberwolves verloren: 106:113. Für OKC war es die sechste Niederlage in den letzten neun Spielen. Drei Stammspieler fehlen dem Team schon länger verletzt.",
-        "Dabei lief es vor der Pause gut. Im zweiten Viertel machte OKC 37 Punkte und führte zur Halbzeit 53:47. Shai Gilgeous-Alexander traf allein in diesem Viertel 12 Punkte. Im dritten Viertel stand es sogar 73:63.",
-        "Doch dann kam Jaden McDaniels. Er traf 11 von 15 Würfen und machte 32 Punkte. Mit der Sirene zum Ende des dritten Viertels traf er einen Dreier aus fast acht Metern zum 87:83 für Minnesota.",
-        "Im letzten Viertel kam OKC durch einen Dreier von Ajay Mitchell noch auf 104:105 heran – näher aber nicht. Shai machte 32 Punkte, Mitchell 25. Isaiah Hartenstein holte 16 Rebounds und gab 6 Assists. OKC hat jetzt 10 Siege und 9 Niederlagen und spielt in der Nacht auf Sonntag in Milwaukee."
-      ],
-      "fakten": [
-        "Endstand: Oklahoma City Thunder – Minnesota Timberwolves 106:113",
-        "Shai Gilgeous-Alexander: 32 Punkte",
-        "Ajay Mitchell: 25 Punkte",
-        "Isaiah Hartenstein: 8 Punkte, 16 Rebounds, 6 Assists",
-        "Jaden McDaniels (Minnesota): 32 Punkte, 10 Rebounds, 4 von 5 Dreiern",
-        "Minnesota im NBA Cup: 3 Siege, 0 Niederlagen"
-      ],
-      "quellen": [
-        "ESPN",
-        "Associated Press"
-      ],
-      "teams": [
-        "OKC",
-        "MIN",
-        "MIL"
-      ],
-      "spieler": [
-        "Shai Gilgeous-Alexander",
-        "Ajay Mitchell",
-        "Isaiah Hartenstein",
-        "Alex Caruso",
-        "Kenrich Williams",
-        "Jared McCain",
-        "Jaden McDaniels",
-        "LaMelo Ball",
-        "Ayo Dosunmu",
-        "Rudy Gobert"
-      ]
-    },
-    {
-      "id": "2026-11-26-lebron-triple-double-sixers",
-      "liga": "NBA",
-      "lang": "en",
-      "motiv": "jubel",
-      "datum": "2026-11-26",
-      "tags": [],
-      "titel": "41 years old – and a triple-double! LeBron leads the 76ers",
-      "teaser": "LeBron James had 25 points, 12 assists and 10 rebounds. The Philadelphia 76ers beat the Miami Heat 111:104.",
-      "text": [
-        "LeBron James is 41 years old. But on Wednesday he played like a young star. The Philadelphia 76ers beat the Miami Heat 111:104 in the NBA Cup.",
-        "LeBron had 25 points, 12 assists and 10 rebounds. That is a triple-double. It was his first triple-double for the 76ers.",
-        "In the first half he scored 14 points in a row. He made three 3-pointers, and the fans in Philadelphia were very loud. Late in the game he threw a very long pass to VJ Edgecombe for an alley-oop.",
-        "Tyrese Maxey scored 30 points. Joel Embiid did not play because he was ill. For Miami, Giannis Antetokounmpo had 32 points and 14 rebounds. The 76ers have 15 wins and 4 losses. They are number one in the East."
-      ],
-      "fakten": [
-        "Final score: Philadelphia 76ers – Miami Heat 111:104",
-        "LeBron James: 25 points, 12 assists, 10 rebounds",
-        "Tyrese Maxey: 30 points",
-        "Giannis Antetokounmpo (Miami): 32 points, 14 rebounds",
-        "76ers: 15 wins, 4 losses"
-      ],
-      "quellen": [
-        "ESPN",
-        "Associated Press"
-      ],
-      "teams": [
-        "PHI",
-        "MIA"
-      ],
-      "spieler": [
-        "LeBron James",
-        "Tyrese Maxey",
-        "VJ Edgecombe",
-        "Joel Embiid",
-        "Jaylen Brown",
-        "Giannis Antetokounmpo",
-        "Davion Mitchell",
-        "Bam Adebayo"
-      ],
-      "vokabeln": [
-        {
-          "en": "in a row",
-          "de": "hintereinander"
-        },
-        {
-          "en": "loud",
-          "de": "laut"
-        },
-        {
-          "en": "ill",
-          "de": "krank"
-        },
-        {
-          "en": "to beat",
-          "de": "besiegen"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-euroleague-mittwoch",
-      "liga": "EL",
-      "lang": "de",
-      "motiv": "korb",
-      "datum": "2026-11-26",
-      "tags": [],
-      "titel": "Euroleague-Mittwoch: Olympiacos bleibt vorne, Partizan dreht das Spiel in Dubai",
-      "teaser": "Olympiacos gewann 104:79 und ist weiter Tabellenführer. Partizan gewann das letzte Viertel in Dubai 26:9.",
-      "text": [
-        "Olympiacos Piräus bleibt Tabellenführer der Euroleague. Gegen Hapoel Tel Aviv gewann das Team aus Griechenland 104:79. Cory Joseph traf 5 Dreier und machte 27 Punkte. Evan Fournier kam auf 23 Punkte und 11 Assists, Sasha Vezenkov auf 21 Punkte.",
-        "Real Madrid schlug Žalgiris Kaunas 108:93. Bester Werfer bei Real war Andrés Feliz mit 20 Punkten, Walter Tavares machte 16. Für Kaunas traf Marius Grigonis 5 Dreier und kam auf 24 Punkte.",
-        "Eine starke Aufholjagd zeigte Partizan Belgrad in Dubai. Nach drei Vierteln lag Partizan noch 58:62 hinten. Dann gewann es das letzte Viertel 26:9 und siegte 84:71. Carlik Jones war mit 21 Punkten Topscorer.",
-        "Baskonia feierte erst seinen zweiten Saisonsieg: 86:81 gegen Anadolu Efes. Im dritten Viertel machte Baskonia 29 Punkte, Efes nur 11. Jetzt macht die Euroleague Pause für die Länderspiele. Der FC Bayern steht auf Platz 17 und spielt am 3. Dezember zu Hause gegen Paris."
-      ],
-      "fakten": [
-        "Olympiacos – Hapoel Tel Aviv 104:79",
-        "Real Madrid – Žalgiris Kaunas 108:93",
-        "Dubai – Partizan Belgrad 71:84",
-        "Baskonia – Anadolu Efes 86:81",
-        "Olympiacos: 11 Siege, 3 Niederlagen"
-      ],
-      "quellen": [
-        "Euroleague"
-      ],
-      "teams": [
-        "OLY",
-        "HTA",
-        "RMA",
-        "ZAL",
-        "DUB",
-        "PAR",
-        "BAS",
-        "EFS",
-        "FCB",
-        "PBB"
-      ],
-      "spieler": []
-    },
-    {
-      "id": "2026-11-26-durant-33000",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "korb",
-      "datum": "2026-11-26",
-      "tags": [],
-      "titel": "33.000 Punkte! Kevin Durant schafft eine Riesen-Marke",
-      "teaser": "Beim 116:104 der Houston Rockets gegen Phoenix knackte Kevin Durant die Marke von 33.000 Punkten. Vor ihm haben das nur vier Spieler geschafft.",
-      "text": [
-        "Kevin Durant gehört jetzt zu einem ganz kleinen Klub. Beim 116:104-Sieg der Houston Rockets gegen die Phoenix Suns erreichte er 33.000 Punkte in der NBA. Das haben vor ihm erst vier Spieler geschafft: LeBron James, Kareem Abdul-Jabbar, Karl Malone und Kobe Bryant.",
-        "Der große Moment kam kurz vor der Pause. 46 Sekunden vor der Halbzeit traf Durant einen Dreier – damit war die Marke geknackt. Am Ende hatte er 20 Punkte und 10 Rebounds.",
-        "Auch Alperen Sengun glänzte. Er kam auf 23 Punkte, 11 Rebounds und mindestens zehn Assists. Das war schon sein drittes Triple-Double in dieser Saison.",
-        "Spannend wurde es noch einmal im letzten Viertel. Phoenix startete mit einem 16:5-Lauf und kam bis auf zwei Punkte heran. Dann traf Fred VanVleet zwei Dreier, und Houston war wieder sicher vorne. Die Suns trafen von ihren letzten 24 Dreierversuchen nur einen und sind damit im NBA Cup ausgeschieden."
-      ],
-      "fakten": [
-        "Endstand: Houston Rockets – Phoenix Suns 116:104",
-        "Kevin Durant: 20 Punkte, 10 Rebounds",
-        "Durant ist der fünfte Spieler mit 33.000 NBA-Punkten",
-        "Alperen Sengun: 23 Punkte, 11 Rebounds – Triple-Double",
-        "Devin Booker (Phoenix): 25 Punkte"
-      ],
-      "quellen": [
-        "ESPN",
-        "Associated Press"
-      ],
-      "teams": [
-        "HOU",
-        "PHX"
-      ],
-      "spieler": [
-        "Kevin Durant",
-        "Alperen Sengun",
-        "Amen Thompson",
-        "Fred VanVleet",
-        "Devin Booker",
-        "Jalen Green",
-        "LeBron James"
-      ]
-    },
-    {
-      "id": "2026-11-26-bulls-hornets-krimi",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "duell",
-      "datum": "2026-11-26",
-      "tags": [],
-      "titel": "22 Führungswechsel! Charlotte verliert den Krimi gegen Chicago",
-      "teaser": "Brandon Miller machte 35 Punkte, doch der letzte Wurf von Coby White sprang vom Ring. Die Bulls gewannen in Charlotte 107:105.",
-      "text": [
-        "Was für ein Krimi in Charlotte! Die Chicago Bulls gewannen bei den Charlotte Hornets 107:105. Die Führung wechselte 22-mal, mehr als die Hälfte davon im letzten Viertel.",
-        "In den letzten Sekunden ging es hin und her. Matas Buzelis tippte 23 Sekunden vor Schluss einen Rebound in den Korb. Brandon Miller antwortete mit einem Korbleger. Danach trafen Buzelis und Coby White je zwei Freiwürfe. Tre Jones traf für Chicago einen von zwei Freiwürfen zum 107:105.",
-        "Charlotte hatte keine Auszeit mehr. Coby White dribbelte über das ganze Feld und warf mit der Schlusssirene – der Ball sprang vom Ring. Brandon Miller machte 35 Punkte, schon sein viertes 30-Punkte-Spiel der Saison. Buzelis war mit 24 Punkten bester Werfer der Bulls.",
-        "Hannes Steinbach spielte 8 Minuten und kam auf 3 Punkte und 3 Rebounds. Dennis Schröder fehlte. Für Charlotte war es die siebte Niederlage hintereinander. In der Nacht auf Sonntag kommen die Brooklyn Nets mit Moritz Wagner."
-      ],
-      "fakten": [
-        "Endstand: Charlotte Hornets – Chicago Bulls 105:107",
-        "Brandon Miller: 35 Punkte",
-        "Matas Buzelis (Chicago): 24 Punkte",
-        "Josh Giddey (Chicago): 12 Punkte, 11 Rebounds, 7 Assists",
-        "Hannes Steinbach: 3 Punkte, 3 Rebounds in 8 Minuten",
-        "22 Führungswechsel im Spiel"
-      ],
-      "quellen": [
-        "ESPN",
-        "Associated Press"
-      ],
-      "teams": [
-        "CHA",
-        "CHI",
-        "BKN"
-      ],
-      "spieler": [
-        "Brandon Miller",
-        "Coby White",
-        "Naz Reid",
-        "Moussa Diabaté",
-        "Hannes Steinbach",
-        "Dennis Schröder",
-        "Matas Buzelis",
-        "Josh Giddey",
-        "Tre Jones",
-        "Moritz Wagner"
-      ]
-    },
-    {
-      "id": "2026-11-26-knicks-alvarado",
-      "liga": "NBA",
-      "lang": "en",
-      "motiv": "jubel",
-      "datum": "2026-11-26",
-      "tags": [],
-      "titel": "Hero from the bench: Alvarado helps the Knicks win again",
-      "teaser": "The Knicks were behind for a long time. Then Jose Alvarado made shot after shot. New York beat Cleveland 121:102.",
-      "text": [
-        "The New York Knicks have won six games in a row. On Wednesday they beat the Cleveland Cavaliers 121:102. But for a long time it did not look good. Cleveland was 11 points ahead more than once.",
-        "Then Jose Alvarado came off the bench. He scored 21 points, his best game this season. He made 5 of his 7 three-pointers. At the start of the fourth quarter he made two 3-pointers in a row, and New York took the lead.",
-        "The Knicks won the fourth quarter 39:17. Jalen Brunson was a little sick before the game, but he still scored 19 points. Karl-Anthony Towns had 12 points and 10 rebounds. He has a double-double in every game this season!",
-        "For Cleveland, Donovan Mitchell scored 30 points and James Harden 28. The Knicks are the champions from last season. With a loss they would be out of the NBA Cup."
-      ],
-      "fakten": [
-        "Final score: New York Knicks – Cleveland Cavaliers 121:102",
-        "Jose Alvarado: 21 points, 5 of 7 threes",
-        "Fourth quarter: 39:17 for New York",
-        "Karl-Anthony Towns: 12 points, 10 rebounds, 7 assists",
-        "Donovan Mitchell (Cleveland): 30 points"
-      ],
-      "quellen": [
-        "ESPN",
-        "Associated Press"
-      ],
-      "teams": [
-        "NYK",
-        "CLE"
-      ],
-      "spieler": [
-        "Jose Alvarado",
-        "Jalen Brunson",
-        "Mikal Bridges",
-        "Josh Hart",
-        "Karl-Anthony Towns",
-        "Landry Shamet",
-        "Donovan Mitchell",
-        "James Harden",
-        "Jarrett Allen"
-      ],
-      "vokabeln": [
-        {
-          "en": "bench",
-          "de": "Ersatzbank"
-        },
-        {
-          "en": "ahead",
-          "de": "vorne, in Führung"
-        },
-        {
-          "en": "to take the lead",
-          "de": "in Führung gehen"
-        },
-        {
-          "en": "sick",
-          "de": "krank"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-nets-siegen-in-milwaukee",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "korb",
-      "datum": "2026-11-26",
-      "tags": [],
-      "titel": "Serie gestoppt: Randle führt die Nets zum Sieg in Milwaukee",
-      "teaser": "Die Brooklyn Nets hatten fünfmal hintereinander verloren. In Milwaukee gewannen sie 104:97 – Julius Randle machte 28 Punkte.",
-      "text": [
-        "Endlich wieder ein Sieg für die Brooklyn Nets! Nach fünf Niederlagen in Folge gewannen sie bei den Milwaukee Bucks 104:97. Julius Randle war mit 28 Punkten der beste Werfer.",
-        "Milwaukee startete besser und führte schnell 9:2. Dann drehten die Nets mit einem 16:2-Lauf das Spiel. Im zweiten Viertel lagen sie schon mit 13 Punkten vorne.",
-        "Im dritten Viertel ging Milwaukee nach einem Dreier von Tyler Herro kurz in Führung. Doch Brooklyn holte sich die Führung zurück und baute sie im letzten Viertel aus. Day'Ron Sharpe sammelte 14 Rebounds, Noah Clowney machte 17 Punkte von der Bank.",
-        "Moritz Wagner spielte nur vier Minuten und verließ das Spiel dann angeschlagen. Für die Bucks war es die 17. Niederlage im 19. Spiel. Herro machte für Milwaukee 28 Punkte."
-      ],
-      "fakten": [
-        "Endstand: Milwaukee Bucks – Brooklyn Nets 97:104",
-        "Julius Randle: 28 Punkte, 9 Rebounds",
-        "Noah Clowney: 17 Punkte",
-        "Day'Ron Sharpe: 11 Punkte, 14 Rebounds",
-        "Tyler Herro (Milwaukee): 28 Punkte"
-      ],
-      "quellen": [
-        "ESPN",
-        "Associated Press"
-      ],
-      "teams": [
-        "BKN",
-        "MIL"
-      ],
-      "spieler": [
-        "Julius Randle",
-        "Noah Clowney",
-        "Egor Dëmin",
-        "Michael Porter Jr.",
-        "Day'Ron Sharpe",
-        "Moritz Wagner",
-        "Tyler Herro",
-        "Jaime Jaquez Jr.",
-        "Kyle Kuzma",
-        "Kel'el Ware"
-      ]
-    },
-    {
-      "id": "2026-11-26-dbb-vor-lettland",
-      "liga": "DBB",
-      "lang": "de",
-      "motiv": "flagge",
-      "datum": "2026-11-26",
-      "tags": [],
-      "titel": "Ein Sieg in Riga – und die Weltmeister fahren zur WM",
-      "teaser": "Am Freitag spielt Deutschland in Lettland. Gewinnt das Team, ist es sicher bei der WM 2027 in Katar dabei. Andreas Obst und Oscar da Silva sind jetzt auch da.",
-      "text": [
-        "Jetzt wird es ernst für die Weltmeister. Am Freitag um 18:30 Uhr spielt die deutsche Nationalmannschaft in Riga gegen Lettland. Gewinnt Deutschland, hat es das Ticket für die Weltmeisterschaft 2027 in Katar sicher.",
-        "Am Mittwoch kamen Andreas Obst und Oscar da Silva vom FC Bayern zum Team nach Frankfurt. Sie hatten am Dienstagabend noch in der Euroleague gespielt. Nicholas Tischler aus Oldenburg gehört nicht mehr zum Kader. Justus Hollatz fehlt verletzt.",
-        "Die NBA-Stars sind in diesem Länderspielfenster nicht dabei, und auch einige Euroleague-Spieler fehlen. Bei Bundestrainer Álex Mumbrú stehen deshalb viele Spieler aus der Bundesliga im Kader, zum Beispiel von ALBA Berlin.",
-        "In der Gruppe K haben Deutschland, Kroatien und Polen je 7 Siege und 1 Niederlage. Lettland ist mit 4 Siegen Vierter. Auch bei einer Niederlage hätte Deutschland die WM noch selbst in der Hand. Am Montag folgt das Heimspiel gegen Polen in Frankfurt."
-      ],
-      "fakten": [
-        "Lettland – Deutschland: Freitag, 27.11., 18:30 Uhr in Riga",
-        "Deutschland – Polen: Montag, 30.11., 19:30 Uhr in Frankfurt",
-        "Neu im Team: Andreas Obst und Oscar da Silva (FC Bayern)",
-        "WM 2027 in Katar: 27. August bis 12. September",
-        "Beide Spiele live bei MagentaSport"
-      ],
-      "quellen": [
-        "Deutscher Basketball Bund"
-      ],
-      "teams": [
-        "GER",
-        "LAT",
-        "POL",
-        "CRO",
-        "FCB",
-        "OLD",
-        "ALBA"
-      ],
-      "spieler": []
     }
   ]
 }

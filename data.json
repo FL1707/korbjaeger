@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-12-24T16:05:00+01:00",
-  "ausgabe": "Nachmittagsausgabe",
-  "gruss": "Frohe Weihnachten! Die drei späten Spiele der Nacht sind jetzt drin: Stephen Curry knackte bei den Clippers die Marke von 27.000 Karrierepunkten – das Spiel verlor Golden State aber 109:114. Cooper Flagg schaffte 39 Punkte und 15 Assists für Dallas, und Jamal Murray traf 8 Dreier beim 132:110 der Nuggets bei den Lakers. Morgen gibt es fünf NBA-Weihnachtsspiele, ab dem 26.12. ist auch die BBL wieder dran.",
+  "aktualisiert": "2026-12-25T06:11:41+01:00",
+  "ausgabe": "Morgenausgabe",
+  "gruss": "Frohe Weihnachten! Heute ist der große NBA-Weihnachtstag: Um 18 Uhr spielen die Knicks gegen Victor Wembanyama und die Spurs, um 20.30 Uhr Boston gegen Miami und um 23 Uhr die Lakers gegen Philadelphia. In der Nacht ist OKC mit Isaiah Hartenstein um 2 Uhr in Minnesota, um 4.30 Uhr empfängt Golden State mit Stephen Curry die Denver Nuggets. Neu: Die Termine für das Play-In der Champions League stehen – ALBA spielt am 6. Januar gegen den FC Porto. Und morgen startet auch die Bundesliga wieder.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
-  "quizId": "2026-12-24",
+  "quizId": "2026-12-25",
   "zahlDesTages": {
-    "zahl": "27.000",
-    "text": "So viele Punkte hat Stephen Curry jetzt in seiner NBA-Karriere. Das haben erst 15 Spieler geschafft."
+    "zahl": "5",
+    "text": "NBA-Spiele gibt es heute am Weihnachtstag. Los geht es um 18 Uhr mit den New York Knicks gegen die San Antonio Spurs."
   },
   "spielerDerWoche": {
     "name": "Cooper Flagg",
@@ -92,131 +92,139 @@
     }
   },
   "werIst": {
-    "id": "2026-12-24",
+    "id": "2026-12-25",
     "fragen": [
       {
         "liga": "NBA",
         "hinweise": [
-          "Am College spielte er für die University of Alabama.",
-          "2023 wurde er im Draft an Nummer 2 ausgewählt.",
-          "In Orlando machte er für Charlotte 35 Punkte."
+          "Am College spielte er für UCLA in Los Angeles.",
+          "Er hat die meisten Triple-Doubles der NBA-Geschichte.",
+          "2017 wurde er MVP – damals spielte er für Oklahoma City."
         ],
         "antworten": [
-          "Scoot Henderson",
-          "Brandon Miller",
-          "Amen Thompson"
-        ],
-        "richtig": 1,
-        "erklaerung": "Brandon Miller von den Charlotte Hornets war der zweite Pick im Draft 2023."
-      },
-      {
-        "liga": "NBA",
-        "hinweise": [
-          "2023 wurde er als Spieler mit der größten Verbesserung ausgezeichnet.",
-          "Er ist der bekannteste Basketballer aus Finnland.",
-          "In New York traf er für Utah 7 Dreier und machte 30 Punkte."
-        ],
-        "antworten": [
-          "Lauri Markkanen",
-          "Kristaps Porziņģis",
-          "Franz Wagner"
-        ],
-        "richtig": 0,
-        "erklaerung": "Lauri Markkanen aus Finnland spielt für die Utah Jazz."
-      },
-      {
-        "liga": "NBA",
-        "hinweise": [
-          "Am College spielte er für Oklahoma.",
-          "2020 gewann er den Dreier-Wettbewerb beim All-Star-Wochenende.",
-          "Er kommt von den Bahamas und traf für Chicago 7 Dreier in nur 20 Minuten."
-        ],
-        "antworten": [
-          "Klay Thompson",
-          "Duncan Robinson",
-          "Buddy Hield"
+          "Chris Paul",
+          "Derrick Rose",
+          "Russell Westbrook"
         ],
         "richtig": 2,
-        "erklaerung": "Buddy Hield ist einer der besten Dreierschützen der NBA."
+        "erklaerung": "Russell Westbrook schaffte 2016/17 im Schnitt ein Triple-Double und wurde MVP."
       },
       {
         "liga": "NBA",
         "hinweise": [
-          "Am College gewann er mit Villanova zweimal die Meisterschaft.",
-          "Er ist dafür bekannt, fast nie ein Spiel zu verpassen.",
-          "Für die New York Knicks traf er gegen Utah 7 Dreier."
+          "Am College spielte er für Michigan State.",
+          "2017 wurde er bester Verteidiger der NBA.",
+          "Mit Stephen Curry gewann er viermal den Titel für Golden State."
         ],
         "antworten": [
-          "OG Anunoby",
-          "Mikal Bridges",
-          "Josh Hart"
+          "Draymond Green",
+          "Andre Iguodala",
+          "Kevon Looney"
         ],
-        "richtig": 1,
-        "erklaerung": "Mikal Bridges spielt für die New York Knicks."
+        "richtig": 0,
+        "erklaerung": "Draymond Green ist der Abwehrchef der Warriors."
       },
       {
         "liga": "NBA-Legende",
         "hinweise": [
-          "Er spielte im Film „Space Jam“ von 1996 mit.",
-          "Viele Jahre war er Aufbauspieler der Charlotte Hornets.",
-          "Mit 1,60 Metern ist er der kleinste Spieler der NBA-Geschichte."
-        ],
-        "antworten": [
-          "Spud Webb",
-          "Muggsy Bogues",
-          "Earl Boykins"
-        ],
-        "richtig": 1,
-        "erklaerung": "Muggsy Bogues zeigte, dass man auch als kleinster Spieler in der NBA glänzen kann."
-      },
-      {
-        "liga": "NBA-Legende",
-        "hinweise": [
-          "Am College machte er im Schnitt über 44 Punkte pro Spiel – ein Rekord bis heute.",
-          "Er trug oft heruntergerutschte, schlabbrige Socken.",
-          "Sein Spitzname war „Pistol Pete“."
+          "Er spielte in den 1950er- und 1960er-Jahren für die Boston Celtics.",
+          "Mit Boston gewann er sechs Titel.",
+          "Wegen seiner Zauberpässe nannte man ihn „Houdini des Parketts“."
         ],
         "antworten": [
           "Jerry West",
           "Bob Cousy",
-          "Pete Maravich"
+          "Bill Sharman"
         ],
-        "richtig": 2,
-        "erklaerung": "Pete Maravich war für seine Zauberpässe und Dribblings berühmt."
+        "richtig": 1,
+        "erklaerung": "Bob Cousy war einer der ersten großen Spielmacher der NBA."
       },
       {
-        "liga": "NBA-Legende",
+        "liga": "Euroleague",
         "hinweise": [
-          "1971 wurde er mit Kareem Abdul-Jabbar in Milwaukee Meister.",
-          "1961/62 schaffte er als Erster eine ganze Saison mit einem Triple-Double im Schnitt.",
-          "Sein Spitzname war „The Big O“."
+          "Er ist Spielmacher aus den USA und spielte auch kurz in der NBA.",
+          "Viele Jahre spielte er für AS Monaco.",
+          "Er hat die meisten Punkte in der Geschichte der Euroleague."
         ],
         "antworten": [
-          "Oscar Robertson",
-          "Jerry West",
-          "Elgin Baylor"
+          "Kevin Punter",
+          "Nick Calathes",
+          "Mike James"
         ],
-        "richtig": 0,
-        "erklaerung": "Oscar Robertson war der erste Spieler mit einem Triple-Double im Saisonschnitt."
+        "richtig": 2,
+        "erklaerung": "Mike James ist der beste Punktesammler der Euroleague-Geschichte."
       },
       {
         "liga": "Deutschland",
         "hinweise": [
-          "Am College spielte er für die Columbia University in New York.",
-          "Er ist in Berlin geboren und spielte mehrere Jahre für ALBA BERLIN.",
-          "2023 wurde er mit Deutschland Weltmeister."
+          "Er war 2,13 Meter groß und spielte am College in Washington.",
+          "1987 holten ihn die Philadelphia 76ers in der ersten Runde des Drafts.",
+          "1993 wurde er mit Deutschland Europameister."
         ],
         "antworten": [
-          "Andreas Obst",
-          "David Krämer",
-          "Maodo Lo"
+          "Christian Welp",
+          "Uwe Blab",
+          "Detlef Schrempf"
         ],
-        "richtig": 2,
-        "erklaerung": "Maodo Lo gehörte zur deutschen Weltmeister-Mannschaft von 2023."
+        "richtig": 0,
+        "erklaerung": "Christian Welp war der Center des Europameister-Teams von 1993."
+      },
+      {
+        "liga": "Deutschland",
+        "hinweise": [
+          "In der Bundesliga spielte er für die Würzburg Baskets.",
+          "Er ist 20 Jahre alt und Rookie in der NBA.",
+          "Bei den Charlotte Hornets spielt er zusammen mit Dennis Schröder."
+        ],
+        "antworten": [
+          "Tristan da Silva",
+          "Hannes Steinbach",
+          "Ariel Hukporti"
+        ],
+        "richtig": 1,
+        "erklaerung": "Hannes Steinbach ist einer der jüngsten deutschen NBA-Spieler."
+      },
+      {
+        "liga": "NBA",
+        "hinweise": [
+          "Am College spielte er für Arizona.",
+          "Beim Dunk-Wettbewerb 2016 sprang er über ein Maskottchen – gewonnen hat er trotzdem nicht.",
+          "2023 wurde er mit Denver Meister, jetzt spielt er für die Clippers."
+        ],
+        "antworten": [
+          "Zach LaVine",
+          "Aaron Gordon",
+          "Michael Porter Jr."
+        ],
+        "richtig": 1,
+        "erklaerung": "Aaron Gordon ist für seine spektakulären Dunks bekannt."
+      },
+      {
+        "liga": "NBA",
+        "hinweise": [
+          "Am College spielte er für LSU.",
+          "2024 wurde er bester Einwechselspieler der NBA.",
+          "In Orlando traf er für Charlotte 6 Dreier."
+        ],
+        "antworten": [
+          "Naz Reid",
+          "Grant Williams",
+          "Miles Bridges"
+        ],
+        "richtig": 0,
+        "erklaerung": "Naz Reid wurde 2024 als „Sixth Man of the Year“ ausgezeichnet."
       }
     ]
   },
   "werGestellt": [
+    "Russell Westbrook",
+    "Draymond Green",
+    "Bob Cousy",
+    "Mike James",
+    "Christian Welp",
+    "Hannes Steinbach",
+    "Aaron Gordon",
+    "Naz Reid",
     "Brandon Miller",
     "Lauri Markkanen",
     "Buddy Hield",
@@ -408,17 +416,102 @@
     "Jalen Williams",
     "Chris Webber",
     "Jimmy Butler",
-    "Kevin Love",
-    "Ja Morant",
-    "Álex Mumbrú",
-    "Derrick Rose",
-    "Jusuf Nurkić",
-    "Facundo Campazzo",
-    "Jrue Holiday",
-    "James Worthy",
-    "Ayo Dosunmu"
+    "Kevin Love"
   ],
   "news": [
+    {
+      "id": "2026-12-25-bcl-play-in-termine",
+      "liga": "BCL",
+      "lang": "de",
+      "motiv": "ball",
+      "datum": "2026-12-25",
+      "titel": "Play-In steht fest: ALBA gegen Porto, Bonn gegen Igokea",
+      "teaser": "Die Termine für das Play-In der Champions League sind da. ALBA startet am 6. Januar in Berlin gegen den FC Porto. Bonn spielt gegen Igokea, Vechta gegen Reggiana.",
+      "text": [
+        "Die Gruppenphase der Champions League ist vorbei. Jetzt steht fest, gegen wen die drei Bundesliga-Teams im Play-In spielen.",
+        "ALBA BERLIN trifft auf den FC Porto. Die Portugiesen wurden Dritter der Gruppe H. Das erste Spiel ist am Mittwoch, 6. Januar, um 20 Uhr in Berlin. Am 12. Januar spielt ALBA in Porto. Falls nötig, gibt es am 19. Januar ein drittes Spiel in Berlin.",
+        "Die Telekom Baskets Bonn bekommen es mit Igokea aus Bosnien und Herzegowina zu tun. Igokea war in ALBAs Gruppe G Dritter. Los geht es am Dienstag, 5. Januar, um 20 Uhr in Bonn. Spiel 2 ist am 13. Januar bei Igokea, ein mögliches drittes Spiel am 20. Januar wieder in Bonn.",
+        "RASTA Vechta muss als Gruppendritter zuerst auswärts ran. Gegner ist Pallacanestro Reggiana aus Italien, der Zweite der Gruppe E. Spiel 1 ist am 5. Januar um 20 Uhr in Reggio Emilia. Spiel 2 folgt am 12. Januar um 19 Uhr in Vechta. Ein drittes Spiel wäre am 20. Januar wieder in Italien.",
+        "So funktioniert das Play-In: Jedes Duell ist eine Serie im Modus „Best of 3“. Wer zuerst zwei Spiele gewinnt, kommt ins Achtelfinale. Der Gruppenzweite hat im ersten und im dritten Spiel Heimrecht."
+      ],
+      "fakten": [
+        "ALBA – FC Porto: 6.1. (Berlin), 12.1. (Porto), evtl. 19.1. (Berlin)",
+        "Bonn – Igokea: 5.1. (Bonn), 13.1. (Igokea), evtl. 20.1. (Bonn)",
+        "Reggiana – Vechta: 5.1. (Reggio Emilia), 12.1. (Vechta), evtl. 20.1.",
+        "Wer zwei Spiele gewinnt, ist im Achtelfinale"
+      ],
+      "quellen": [
+        "championsleague.basketball"
+      ],
+      "tags": [],
+      "teams": [
+        "ALBA",
+        "FCP",
+        "BON",
+        "IGO",
+        "VEC",
+        "REG"
+      ],
+      "spieler": []
+    },
+    {
+      "id": "2026-12-25-bbl-back-after-christmas",
+      "liga": "BBL",
+      "lang": "en",
+      "motiv": "duell",
+      "datum": "2026-12-25",
+      "titel": "The Bundesliga is back after Christmas",
+      "teaser": "After a short break, the BBL starts again on December 26. Leader FC Bayern plays in Hagen. ALBA plays in Hamburg on Sunday.",
+      "text": [
+        "After a short Christmas break, the Bundesliga starts again on December 26. There are six games on that day.",
+        "FC Bayern Munich is first in the table. The team has won 11 games and lost only 1. On Saturday at 3 p.m., Bayern plays in Hagen. Hagen is near the bottom of the table.",
+        "Rostock is second with 9 wins. The Seawolves play at home against Braunschweig. In the evening, Vechta plays against Bonn at 8 p.m.",
+        "ALBA BERLIN plays on Sunday in Hamburg at 3 p.m. ALBA has 8 wins and 5 losses. On New Year's Eve, ALBA plays at home against Rostock at 2 p.m."
+      ],
+      "fakten": [
+        "26.12.: six BBL games",
+        "Hagen – FC Bayern: 3 p.m.",
+        "Hamburg – ALBA: 27.12., 3 p.m.",
+        "ALBA – Rostock: 31.12., 2 p.m."
+      ],
+      "vokabeln": [
+        {
+          "en": "break",
+          "de": "Pause"
+        },
+        {
+          "en": "table",
+          "de": "Tabelle"
+        },
+        {
+          "en": "near the bottom",
+          "de": "weit unten"
+        },
+        {
+          "en": "at home",
+          "de": "zu Hause"
+        },
+        {
+          "en": "New Year's Eve",
+          "de": "Silvester"
+        }
+      ],
+      "quellen": [
+        "easycredit-bbl.de"
+      ],
+      "tags": [],
+      "teams": [
+        "FCB",
+        "HAG",
+        "ROS",
+        "BRA",
+        "VEC",
+        "BON",
+        "ALBA",
+        "HAM"
+      ],
+      "spieler": []
+    },
     {
       "id": "2026-12-24-hornets-miller-magic",
       "liga": "NBA",
@@ -954,54 +1047,6 @@
         "HAG"
       ],
       "spieler": []
-    },
-    {
-      "id": "2026-12-23-pistons-okc-hartenstein",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "dreier",
-      "datum": "2026-12-23",
-      "titel": "20 Dreier! Pistons schlagen OKC – Hartenstein mit Double-Double",
-      "teaser": "Oklahoma City hat zu Hause 117:127 gegen die Detroit Pistons verloren. Isaiah Hartenstein machte 19 Punkte und holte 12 Rebounds.",
-      "text": [
-        "Beiden Teams fehlten wichtige Spieler. Bei Detroit fielen Cade Cunningham und Jalen Duren aus, bei OKC unter anderem Chet Holmgren, Jalen Williams und Ajay Mitchell.",
-        "Die Pistons trafen von draußen fast jeden zweiten Wurf: 20 von 42 Dreiern gingen rein. Duncan Robinson war mit 22 Punkten bester Werfer, Daniss Jenkins machte 21. John Collins traf im dritten Viertel drei Dreier hintereinander. Danach führte Detroit 98:82.",
-        "OKC gab nicht auf. Im Schlussviertel kam das Team durch einen Dreier von Nikola Topić aus der Ecke bis auf 106:108 heran. Doch dann zog Detroit wieder davon.",
-        "Shai Gilgeous-Alexander machte 31 Punkte und traf alle 10 Freiwürfe. Isaiah Hartenstein kam auf 19 Punkte und 12 Rebounds, er traf 8 von 10 Würfen. Aday Mara machte 16 Punkte.",
-        "Ein besonderer Abend war es für Isaiah Joe. Er hatte 2025 mit OKC den Titel gewonnen und spielt jetzt für Detroit. Die Fans in Oklahoma City feierten ihn mit einem Video und viel Applaus. Joe machte 14 Punkte. OKC steht mit 15 Siegen und 14 Niederlagen im Westen auf Platz 10. Schon in der Nacht zu Donnerstag spielt OKC in New Orleans."
-      ],
-      "fakten": [
-        "Endstand: Thunder 117, Pistons 127",
-        "Pistons: 20 von 42 Dreiern",
-        "Shai Gilgeous-Alexander: 31 Punkte, 10 von 10 Freiwürfen",
-        "Isaiah Hartenstein: 19 Punkte, 12 Rebounds",
-        "Duncan Robinson (Detroit): 22 Punkte"
-      ],
-      "quellen": [
-        "AP",
-        "ESPN"
-      ],
-      "tags": [],
-      "teams": [
-        "OKC",
-        "DET",
-        "NOP"
-      ],
-      "spieler": [
-        "Isaiah Hartenstein",
-        "Shai Gilgeous-Alexander",
-        "Aday Mara",
-        "Nikola Topić",
-        "Duncan Robinson",
-        "Daniss Jenkins",
-        "John Collins",
-        "Isaiah Joe",
-        "Cade Cunningham",
-        "Jalen Duren",
-        "Chet Holmgren",
-        "Jalen Williams",
-        "Ajay Mitchell"
-      ]
     }
   ],
   "ergebnisse": [
@@ -1821,220 +1866,6 @@
       "gastPkt": 75
     },
     {
-      "liga": "NBA",
-      "datum": "2026-12-21",
-      "runde": "Regular Season",
-      "heim": "CHA",
-      "gast": "PHI",
-      "heimPkt": 107,
-      "gastPkt": 96,
-      "newsId": "2026-12-22-hornets-schroeder-76ers",
-      "bericht": {
-        "text": [
-          "Charlotte führte nach drei Vierteln mit 16 Punkten. Philadelphia kam mit einem 11:0-Lauf heran, doch Coby White entschied das Spiel in den letzten Minuten.",
-          "Dennis Schröder spielte 18 Minuten und machte 6 Punkte und 3 Assists."
-        ],
-        "highlights": [
-          "Grayson Allen (CHA): 22 Punkte, 5 Dreier",
-          "Coby White (CHA): 18 Punkte, 8 davon in den letzten 1:41 Minuten",
-          "Naz Reid (CHA): 17 Punkte, 16 Rebounds",
-          "Jaylen Brown (PHI): 25 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-21",
-      "runde": "Regular Season",
-      "heim": "CLE",
-      "gast": "NYK",
-      "heimPkt": 107,
-      "gastPkt": 100,
-      "newsId": "2026-12-22-nba-montag-spurs-cavs",
-      "bericht": {
-        "text": [
-          "Cleveland lag vom Anfang bis zum Ende vorne. Die Knicks mussten ohne Jalen Brunson spielen.",
-          "Beide Teams zusammen warfen 107 Dreier – Saisonrekord in der NBA."
-        ],
-        "highlights": [
-          "Sam Merrill (CLE): 26 Punkte, 8 von 13 Dreiern",
-          "Evan Mobley (CLE): 22 Punkte, 12 Rebounds",
-          "Karl-Anthony Towns (NYK): 22 Punkte, 19 Rebounds"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-21",
-      "runde": "Regular Season",
-      "heim": "ORL",
-      "gast": "SAC",
-      "heimPkt": 136,
-      "gastPkt": 103,
-      "newsId": "2026-12-22-magic-bane-kings",
-      "bericht": {
-        "text": [
-          "Orlando hatte schon zur Halbzeit 70 Punkte und führte nach drei Vierteln mit 35 Punkten. Mit 136 Punkten stellten die Magic einen Saisonbestwert auf.",
-          "Tristan da Silva stand in der Startaufstellung und machte 13 Punkte. Franz Wagner fehlte verletzt."
-        ],
-        "highlights": [
-          "Desmond Bane (ORL): 30 Punkte, 7 von 9 Dreiern",
-          "Jalen Suggs (ORL): 22 Punkte, 11 Assists",
-          "Tristan da Silva (ORL): 13 Punkte, 3 Dreier",
-          "De'Andre Hunter (SAC): 18 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-21",
-      "runde": "Regular Season",
-      "heim": "BKN",
-      "gast": "POR",
-      "heimPkt": 112,
-      "gastPkt": 95,
-      "newsId": "2026-12-22-nets-blazers-bilodeau",
-      "bericht": {
-        "text": [
-          "Brooklyn spielte ohne drei Starter, lag aber ab dem ersten Viertel immer vorne. Der größte Vorsprung betrug 24 Punkte.",
-          "Moritz Wagner kam in 17 Minuten auf 9 Punkte, 5 Rebounds und 3 Assists."
-        ],
-        "highlights": [
-          "Tyler Bilodeau (BKN): 19 Punkte, Karrierebestwert",
-          "Egor Dëmin (BKN): 19 Punkte",
-          "Moritz Wagner (BKN): 9 Punkte",
-          "Jrue Holiday (POR): 14 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-21",
-      "runde": "Regular Season",
-      "heim": "MIA",
-      "gast": "CHI",
-      "heimPkt": 128,
-      "gastPkt": 122,
-      "newsId": "2026-12-22-klay-3000-dreier",
-      "bericht": {
-        "text": [
-          "Miami führte zehn Minuten vor Schluss mit 18 Punkten, doch Chicago drehte das Spiel mit einem 34:13-Lauf. Klay Thompson glich mit seinem 3.000. Karriere-Dreier aus, danach holte sich Miami den Sieg.",
-          "Es war Miamis 13. Heimsieg in Folge."
-        ],
-        "highlights": [
-          "Klay Thompson (MIA): 18 Punkte, 3.000. Dreier der Karriere",
-          "Bam Adebayo und Giannis Antetokounmpo (MIA): je 24 Punkte",
-          "Norman Powell (CHI): 40 Punkte",
-          "Josh Giddey (CHI): Triple-Double mit 14 Punkten, 10 Rebounds, 14 Assists"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-21",
-      "runde": "Regular Season",
-      "heim": "MIN",
-      "gast": "PHX",
-      "heimPkt": 113,
-      "gastPkt": 119,
-      "newsId": "2026-12-22-booker-40-suns",
-      "bericht": {
-        "text": [
-          "Minnesota lag 4:30 Minuten vor Schluss mit 7 Punkten vorne. Dann antworteten die Suns mit einem 10:0-Lauf und gewannen ihr fünftes Spiel in Folge."
-        ],
-        "highlights": [
-          "Devin Booker (PHX): 40 Punkte, 17 von 18 Freiwürfen",
-          "LaMelo Ball (MIN): 39 Punkte, Saisonbestwert",
-          "Miles Bridges (PHX): 23 Punkte, Dreier zur Führung"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-21",
-      "runde": "Regular Season",
-      "heim": "NOP",
-      "gast": "MEM",
-      "heimPkt": 90,
-      "gastPkt": 102,
-      "newsId": "2026-12-22-nba-montag-spurs-cavs",
-      "bericht": {
-        "text": [
-          "Memphis verteidigte stark und führte zwischendurch mit 19 Punkten. New Orleans kam noch einmal auf 7 Punkte heran, doch die Grizzlies hielten dagegen.",
-          "Für die Pelicans war es die fünfte Niederlage in Folge."
-        ],
-        "highlights": [
-          "Cedric Coward (MEM): 18 Punkte, 4 Dreier",
-          "Cam Spencer (MEM): 14 Punkte",
-          "Memphis: 54 Rebounds, New Orleans: 41"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-21",
-      "runde": "Regular Season",
-      "heim": "SAS",
-      "gast": "MIL",
-      "heimPkt": 118,
-      "gastPkt": 103,
-      "newsId": "2026-12-22-nba-montag-spurs-cavs",
-      "bericht": {
-        "text": [
-          "Victor Wembanyama machte eine Pause, trotzdem gewannen die Spurs. Milwaukee lag im dritten Viertel kurz vorne, doch San Antonio setzte sich wieder ab.",
-          "Die Bucks haben jetzt acht Spiele in Folge verloren."
-        ],
-        "highlights": [
-          "Dylan Harper (SAS): 30 Punkte",
-          "Stephon Castle (SAS): 25 Punkte",
-          "Carter Bryant (SAS): 19 Punkte, 5 Steals (Karrierebestwerte)",
-          "Ryan Rollins (MIL): 20 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-21",
-      "runde": "Regular Season",
-      "heim": "LAL",
-      "gast": "IND",
-      "heimPkt": 109,
-      "gastPkt": 108,
-      "newsId": "2026-12-22-lakers-pacers-nuggets-clippers",
-      "bericht": {
-        "text": [
-          "Indiana führte im Schlussviertel, bis Luka Dončić zurückkam und einen 9:0-Lauf startete. Austin Reaves traf 2:42 Minuten vor Schluss zum letzten Mal für die Lakers – danach gelang keinem Team mehr ein Feldkorb. Die Pacers bekamen beim letzten Angriff keinen Wurf mehr hin."
-        ],
-        "highlights": [
-          "Luka Dončić (LAL): 39 Punkte, 7 Assists",
-          "Walker Kessler (LAL): 17 Punkte, 20 Rebounds",
-          "Aaron Nesmith (IND): 23 Punkte",
-          "Fünfter Lakers-Sieg in Serie"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-21",
-      "runde": "Regular Season",
-      "heim": "LAC",
-      "gast": "DEN",
-      "heimPkt": 88,
-      "gastPkt": 126,
-      "newsId": "2026-12-22-lakers-pacers-nuggets-clippers",
-      "bericht": {
-        "text": [
-          "Denver führte schon nach drei Minuten 12:0 und gab das Spiel nie mehr aus der Hand. Im letzten Viertel lagen die Nuggets sogar mit mehr als 40 Punkten vorne."
-        ],
-        "highlights": [
-          "Rui Hachimura (DEN): 23 Punkte gegen sein altes Team",
-          "Nikola Jokić (DEN): 13 Punkte, 12 Assists",
-          "Aaron Gordon (LAC): 13 Punkte im ersten Clippers-Spiel",
-          "Achte Clippers-Niederlage in Folge"
-        ]
-      }
-    },
-    {
       "liga": "DBB",
       "datum": "2026-11-30",
       "runde": "WM-Quali · Gruppe K",
@@ -2613,6 +2444,12 @@
       "zeit": "2027-01-01T03:00:00+01:00",
       "heim": "PHX",
       "gast": "NYK"
+    },
+    {
+      "liga": "NBA",
+      "zeit": "2027-01-01T23:00:00+01:00",
+      "heim": "WAS",
+      "gast": "SAS"
     }
   ],
   "tabellen": {
@@ -3543,131 +3380,131 @@
   "quiz": [
     {
       "liga": "NBA",
-      "frage": "Wie viele Punkte machte Brandon Miller beim 129:114 der Hornets in Orlando?",
+      "frage": "Stephen Curry hat jetzt 27.000 Punkte in der NBA. Der wievielte Spieler mit so vielen Punkten ist er?",
       "antworten": [
-        "24",
-        "29",
+        "Der 5.",
+        "Der 15.",
+        "Der 25.",
+        "Der 50."
+      ],
+      "richtig": 1,
+      "erklaerung": "Vor Curry hatten erst 14 Spieler 27.000 Punkte geschafft. Er ist der 15."
+    },
+    {
+      "liga": "BBL",
+      "frage": "Gegen welches Team spielt ALBA BERLIN im Play-In der Champions League?",
+      "antworten": [
+        "Igokea",
+        "Reggiana",
+        "Surne Bilbao",
+        "FC Porto"
+      ],
+      "richtig": 3,
+      "erklaerung": "ALBA trifft auf den FC Porto. Das erste Spiel ist am 6. Januar in Berlin."
+    },
+    {
+      "liga": "NBA",
+      "art": "legacy",
+      "jahr": "2010er",
+      "frage": "Stephen Curry und Klay Thompson trafen bei Golden State so viele Dreier, dass sie einen gemeinsamen Spitznamen bekamen. Wie lautet er?",
+      "antworten": [
+        "Splash Brothers",
+        "Twin Towers",
+        "Bash Brothers",
+        "Big Three"
+      ],
+      "richtig": 0,
+      "erklaerung": "„Splash“ ist das Geräusch, wenn der Ball ins Netz fällt. Zusammen gewannen die Splash Brothers vier Titel."
+    },
+    {
+      "liga": "BBL",
+      "art": "legacy",
+      "jahr": "2022",
+      "frage": "Mit welchem Trainer wurde ALBA BERLIN 2022 Deutscher Meister?",
+      "antworten": [
+        "Aito García Reneses",
+        "Israel González",
+        "Svetislav Pešić",
+        "Henrik Rödl"
+      ],
+      "richtig": 1,
+      "erklaerung": "Der Spanier Israel González übernahm 2021 von Aito García Reneses. Gleich in seiner ersten Saison holte ALBA den Titel."
+    },
+    {
+      "liga": "NBA",
+      "frage": "Wer war bester Werfer von OKC beim 108:98 in New Orleans?",
+      "antworten": [
+        "Shai Gilgeous-Alexander",
+        "Isaiah Hartenstein",
+        "Aday Mara",
+        "Jared McCain"
+      ],
+      "richtig": 2,
+      "erklaerung": "Center Aday Mara traf 11 von 15 Würfen und machte 25 Punkte."
+    },
+    {
+      "liga": "BBL",
+      "frage": "Welches Team führt die Bundesliga-Tabelle nach dem 12. Spieltag an?",
+      "antworten": [
+        "Rostock Seawolves",
+        "Gladiators Trier",
+        "ALBA BERLIN",
+        "FC Bayern München"
+      ],
+      "richtig": 3,
+      "erklaerung": "Der FC Bayern hat 11 Siege und nur 1 Niederlage. Am 26. Dezember spielen die Münchner in Hagen."
+    },
+    {
+      "liga": "NBA",
+      "art": "legacy",
+      "jahr": "1973",
+      "frage": "Nate „Tiny“ Archibald schaffte in der Saison 1972/73 etwas, das bis heute kein anderer geschafft hat. Was?",
+      "antworten": [
+        "Er holte die meisten Rebounds und Blocks der Liga",
+        "Er verpasste die ganze Saison keinen Freiwurf",
+        "Er hatte die meisten Punkte und die meisten Assists der Liga",
+        "Er traf in jedem Spiel mindestens 5 Dreier"
+      ],
+      "richtig": 2,
+      "erklaerung": "Archibald war bester Werfer und bester Passgeber in derselben Saison: im Schnitt 34 Punkte und 11,4 Assists. Das ist bis heute einmalig."
+    },
+    {
+      "liga": "BBL",
+      "frage": "Gegen wen spielen die Telekom Baskets Bonn im Play-In der Champions League?",
+      "antworten": [
+        "FC Porto",
+        "Igokea",
+        "Legia Warschau",
+        "Hapoel Holon"
+      ],
+      "richtig": 1,
+      "erklaerung": "Bonn trifft auf Igokea aus Bosnien und Herzegowina. Das erste Spiel ist am 5. Januar in Bonn."
+    },
+    {
+      "liga": "NBA",
+      "frage": "Wie viele Punkte machten die San Antonio Spurs im ersten Viertel in Brooklyn?",
+      "antworten": [
+        "21",
         "35",
-        "41"
-      ],
-      "richtig": 2,
-      "erklaerung": "Brandon Miller traf 13 von 21 Würfen und machte 35 Punkte."
-    },
-    {
-      "liga": "BBL",
-      "frage": "Mit welchem Ergebnis gewannen die Telekom Baskets Bonn in der Champions League beim FC Porto?",
-      "antworten": [
-        "98:96",
-        "87:79",
-        "100:91",
-        "73:70"
-      ],
-      "richtig": 0,
-      "erklaerung": "Bonn gewann knapp mit 98:96 und wurde damit Zweiter der Gruppe H."
-    },
-    {
-      "liga": "NBA",
-      "art": "legacy",
-      "jahr": "1984",
-      "frage": "Bernard King von den New York Knicks stellte am Weihnachtstag 1984 einen Rekord auf. Wie viele Punkte machte er?",
-      "antworten": [
-        "44",
-        "52",
-        "60",
-        "71"
-      ],
-      "richtig": 2,
-      "erklaerung": "Bernard King machte am 25. Dezember 1984 gegen die New Jersey Nets 60 Punkte. So viele hat an Weihnachten bis heute niemand mehr geschafft."
-    },
-    {
-      "liga": "BBL",
-      "frage": "Welches Bundesliga-Team ist in der Champions League ausgeschieden?",
-      "antworten": [
-        "ALBA BERLIN",
-        "Bamberg Baskets",
-        "RASTA Vechta",
-        "Telekom Baskets Bonn"
-      ],
-      "richtig": 1,
-      "erklaerung": "Bamberg wurde Letzter der Gruppe D. ALBA, Bonn und Vechta spielen im Januar im Play-In."
-    },
-    {
-      "liga": "NBA",
-      "frage": "Wie viele Sekunden waren noch zu spielen, als Jayson Tatum gegen Portland zum 90:90 ausglich?",
-      "antworten": [
-        "0,5",
-        "2,8",
-        "8,0",
-        "14,0"
-      ],
-      "richtig": 1,
-      "erklaerung": "Tatum traf 2,8 Sekunden vor Schluss. In der Verlängerung gewann Boston 107:104."
-    },
-    {
-      "liga": "BBL",
-      "art": "legacy",
-      "jahr": "2018",
-      "frage": "Isaac Bonga wurde 2018 von einem Bundesliga-Klub aus in die NBA gedraftet. Von welchem?",
-      "antworten": [
-        "ALBA BERLIN",
-        "FC Bayern München",
-        "Fraport Skyliners Frankfurt",
-        "ratiopharm Ulm"
-      ],
-      "richtig": 2,
-      "erklaerung": "Isaac Bonga spielte für die Skyliners aus Frankfurt, bevor er 2018 gedraftet wurde und zu den Los Angeles Lakers kam."
-    },
-    {
-      "liga": "NBA",
-      "frage": "Wie viele Assists verteilte Keyonte George beim Sieg der Utah Jazz in New York?",
-      "antworten": [
         "9",
-        "12",
-        "17",
-        "21"
+        "15"
       ],
       "richtig": 2,
-      "erklaerung": "Keyonte George spielte 17 Pässe, nach denen ein Mitspieler direkt traf."
+      "erklaerung": "Nur 9 Punkte! Doch im zweiten Viertel machten die Spurs 35 Punkte und gewannen am Ende 94:90."
     },
     {
       "liga": "BBL",
-      "frage": "Auf welchem Platz beendete RASTA Vechta die Champions-League-Gruppe F?",
-      "antworten": [
-        "Platz 1",
-        "Platz 2",
-        "Platz 3",
-        "Platz 4"
-      ],
-      "richtig": 2,
-      "erklaerung": "Vechta wurde Dritter hinter Spartak Subotica und Holon. Platz 3 reicht für das Play-In."
-    },
-    {
-      "liga": "NBA",
       "art": "legacy",
-      "jahr": "1947",
-      "frage": "Welches Team spielte schon 1947 im allerersten Weihnachtsspiel der Liga und ist bis heute am häufigsten an Weihnachten dabei?",
+      "jahr": "2024",
+      "frage": "ALBA spielt seit 2008 in einer großen Arena in Berlin. Wie heißt sie seit 2024?",
       "antworten": [
-        "New York Knicks",
-        "Boston Celtics",
-        "Los Angeles Lakers",
-        "Chicago Bulls"
+        "Uber Arena",
+        "Max-Schmeling-Halle",
+        "SAP Garden",
+        "Telekom Dome"
       ],
       "richtig": 0,
-      "erklaerung": "Die New York Knicks spielten 1947 im ersten Weihnachtsspiel. Kein anderes Team hat so oft an Weihnachten gespielt."
-    },
-    {
-      "liga": "BBL",
-      "art": "legacy",
-      "jahr": "2015",
-      "frage": "Der 2,21 Meter große Tibor Pleiß spielte viele Jahre für Bamberg. Für welches NBA-Team lief er in der Saison 2015/16 auf?",
-      "antworten": [
-        "Dallas Mavericks",
-        "Utah Jazz",
-        "Boston Celtics",
-        "Oklahoma City Thunder"
-      ],
-      "richtig": 1,
-      "erklaerung": "Tibor Pleiß spielte 2015/16 für die Utah Jazz. Vorher war er unter anderem in Bamberg und beim FC Barcelona."
+      "erklaerung": "Die Halle hieß zuerst O2 World, dann Mercedes-Benz Arena und seit 2024 Uber Arena."
     }
   ],
   "lexikon": [
@@ -4243,6 +4080,11 @@
       "begriff": "Weihnachtsspiele",
       "en": "Christmas games",
       "erklaerung": "Am 25. Dezember spielt die NBA jedes Jahr besondere Spiele mit vielen Stars."
+    },
+    {
+      "begriff": "Best of 3",
+      "en": "best of three",
+      "erklaerung": "Eine Serie, in der ein Team zwei Siege braucht. Es gibt höchstens drei Spiele."
     }
   ],
   "teams": {
@@ -4876,63 +4718,68 @@
       "art": "spieler",
       "liga": "NBA",
       "datum": "2026-12-23",
-      "titel": "Stephen Curry",
-      "team": "GSW",
-      "wert": "27.000 Punkte",
-      "grund": "Mit einem Freiwurf kurz vor der Halbzeit erreichte er 27.000 Karrierepunkte. Das haben in der NBA erst 15 Spieler geschafft.",
-      "newsId": "2026-12-24-curry-27000-clippers"
+      "titel": "Aday Mara",
+      "team": "OKC",
+      "wert": "25 Punkte",
+      "grund": "Der Center traf 11 von 15 Würfen und hatte dazu 7 Rebounds, 7 Assists und 3 Blocks. So führte er OKC zum 108:98 in New Orleans.",
+      "newsId": "2026-12-24-okc-mara-pelicans"
     },
     {
       "art": "spieler",
       "liga": "NBA",
       "datum": "2026-12-23",
-      "titel": "Cooper Flagg",
-      "team": "DAL",
-      "wert": "15 Assists",
-      "grund": "So viele Vorlagen hatte der 20-Jährige noch nie. Dazu machte er 39 Punkte beim 117:111 in Sacramento.",
-      "newsId": "2026-12-24-flagg-15-assists-kings"
+      "titel": "Jerami Grant",
+      "team": "MEM",
+      "wert": "6 von 6",
+      "grund": "Er verfehlte keinen einzigen Wurf – 5 davon waren Dreier. Memphis schlug Toronto 141:104.",
+      "newsId": "2026-12-24-nba-bulls-143-jazz"
     },
     {
       "art": "spieler",
       "liga": "NBA",
       "datum": "2026-12-23",
-      "titel": "Jamal Murray",
-      "team": "DEN",
-      "wert": "8 Dreier",
-      "grund": "Er traf 12 von 16 Würfen und 8 von 12 Dreiern. Mit 39 Punkten führte er Denver zum 132:110 bei den Lakers."
+      "titel": "Keyonte George",
+      "team": "UTA",
+      "wert": "17 Assists",
+      "grund": "So viele Vorlagen verteilte er beim 127:114 der Jazz in New York. Lauri Markkanen nutzte das und traf 7 Dreier.",
+      "newsId": "2026-12-24-nba-bulls-143-jazz"
     },
     {
       "art": "spiel",
       "liga": "NBA",
       "datum": "2026-12-23",
-      "heim": "BOS",
-      "gast": "POR",
-      "wert": "Verlängerung",
-      "grund": "Jayson Tatum glich 2,8 Sekunden vor Schluss zum 90:90 aus. In der Verlängerung gewann Boston 107:104.",
-      "newsId": "2026-12-24-tatum-overtime-celtics"
+      "heim": "BKN",
+      "gast": "SAS",
+      "wert": "Nur 9 Punkte – und Sieg",
+      "grund": "Im ersten Viertel machten die Spurs nur 9 Punkte und lagen 9:21 hinten. Im zweiten Viertel trafen sie dann 35 Punkte und gewannen am Ende 94:90.",
+      "newsId": "2026-12-24-spurs-nets-aufholjagd"
     },
     {
       "art": "spiel",
       "liga": "BCL",
-      "datum": "2026-12-23",
-      "heim": "FCP",
-      "gast": "BON",
-      "wert": "Nur 2 Punkte!",
-      "grund": "Bonn gewann in Porto 98:96 und sicherte sich damit Platz 2 der Gruppe H und das Play-In.",
-      "newsId": "2026-12-24-bcl-bonn-vechta-play-in"
+      "datum": "2026-12-22",
+      "heim": "ALBA",
+      "gast": "SKS",
+      "wert": "15:2-Lauf",
+      "grund": "Nach drei Vierteln lag ALBA gegen Slavia Prag 62:63 hinten. Mit einem 15:2-Lauf zu Beginn des Schlussviertels drehten die Berliner das Spiel und gewannen 87:79.",
+      "newsId": "2026-12-23-alba-slavia-play-in"
     },
     {
       "art": "spiel",
       "liga": "EL",
-      "datum": "2026-12-23",
-      "heim": "DUB",
-      "gast": "PAO",
-      "wert": "73:70",
-      "grund": "Dubai führte nach jedem Viertel und schlug Panathinaikos. Jetzt haben beide Teams 13 Siege.",
-      "newsId": "2026-12-24-euroleague-dubai-panathinaikos"
+      "datum": "2026-12-22",
+      "heim": "ASV",
+      "gast": "BAR",
+      "wert": "13:28 gedreht",
+      "grund": "Barcelona lag in Villeurbanne nach dem ersten Viertel mit 15 Punkten hinten. Danach gewann Barça jedes Viertel und siegte noch 93:85.",
+      "newsId": "2026-12-23-bayern-olympiakos"
     }
   ],
   "legacyGestellt": [
+    "Splash Brothers Curry und Thompson (2010er)",
+    "Israel González ALBA-Meistertrainer (2022)",
+    "Tiny Archibald Punkte- und Assist-König (1973)",
+    "ALBA-Halle heißt Uber Arena (2024)",
     "Bernard King 60 Punkte an Weihnachten (1984)",
     "Isaac Bonga von Frankfurt in die NBA (2018)",
     "Knicks im ersten Weihnachtsspiel (1947)",
@@ -5729,20 +5576,55 @@
     }
   ],
   "schiri": {
-    "id": "2026-12-24",
-    "titel": "Aufstehen mit dem Ball",
+    "id": "2026-12-25",
+    "titel": "Hinter der Linie abgesprungen",
     "regel": "beide",
-    "situation": "Die Nummer 8 der Blauen hechtet nach einem Ball und fängt ihn im Liegen. Kein Gegner ist in der Nähe. Sie steht mit dem Ball in den Händen auf und läuft los.",
+    "situation": "Die Nummer 7 der Blauen springt hinter der Dreierlinie ab. Beim Wurf schwebt sie nach vorne und landet innerhalb der Linie. Der Ball geht rein.",
     "frage": "Was pfeifst du?",
     "antworten": [
-      "Weiterspielen – sie hat den Ball ja sicher gefangen",
-      "Schrittfehler – Ball für die Roten",
-      "Sprungball bzw. Wechselpfeil"
+      "2 Punkte – sie ist ja in der Zone gelandet",
+      "3 Punkte",
+      "Schrittfehler",
+      "Der Korb zählt nicht"
     ],
     "richtig": 1,
-    "erklaerung": "Im Liegen den Ball zu fangen ist erlaubt. Man darf dann im Liegen passen, werfen oder ein Dribbling beginnen. Wer aber mit dem Ball in den Händen aufsteht, macht einen Schrittfehler. Die Roten bekommen den Ball zum Einwurf."
+    "erklaerung": "Entscheidend ist, wo die Werferin zuletzt den Boden berührt hat – also beim Absprung. Sie stand hinter der Linie, deshalb zählt der Korb 3 Punkte. Wo sie landet, ist egal.",
+    "skizze": {
+      "spieler": [
+        {
+          "x": 50,
+          "y": 59,
+          "team": "a",
+          "label": "7"
+        },
+        {
+          "x": 50,
+          "y": 47,
+          "team": "b",
+          "label": "4"
+        }
+      ],
+      "ball": {
+        "x": 50,
+        "y": 57
+      },
+      "pfeile": [
+        {
+          "von": [
+            50,
+            59
+          ],
+          "nach": [
+            50,
+            52
+          ],
+          "art": "lauf"
+        }
+      ]
+    }
   },
   "schiriGestellt": [
+    "Absprung hinter der Dreierlinie, Landung innerhalb (3 Punkte)",
     "Mit dem Ball in der Hand vom Boden aufstehen (Schrittfehler)",
     "Fuß auf der Mittellinie nach dem Überqueren (Rückspiel)",
     "Foul beim Zweierwurf, Ball verfehlt (2 Freiwürfe)",
@@ -5804,59 +5686,55 @@
   "comic": {
     "datum": "2026-12-23",
     "liga": "NBA",
-    "heim": "BOS",
-    "gast": "POR",
-    "newsId": "2026-12-24-tatum-overtime-celtics",
-    "titel": "Ausgleich in letzter Sekunde",
-    "untertitel": "Celtics – Trail Blazers · NBA · Mittwoch, 23. Dezember",
-    "erklaerung": "Portland führte kurz vor Schluss 90:88. Jayson Tatum traf 2,8 Sekunden vor dem Ende zum 90:90, Deni Avdijas letzter Dreier ging daneben. In der Verlängerung gewann Boston 107:104.",
+    "heim": "LAC",
+    "gast": "GSW",
+    "newsId": "2026-12-24-curry-27000-clippers",
+    "titel": "27.000 Punkte!",
+    "untertitel": "Clippers – Warriors · NBA · Mittwoch, 23. Dezember",
+    "erklaerung": "Stephen Curry fehlten vor dem Spiel nur 10 Punkte bis 27.000. Kurz vor der Halbzeit erreichte er die Marke mit einem Freiwurf – als 15. Spieler der NBA-Geschichte. Das Spiel gewannen aber die Clippers mit 114:109.",
     "bilder": [
       {
         "szene": "ankunft",
-        "text": "Jayson Tatum kommt zum Heimspiel gegen Portland.",
+        "text": "Stephen Curry ist zurück. Ihm fehlen nur 10 Punkte bis 27.000.",
         "spieler": {
-          "name": "Jayson Tatum",
-          "team": "BOS",
-          "nr": "0"
+          "name": "Stephen Curry",
+          "team": "GSW",
+          "nr": "30"
         }
       },
       {
         "szene": "halle",
-        "text": "Die Halle in Boston ist voll. Doch Portland führt zur Halbzeit.",
-        "label": "LET'S GO CELTICS"
-      },
-      {
-        "szene": "anzeige",
-        "text": "Kurz vor Schluss liegt Boston mit 2 Punkten hinten.",
-        "tafel": "CELTICS 88 : 90 BLAZERS",
-        "label": "NOCH 9 SEKUNDEN"
+        "text": "In Los Angeles warten alle auf den besonderen Moment.",
+        "label": "GO STEPH GO"
       },
       {
         "szene": "wurf",
-        "text": "Tatum trifft zum Ausgleich – 2,8 Sekunden vor dem Ende!",
+        "text": "Kurz vor der Halbzeit trifft er einen Freiwurf – Punkt Nummer 27.000!",
         "sfx": "SWISH!",
         "spieler": {
-          "name": "Jayson Tatum",
-          "team": "BOS",
-          "nr": "0"
+          "name": "Stephen Curry",
+          "team": "GSW",
+          "nr": "30"
         },
-        "gegner": "POR"
+        "gegner": "LAC"
+      },
+      {
+        "szene": "zahl",
+        "text": "Das hatten vor ihm erst 14 Spieler in der NBA geschafft.",
+        "zahl": "27.000",
+        "label": "KARRIEREPUNKTE"
       },
       {
         "szene": "anzeige",
-        "text": "Avdijas Dreier geht daneben. Es gibt Verlängerung!",
-        "tafel": "CELTICS 90 : 90 BLAZERS",
-        "label": "VERLÄNGERUNG"
+        "text": "Golden State holt im letzten Viertel 37 Punkte, doch es reicht nicht.",
+        "tafel": "LAC 114 : 109 WARRIORS",
+        "label": "ENDSTAND"
       },
       {
-        "szene": "jubel",
-        "text": "In der Verlängerung gewinnt Boston mit 107:104.",
-        "sfx": "YES!",
-        "spieler": {
-          "name": "Jayson Tatum",
-          "team": "BOS",
-          "nr": "0"
-        }
+        "szene": "zahl",
+        "text": "Curry trifft alle 11 Freiwürfe und macht 32 Punkte.",
+        "zahl": "11/11",
+        "label": "FREIWÜRFE"
       }
     ]
   }
