@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-12-25T06:11:41+01:00",
-  "ausgabe": "Morgenausgabe",
-  "gruss": "Frohe Weihnachten! Heute ist der große NBA-Weihnachtstag: Um 18 Uhr spielen die Knicks gegen Victor Wembanyama und die Spurs, um 20.30 Uhr Boston gegen Miami und um 23 Uhr die Lakers gegen Philadelphia. In der Nacht ist OKC mit Isaiah Hartenstein um 2 Uhr in Minnesota, um 4.30 Uhr empfängt Golden State mit Stephen Curry die Denver Nuggets. Neu: Die Termine für das Play-In der Champions League stehen – ALBA spielt am 6. Januar gegen den FC Porto. Und morgen startet auch die Bundesliga wieder.",
+  "aktualisiert": "2026-12-25T16:05:11+01:00",
+  "ausgabe": "Nachmittagsausgabe",
+  "gruss": "Frohe Weihnachten! Gleich geht es los mit dem NBA-Weihnachtstag: Um 18 Uhr spielen die Knicks gegen Victor Wembanyama und die Spurs, um 20.30 Uhr Boston gegen Miami und um 23 Uhr die Lakers gegen Philadelphia. In der Nacht ist OKC mit Isaiah Hartenstein um 2 Uhr in Minnesota, um 4.30 Uhr empfängt Golden State mit Stephen Curry die Denver Nuggets. Morgen startet die Bundesliga wieder: Um 15 Uhr spielt der FC Bayern in Heidelberg. ALBA ist am Sonntag um 15 Uhr in Hamburg dran.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
   "quizId": "2026-12-25",
   "zahlDesTages": {
-    "zahl": "5",
-    "text": "NBA-Spiele gibt es heute am Weihnachtstag. Los geht es um 18 Uhr mit den New York Knicks gegen die San Antonio Spurs."
+    "zahl": "27.000",
+    "text": "Punkte hat Stephen Curry jetzt in seiner NBA-Karriere. Heute Nacht um 4.30 Uhr spielt er mit Golden State gegen Denver."
   },
   "spielerDerWoche": {
     "name": "Cooper Flagg",
@@ -4718,61 +4718,61 @@
       "art": "spieler",
       "liga": "NBA",
       "datum": "2026-12-23",
-      "titel": "Aday Mara",
-      "team": "OKC",
-      "wert": "25 Punkte",
-      "grund": "Der Center traf 11 von 15 Würfen und hatte dazu 7 Rebounds, 7 Assists und 3 Blocks. So führte er OKC zum 108:98 in New Orleans.",
-      "newsId": "2026-12-24-okc-mara-pelicans"
+      "titel": "Stephen Curry",
+      "team": "GSW",
+      "wert": "27.000 Punkte",
+      "grund": "Mit einem Freiwurf kurz vor der Halbzeit knackte er die Marke von 27.000 Karrierepunkten. Das haben in der NBA-Geschichte erst 15 Spieler geschafft.",
+      "newsId": "2026-12-24-curry-27000-clippers"
     },
     {
       "art": "spieler",
       "liga": "NBA",
       "datum": "2026-12-23",
-      "titel": "Jerami Grant",
-      "team": "MEM",
-      "wert": "6 von 6",
-      "grund": "Er verfehlte keinen einzigen Wurf – 5 davon waren Dreier. Memphis schlug Toronto 141:104.",
-      "newsId": "2026-12-24-nba-bulls-143-jazz"
-    },
-    {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-12-23",
-      "titel": "Keyonte George",
-      "team": "UTA",
-      "wert": "17 Assists",
-      "grund": "So viele Vorlagen verteilte er beim 127:114 der Jazz in New York. Lauri Markkanen nutzte das und traf 7 Dreier.",
-      "newsId": "2026-12-24-nba-bulls-143-jazz"
+      "titel": "Cooper Flagg",
+      "team": "DAL",
+      "wert": "39 Punkte + 15 Assists",
+      "grund": "So viele Vorlagen hatte er in der NBA noch nie – neuer persönlicher Bestwert. Dallas gewann 117:111 in Sacramento.",
+      "newsId": "2026-12-24-flagg-15-assists-kings"
     },
     {
       "art": "spiel",
       "liga": "NBA",
       "datum": "2026-12-23",
-      "heim": "BKN",
-      "gast": "SAS",
-      "wert": "Nur 9 Punkte – und Sieg",
-      "grund": "Im ersten Viertel machten die Spurs nur 9 Punkte und lagen 9:21 hinten. Im zweiten Viertel trafen sie dann 35 Punkte und gewannen am Ende 94:90.",
-      "newsId": "2026-12-24-spurs-nets-aufholjagd"
+      "heim": "BOS",
+      "gast": "POR",
+      "wert": "Ausgleich 2,8 Sek. vor Schluss",
+      "grund": "Jayson Tatum traf zum 90:90, als nur noch 2,8 Sekunden übrig waren. In der Verlängerung gewann Boston dann 107:104.",
+      "newsId": "2026-12-24-tatum-overtime-celtics"
+    },
+    {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-12-23",
+      "titel": "Brandon Miller",
+      "team": "CHA",
+      "wert": "35 Punkte",
+      "grund": "Er traf 13 von 21 Würfen und war der beste Werfer beim 129:114 der Hornets in Orlando. Dennis Schröder kam von der Bank auf 19 Punkte.",
+      "newsId": "2026-12-24-hornets-miller-magic"
     },
     {
       "art": "spiel",
       "liga": "BCL",
-      "datum": "2026-12-22",
-      "heim": "ALBA",
-      "gast": "SKS",
-      "wert": "15:2-Lauf",
-      "grund": "Nach drei Vierteln lag ALBA gegen Slavia Prag 62:63 hinten. Mit einem 15:2-Lauf zu Beginn des Schlussviertels drehten die Berliner das Spiel und gewannen 87:79.",
-      "newsId": "2026-12-23-alba-slavia-play-in"
+      "datum": "2026-12-23",
+      "heim": "FCP",
+      "gast": "BON",
+      "wert": "Nur 2 Punkte!",
+      "grund": "Bonn gewann am letzten Gruppenspieltag in Porto ganz knapp 98:96. Damit wurden die Bonner Zweiter der Gruppe H und spielen im Play-In.",
+      "newsId": "2026-12-24-bcl-bonn-vechta-play-in"
     },
     {
       "art": "spiel",
       "liga": "EL",
-      "datum": "2026-12-22",
-      "heim": "ASV",
-      "gast": "BAR",
-      "wert": "13:28 gedreht",
-      "grund": "Barcelona lag in Villeurbanne nach dem ersten Viertel mit 15 Punkten hinten. Danach gewann Barça jedes Viertel und siegte noch 93:85.",
-      "newsId": "2026-12-23-bayern-olympiakos"
+      "datum": "2026-12-23",
+      "heim": "DUB",
+      "gast": "PAO",
+      "wert": "Überraschung",
+      "grund": "Dubai schlug Panathinaikos Athen 73:70 und lag nach jedem Viertel vorne. Panathinaikos gehört zu den besten Teams der Euroleague.",
+      "newsId": "2026-12-24-euroleague-dubai-panathinaikos"
     }
   ],
   "legacyGestellt": [
