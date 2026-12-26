@@ -2,6 +2,190 @@
   "hinweis": "Ältere Artikel, die aus data.json herausgefallen sind. Gleicher Aufbau wie data.json/news. Neueste zuerst; Artikel älter als 4 Wochen werden gelöscht.",
   "news": [
     {
+      "id": "2026-12-24-nba-bulls-143-jazz",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "dreier",
+      "datum": "2026-12-24",
+      "titel": "143 Punkte in Miami – und 17 Assists von Keyonte George",
+      "teaser": "Die Chicago Bulls haben in Miami 143 Punkte gemacht. Utah gewann in New York, Memphis machte 141 Punkte. Die Nacht im Überblick.",
+      "text": [
+        "Chicago hat bei den Miami Heat 143:110 gewonnen. Im letzten Viertel machten die Bulls allein 44 Punkte. Buddy Hield traf 7 Dreier und kam in nur 20 Minuten auf 25 Punkte. Bei Miami machte Giannis Antetokounmpo 28 Punkte.",
+        "Utah gewann bei den New York Knicks 127:114. Lauri Markkanen machte 30 Punkte mit 7 Dreiern. Keyonte George verteilte 17 Assists. Bei New York trafen Jalen Brunson 29 und Mikal Bridges 27 Punkte.",
+        "Memphis schlug Toronto 141:104. Jerami Grant traf alle 6 Würfe, davon 5 Dreier. Cam Spencer kam auf 21 Punkte und 11 Assists.",
+        "Indiana drehte das Spiel in Phoenix: Nach dem ersten Viertel lagen die Pacers 20:35 hinten, am Ende gewannen sie 111:82. Minnesota gewann in Milwaukee 104:96, Rudy Gobert traf 9 von 10 Würfen und holte 18 Rebounds.",
+        "Außerdem: Atlanta schlug Detroit 129:102, Cleveland gewann in Washington 125:112 mit 26 Punkten und 11 Assists von James Harden, und Houston siegte in Philadelphia 124:97."
+      ],
+      "fakten": [
+        "Heat 110, Bulls 143",
+        "Knicks 114, Jazz 127",
+        "Grizzlies 141, Raptors 104",
+        "Suns 82, Pacers 111",
+        "Keyonte George: 17 Assists"
+      ],
+      "quellen": [
+        "ESPN"
+      ],
+      "tags": [],
+      "teams": [
+        "CHI",
+        "MIA",
+        "UTA",
+        "NYK",
+        "MEM",
+        "TOR",
+        "IND",
+        "PHX",
+        "MIN",
+        "MIL",
+        "ATL",
+        "DET",
+        "CLE",
+        "WAS",
+        "HOU",
+        "PHI"
+      ],
+      "spieler": [
+        "Buddy Hield",
+        "Giannis Antetokounmpo",
+        "Lauri Markkanen",
+        "Keyonte George",
+        "Jalen Brunson",
+        "Mikal Bridges",
+        "Jerami Grant",
+        "Cam Spencer",
+        "Rudy Gobert",
+        "James Harden",
+        "Obi Toppin",
+        "Alperen Sengun",
+        "Kevin Durant",
+        "Luguentz Dort"
+      ]
+    },
+    {
+      "id": "2026-12-24-weihnachtsspiele-nba",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "ball",
+      "datum": "2026-12-24",
+      "titel": "Fünf Spiele am Weihnachtstag: Wembanyama, Hartenstein und LeBron",
+      "teaser": "Am 25. Dezember spielt die NBA fünf Spiele. Los geht es um 18 Uhr mit den Knicks gegen die Spurs, OKC spielt in der Nacht in Minnesota.",
+      "text": [
+        "Weihnachten ist in der NBA ein besonderer Tag. Dann spielen die großen Teams und Stars. Viele Fans schauen zu.",
+        "Um 18 Uhr deutscher Zeit beginnen die New York Knicks gegen San Antonio mit Victor Wembanyama. Um 20.30 Uhr empfängt Boston, der Tabellenführer im Osten, die Miami Heat.",
+        "Um 23 Uhr spielen die Los Angeles Lakers mit Luka Dončić gegen Philadelphia mit LeBron James. LeBron spielte viele Jahre für die Lakers.",
+        "In der Nacht zum 26. Dezember, um 2 Uhr, ist OKC mit Isaiah Hartenstein in Minnesota zu Gast. Um 4.30 Uhr folgt Golden State gegen Denver mit Nikola Jokić.",
+        "Die deutschen Spieler aus Charlotte, Orlando und Brooklyn haben an Weihnachten frei. Sie spielen erst wieder am 26. und 27. Dezember."
+      ],
+      "fakten": [
+        "18 Uhr: Knicks – Spurs",
+        "20.30 Uhr: Celtics – Heat",
+        "23 Uhr: Lakers – 76ers",
+        "2 Uhr: Timberwolves – Thunder",
+        "4.30 Uhr: Warriors – Nuggets"
+      ],
+      "quellen": [
+        "NBA.com",
+        "ESPN"
+      ],
+      "tags": [],
+      "teams": [
+        "NYK",
+        "SAS",
+        "BOS",
+        "MIA",
+        "LAL",
+        "PHI",
+        "MIN",
+        "OKC",
+        "GSW",
+        "DEN"
+      ],
+      "spieler": [
+        "Victor Wembanyama",
+        "Luka Dončić",
+        "LeBron James",
+        "Isaiah Hartenstein",
+        "Nikola Jokić"
+      ]
+    },
+    {
+      "id": "2026-12-23-alba-slavia-play-in",
+      "liga": "BCL",
+      "lang": "de",
+      "motiv": "jubel",
+      "datum": "2026-12-23",
+      "titel": "ALBA dreht das Spiel im Schlussviertel – jetzt wartet das Play-In",
+      "teaser": "ALBA BERLIN hat in der Champions League Slavia Prag mit 87:79 geschlagen. Nach drei Vierteln lagen die Berliner noch hinten. Gruppensieger wurde trotzdem Surne Bilbao.",
+      "text": [
+        "Im letzten Gruppenspiel der Champions League empfing ALBA BERLIN den tschechischen Klub Slavia Prag. ALBA gewann 87:79. Es war der fünfte Sieg im sechsten Gruppenspiel.",
+        "Leicht war es aber nicht. Zur Halbzeit führte ALBA 45:36. Im dritten Viertel kam Slavia stark zurück und ging sogar in Führung: Nach drei Vierteln stand es 62:63. Dann traf Joe Wieskamp gleich zu Beginn des Schlussviertels einen Dreier zum 65:63. Mit einem 15:2-Lauf zog ALBA auf 77:65 davon und gewann das letzte Viertel 25:16.",
+        "Bester Werfer bei ALBA war Joe Wieskamp mit 16 Punkten und 3 Dreiern. Malte Delow machte 14 Punkte, Brandon Angel 13 und Sam Griesel 12. Bei Slavia traf Ja'Borri McGhee 26 Punkte.",
+        "Gruppensieger wurde aber Surne Bilbao. Die Spanier gewannen am selben Abend 98:93 gegen Igokea und haben ebenfalls 5 Siege. Den direkten Vergleich hat Bilbao gewonnen: ALBA siegte zu Hause 103:100, verlor aber in Bilbao 75:83. Deshalb ist ALBA Zweiter der Gruppe G.",
+        "Für ALBA geht es im Januar im Play-In weiter. Dort spielen die Gruppenzweiten gegen Gruppendritte. Wer zuerst zwei Spiele gewinnt, kommt ins Achtelfinale. In der Bundesliga spielt ALBA schon am Sonntag in Hamburg."
+      ],
+      "fakten": [
+        "Endstand: ALBA 87, Slavia Prag 79",
+        "Nach drei Vierteln: 62:63",
+        "Schlussviertel: 25:16 für ALBA",
+        "Joe Wieskamp: 16 Punkte, 3 Dreier",
+        "Gruppe G: 1. Bilbao, 2. ALBA (beide 5 Siege, 1 Niederlage)"
+      ],
+      "quellen": [
+        "championsleague.basketball"
+      ],
+      "tags": [],
+      "teams": [
+        "ALBA",
+        "SKS",
+        "BIL",
+        "IGO",
+        "HAM"
+      ],
+      "spieler": []
+    },
+    {
+      "id": "2026-12-23-bayern-olympiakos",
+      "liga": "EL",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-23",
+      "titel": "Bayern chancenlos gegen Spitzenreiter Olympiakos",
+      "teaser": "Der FC Bayern hat in der Euroleague zu Hause 71:94 gegen Olympiakos Piräus verloren. Schon zur Halbzeit lagen die Münchner 16 Punkte hinten.",
+      "text": [
+        "Gegen den Tabellenersten der Euroleague hatte der FC Bayern München keine Chance. Olympiakos Piräus gewann in München mit 94:71.",
+        "Schon das erste Viertel ging klar an die Griechen: 25:14. Zur Halbzeit stand es 47:31 für Olympiakos. Erst im letzten Viertel hielten die Bayern mit, es endete 23:23.",
+        "Bester Werfer des Spiels war Sasha Vezenkov mit 18 Punkten für Olympiakos. Shaquielle McKissic machte 17 Punkte. Bei den Bayern kam Austin Wiley auf 14 Punkte und 9 Rebounds, Andreas Obst traf 11 Punkte.",
+        "Olympiakos bleibt mit 15 Siegen an der Spitze. Die Bayern haben jetzt 5 Siege und 14 Niederlagen und stehen auf Platz 18. In der Bundesliga sind sie dagegen Tabellenführer. Weiter geht es am 26. Dezember in Hagen, am 30. Dezember kommt Beşiktaş Istanbul nach München.",
+        "Auch sonst war in der Euroleague viel los: Virtus Bologna schlug Real Madrid 113:105. Barcelona lag in Villeurbanne nach dem ersten Viertel 13:28 hinten und gewann trotzdem noch 93:85. Carlik Jones machte 33 Punkte für Partizan Belgrad, doch Hapoel Tel Aviv gewann 101:90. Fenerbahçe siegte im Istanbuler Derby bei Beşiktaş 90:71."
+      ],
+      "fakten": [
+        "Endstand: FC Bayern 71, Olympiakos 94",
+        "Halbzeit: 31:47",
+        "Sasha Vezenkov: 18 Punkte",
+        "Austin Wiley (Bayern): 14 Punkte, 9 Rebounds",
+        "Bayern: Platz 18 mit 5 Siegen und 14 Niederlagen"
+      ],
+      "quellen": [
+        "euroleaguebasketball.net"
+      ],
+      "tags": [],
+      "teams": [
+        "FCB",
+        "OLY",
+        "VIR",
+        "RMA",
+        "BAR",
+        "ASV",
+        "PAR",
+        "HTA",
+        "FEN",
+        "BES",
+        "HAG"
+      ],
+      "spieler": []
+    },
+    {
       "id": "2026-12-23-pistons-okc-hartenstein",
       "liga": "NBA",
       "lang": "de",
@@ -7069,64 +7253,6 @@
         "Hannes Steinbach",
         "Moritz Wagner",
         "Isaiah Hartenstein"
-      ]
-    },
-    {
-      "id": "2026-11-27-cup-abend-nach-thanksgiving",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "korb",
-      "datum": "2026-11-27",
-      "tags": [],
-      "titel": "Nach der Thanksgiving-Pause: Großer Cup-Abend in der NBA",
-      "teaser": "Am Donnerstag war in den USA Thanksgiving, die NBA machte Pause. In der Nacht auf Samstag geht es mit elf Spielen im NBA Cup weiter – zwei davon live bei Prime Video.",
-      "text": [
-        "Am Donnerstag gab es kein einziges NBA-Spiel. In den USA war Thanksgiving, ein großer Feiertag. Viele Familien sitzen an diesem Tag zusammen und essen Truthahn.",
-        "In der Nacht auf Samstag wird es dafür richtig voll: Elf Spiele stehen im NBA Cup auf dem Plan. Die Boston Celtics sind im Cup noch ungeschlagen und spielen gegen die Atlanta Hawks um den Gruppensieg. Minnesota hat im Cup drei Siege und keine Niederlage und empfängt Memphis.",
-        "Dallas mit Cooper Flagg spielt in Phoenix sein letztes Gruppenspiel. Die Suns sind schon ausgeschieden. Die New York Knicks haben sechs Spiele in Folge gewonnen und treffen um 1 Uhr deutscher Zeit auf Miami. Um 3:30 Uhr spielen die Lakers bei Victor Wembanyama und den Spurs. Beide Spiele zeigt Prime Video.",
-        "Brooklyn spielt um 1:30 Uhr in Toronto. Moritz Wagner hatte das letzte Spiel der Nets nach vier Minuten angeschlagen verlassen. Die Golden State Warriors sind in Portland zu Gast, wo Deni Avdija gerade die Spurs gestoppt hat."
-      ],
-      "fakten": [
-        "Thanksgiving: Donnerstag, 26.11. – keine NBA-Spiele",
-        "11 Spiele in der Nacht auf Samstag (deutsche Zeit)",
-        "Knicks – Heat: 1:00 Uhr (Prime Video)",
-        "Spurs – Lakers: 3:30 Uhr (Prime Video)",
-        "Raptors – Nets mit Moritz Wagner: 1:30 Uhr",
-        "Celtics – Hawks: 2:00 Uhr, es geht um den Gruppensieg"
-      ],
-      "quellen": [
-        "ESPN",
-        "NBA.com"
-      ],
-      "teams": [
-        "NYK",
-        "MIA",
-        "DET",
-        "MIL",
-        "IND",
-        "PHI",
-        "TOR",
-        "BKN",
-        "BOS",
-        "ATL",
-        "MIN",
-        "MEM",
-        "PHX",
-        "DAL",
-        "SAS",
-        "LAL",
-        "UTA",
-        "DEN",
-        "LAC",
-        "NOP",
-        "POR",
-        "GSW"
-      ],
-      "spieler": [
-        "Cooper Flagg",
-        "Victor Wembanyama",
-        "Moritz Wagner",
-        "Deni Avdija"
       ]
     }
   ]
