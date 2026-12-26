@@ -2,6 +2,42 @@
   "hinweis": "Ältere Artikel, die aus data.json herausgefallen sind. Gleicher Aufbau wie data.json/news. Neueste zuerst; Artikel älter als 4 Wochen werden gelöscht.",
   "news": [
     {
+      "id": "2026-12-24-spurs-nets-aufholjagd",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "block",
+      "datum": "2026-12-24",
+      "titel": "Nur 9 Punkte im ersten Viertel – und trotzdem gewinnen die Spurs",
+      "teaser": "San Antonio hat in Brooklyn 94:90 gewonnen, obwohl die Spurs nach dem ersten Viertel 9:21 hinten lagen. Victor Wembanyama machte 25 Punkte und 16 Rebounds.",
+      "text": [
+        "Die San Antonio Spurs sind das beste Team im Westen. Doch in Brooklyn starteten sie ganz schwach. Im ersten Viertel machten sie nur 9 Punkte. Die Nets führten 21:9.",
+        "Im zweiten Viertel drehten die Spurs auf. Sie machten 35 Punkte und gingen bis zur Halbzeit mit 44:36 in Führung.",
+        "Danach blieb es spannend. Brooklyn kam im letzten Viertel noch einmal heran. Am Ende gewann San Antonio 94:90.",
+        "Victor Wembanyama machte 25 Punkte und 16 Rebounds. Er traf 10 von 13 Freiwürfen. Dylan Harper kam auf 21 Punkte. Bei Brooklyn schaffte Julius Randle 19 Punkte und 14 Rebounds. Moritz Wagner spielte 11 Minuten und machte 4 Punkte."
+      ],
+      "fakten": [
+        "Endstand: Nets 90, Spurs 94",
+        "Erstes Viertel: 21:9 für Brooklyn",
+        "Zweites Viertel: 35:15 für San Antonio",
+        "Victor Wembanyama: 25 Punkte, 16 Rebounds",
+        "Moritz Wagner: 4 Punkte"
+      ],
+      "quellen": [
+        "ESPN"
+      ],
+      "tags": [],
+      "teams": [
+        "SAS",
+        "BKN"
+      ],
+      "spieler": [
+        "Victor Wembanyama",
+        "Dylan Harper",
+        "Julius Randle",
+        "Moritz Wagner"
+      ]
+    },
+    {
       "id": "2026-12-24-nba-bulls-143-jazz",
       "liga": "NBA",
       "lang": "de",
