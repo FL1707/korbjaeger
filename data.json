@@ -1,7 +1,7 @@
 {
-  "aktualisiert": "2026-12-27T06:13:01+01:00",
-  "ausgabe": "Morgenausgabe 2026-12-27",
-  "gruss": "Guten Morgen zur Sonntagsausgabe! Cooper Flagg hat Geschichte geschrieben: Mit 41 Punkten und 15 Assists führte er Dallas zum 117:109 gegen Phoenix. So etwas hat noch nie ein so junger Spieler geschafft. Dennis Schröder machte 20 Punkte beim Sieg der Hornets in Atlanta, Tristan da Silva 17 beim Comeback der Magic. In der Bundesliga gab es eine dicke Überraschung: Der FC Bayern verlor in Hagen 91:93. Heute um 15 Uhr spielt ALBA in Hamburg, und am Abend um 21.30 Uhr ist OKC mit Isaiah Hartenstein in Houston.",
+  "aktualisiert": "2026-12-27T16:05:16+01:00",
+  "ausgabe": "Nachmittagsausgabe 2026-12-27",
+  "gruss": "Hallo zur Sonntag-Nachmittagsausgabe! Um 15 Uhr hat ALBA in Hamburg angefangen, danach spielen Jena gegen Oldenburg (16.30 Uhr) und Bamberg gegen Würzburg (18 Uhr) – die Ergebnisse gibt es in der nächsten Ausgabe. Aus der Nacht ist noch ein Ergebnis dazugekommen: Memphis gewann bei den Clippers klar mit 122:100, Cam Spencer schaffte 20 Punkte und 11 Assists. Heute Abend um 21.30 Uhr spielt OKC mit Isaiah Hartenstein in Houston, später sind Dennis Schröder mit Charlotte in Miami, Moritz Wagner mit Brooklyn bei den Knicks und Tristan da Silva mit Orlando gegen Milwaukee dran.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
@@ -1139,6 +1139,26 @@
       "newsId": "2026-12-27-flagg-41-15-suns"
     },
     {
+      "liga": "NBA",
+      "datum": "2026-12-26",
+      "runde": "Regular Season",
+      "heim": "LAC",
+      "gast": "MEM",
+      "heimPkt": 100,
+      "gastPkt": 122,
+      "bericht": {
+        "text": [
+          "Die Memphis Grizzlies waren in Los Angeles von Anfang an das bessere Team. Schon nach dem ersten Viertel stand es 32:19 für Memphis, zur Halbzeit führten die Gäste mit 68:47.",
+          "Die Clippers kamen danach nicht mehr heran. Memphis gewann am Ende deutlich mit 122:100. Bei Memphis trafen viele verschiedene Spieler – Teamwork pur."
+        ],
+        "highlights": [
+          "Taylor Hendricks: 23 Punkte (10 von 15 aus dem Feld)",
+          "Cam Spencer: 20 Punkte und 11 Assists – ein Double-Double",
+          "Brandon Ingram bester Clipper mit 19 Punkten"
+        ]
+      }
+    },
+    {
       "liga": "BBL",
       "datum": "2026-12-26",
       "runde": "13. Spieltag",
@@ -1424,12 +1444,6 @@
     }
   ],
   "spielplan": [
-    {
-      "liga": "NBA",
-      "zeit": "2026-12-27T04:30:00+01:00",
-      "heim": "LAC",
-      "gast": "MEM"
-    },
     {
       "liga": "BBL",
       "zeit": "2026-12-27T15:00:00+01:00",
@@ -2013,7 +2027,7 @@
   "tabellen": {
     "nbaWest": {
       "name": "NBA West",
-      "stand": "Stand: 27.12., 6 Uhr · nach den Spielen vom 26.12. (US-Zeit), Clippers gegen Memphis lief noch",
+      "stand": "Stand: 27.12., 16 Uhr · nach allen Spielen vom 26.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2046,12 +2060,12 @@
           "n": 8
         },
         {
-          "team": "MIN",
-          "s": 21,
+          "team": "MEM",
+          "s": 22,
           "n": 11
         },
         {
-          "team": "MEM",
+          "team": "MIN",
           "s": 21,
           "n": 11
         },
@@ -2098,7 +2112,7 @@
         {
           "team": "LAC",
           "s": 6,
-          "n": 23
+          "n": 24
         },
         {
           "team": "SAC",
@@ -2109,7 +2123,7 @@
     },
     "nbaOst": {
       "name": "NBA Ost",
-      "stand": "Stand: 27.12., 6 Uhr · nach den Spielen vom 26.12. (US-Zeit), Clippers gegen Memphis lief noch",
+      "stand": "Stand: 27.12., 16 Uhr · nach allen Spielen vom 26.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2205,7 +2219,7 @@
     },
     "bbl": {
       "name": "BBL",
-      "stand": "Stand: 27.12. · nach den Spielen vom 26.12. (13. Spieltag; Hamburg–ALBA, Jena–Oldenburg und Bamberg–Würzburg folgen heute)",
+      "stand": "Stand: 27.12., 16 Uhr · nach den Spielen vom 26.12. (13. Spieltag; Hamburg–ALBA läuft gerade, Jena–Oldenburg und Bamberg–Würzburg folgen heute)",
       "zonen": [
         {
           "von": 1,
@@ -2759,9 +2773,9 @@
       "deutsch": true,
       "favorit": true,
       "stats": {
-        "spiele": 21,
-        "pkt": 8.6,
-        "reb": 3.2,
+        "spiele": 22,
+        "pkt": 8.2,
+        "reb": 3.1,
         "ast": 1.6
       },
       "notiz": "4 Minuten und 2 Assists beim 113:110 gegen New Orleans."
@@ -2773,10 +2787,10 @@
       "deutsch": true,
       "favorit": true,
       "stats": {
-        "spiele": 18,
-        "pkt": 8.5,
+        "spiele": 19,
+        "pkt": 9.1,
         "reb": 2.7,
-        "ast": 4.0
+        "ast": 4.1
       },
       "notiz": "20 Punkte und 5 Assists beim 111:107 in Atlanta, wo er seine ersten NBA-Jahre spielte."
     },
@@ -2801,8 +2815,8 @@
       "position": "Forward",
       "deutsch": true,
       "stats": {
-        "spiele": 27,
-        "pkt": 14.0,
+        "spiele": 28,
+        "pkt": 14.1,
         "reb": 3.7,
         "ast": 1.6
       },
@@ -2814,10 +2828,10 @@
       "position": "Forward",
       "deutsch": true,
       "stats": {
-        "spiele": 9,
-        "pkt": 4.0,
-        "reb": 4.3,
-        "ast": 0.7
+        "spiele": 10,
+        "pkt": 4.2,
+        "reb": 4.4,
+        "ast": 0.6
       },
       "notiz": "6 Punkte und 5 Rebounds beim 111:107 in Atlanta."
     },
