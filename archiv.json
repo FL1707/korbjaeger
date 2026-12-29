@@ -2,6 +2,153 @@
   "hinweis": "Ältere Artikel, die aus data.json herausgefallen sind. Gleicher Aufbau wie data.json/news. Neueste zuerst; Artikel älter als 4 Wochen werden gelöscht.",
   "news": [
     {
+      "id": "2026-12-28-knicks-nets-16-siege",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-28",
+      "titel": "16. Sieg in Folge gegen Brooklyn – Knicks gewinnen das New-York-Derby",
+      "teaser": "Die Knicks schlagen die Nets 115:106. Jalen Brunson und Mikal Bridges machen je 27 Punkte. Moritz Wagner trifft einen Dreier.",
+      "text": [
+        "Im Derby der beiden Teams aus New York haben wieder die Knicks gewonnen. Sie schlugen die Brooklyn Nets mit 115:106. Es war der 16. Sieg der Knicks gegen Brooklyn hintereinander. Die Nets haben seit fast vier Jahren nicht mehr gegen die Knicks gewonnen.",
+        "Zur Halbzeit führten noch die Nets mit 60:56. Im letzten Viertel gelang den Knicks aber ein 21:2-Lauf. Damit war das Spiel entschieden.",
+        "Jalen Brunson und Mikal Bridges machten je 27 Punkte. Karl-Anthony Towns kam auf 24 Punkte und 13 Rebounds. Für die Knicks endete eine Serie von vier Niederlagen.",
+        "Bei den Nets war Julius Randle mit 23 Punkten der Topscorer. Moritz Wagner spielte acht Minuten und machte 3 Punkte mit einem Dreier. In der Nacht auf Mittwoch um 4 Uhr spielen die Nets in Portland."
+      ],
+      "fakten": [
+        "Endstand: Knicks 115, Nets 106",
+        "16. Knicks-Sieg in Folge gegen Brooklyn",
+        "Jalen Brunson und Mikal Bridges: je 27 Punkte",
+        "Karl-Anthony Towns: 24 Punkte, 13 Rebounds",
+        "Moritz Wagner: 3 Punkte in 8 Minuten"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "tags": [],
+      "teams": [
+        "NYK",
+        "BKN",
+        "POR"
+      ],
+      "spieler": [
+        "Jalen Brunson",
+        "Mikal Bridges",
+        "Karl-Anthony Towns",
+        "Julius Randle",
+        "Moritz Wagner"
+      ]
+    },
+    {
+      "id": "2026-12-28-reaves-40-lakers",
+      "liga": "NBA",
+      "lang": "en",
+      "motiv": "wurf",
+      "datum": "2026-12-28",
+      "titel": "40 points! Austin Reaves leads the Lakers",
+      "teaser": "Without Luka Dončić, the Lakers beat Memphis 110:98. Austin Reaves scores 40 points and the fans shout “MVP!”.",
+      "text": [
+        "The Los Angeles Lakers beat the Memphis Grizzlies 110:98. Their star Luka Dončić did not play.",
+        "So Austin Reaves took over. He scored 40 points and had 9 assists. He made four 3-pointers and even a big two-hand dunk.",
+        "It was the sixth time in his career that Reaves scored 40 points or more. Now he is tied with the legend Magic Johnson for 11th place in Lakers history.",
+        "Quentin Grimes added 23 points. In the last minute, the fans shouted “M-V-P!” for Reaves. The Lakers have now beaten Memphis eight times in a row."
+      ],
+      "fakten": [
+        "Final score: Lakers 110, Grizzlies 98",
+        "Austin Reaves: 40 points, 9 assists",
+        "Reaves: 6th game with 40+ points",
+        "Quentin Grimes: 23 points",
+        "Cedric Coward (MEM): 16 points"
+      ],
+      "vokabeln": [
+        {
+          "en": "took over",
+          "de": "übernahm"
+        },
+        {
+          "en": "career",
+          "de": "Laufbahn"
+        },
+        {
+          "en": "tied with",
+          "de": "gleichauf mit"
+        },
+        {
+          "en": "shouted",
+          "de": "riefen"
+        }
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "tags": [],
+      "teams": [
+        "LAL",
+        "MEM"
+      ],
+      "spieler": [
+        "Austin Reaves",
+        "Luka Dončić",
+        "Quentin Grimes",
+        "Cedric Coward"
+      ]
+    },
+    {
+      "id": "2026-12-28-nba-nacht-maxey-murray",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "wurf",
+      "datum": "2026-12-28",
+      "titel": "Maxey 39, Murray 38: Die Nacht der großen Werfer",
+      "teaser": "Tyrese Maxey trifft sieben Dreier, Jamal Murray führt Denver zum vierten Sieg in Folge. Die Spurs gewinnen auch ohne Victor Wembanyama hoch.",
+      "text": [
+        "In der Nacht auf Montag gab es zwölf NBA-Spiele – und viele Spieler mit sehr vielen Punkten.",
+        "Tyrese Maxey machte beim 119:117 der Philadelphia 76ers bei den Clippers 39 Punkte. So viele hatte er in dieser Saison noch nie. Er traf sieben Dreier, zwei davon kurz vor Schluss hintereinander. LeBron James machte eine Pause und schaute von der Bank aus zu.",
+        "Jamal Murray erzielte beim 125:102 der Denver Nuggets gegen Indiana 38 Punkte. Nikola Jokić kam auf 24 Punkte und 12 Assists. Denver hat viermal in Folge gewonnen.",
+        "Die San Antonio Spurs gewannen auch ohne den verletzten Victor Wembanyama 132:96 gegen Atlanta. Dylan Harper (26 Punkte) traf sogar einen Dreier von hinter der Mittellinie. San Antonio hat mit 28 Siegen und 6 Niederlagen die beste Bilanz der Liga.",
+        "Außerdem: Cleveland schlug Washington 123:104 – Donovan Mitchell machte 34 und James Harden 29 Punkte. Utah gewann 122:117 in Sacramento, obwohl Kings-Rookie Darius Acuff Jr. 37 Punkte schaffte. Detroit siegte 104:97 gegen Portland."
+      ],
+      "fakten": [
+        "Tyrese Maxey (PHI): 39 Punkte, 7 Dreier",
+        "Jamal Murray (DEN): 38 Punkte",
+        "Spurs – Hawks 132:96 ohne Wembanyama",
+        "Donovan Mitchell (CLE): 34 Punkte",
+        "Darius Acuff Jr. (SAC): 37 Punkte"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "tags": [],
+      "teams": [
+        "PHI",
+        "LAC",
+        "DEN",
+        "IND",
+        "SAS",
+        "ATL",
+        "CLE",
+        "WAS",
+        "UTA",
+        "SAC",
+        "DET",
+        "POR"
+      ],
+      "spieler": [
+        "Tyrese Maxey",
+        "LeBron James",
+        "Jamal Murray",
+        "Nikola Jokić",
+        "Victor Wembanyama",
+        "Dylan Harper",
+        "Donovan Mitchell",
+        "James Harden",
+        "Darius Acuff Jr."
+      ]
+    },
+    {
       "id": "2026-12-28-bayern-ludwigsburg-vorschau",
       "liga": "BBL",
       "lang": "en",

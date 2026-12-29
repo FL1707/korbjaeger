@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-12-29T06:11:43+01:00",
-  "ausgabe": "Morgenausgabe",
-  "gruss": "Guten Morgen! Der FC Bayern hat das Spitzenspiel gegen Ludwigsburg 96:90 gewonnen – den Comic dazu findest du heute auf der Startseite. In der NBA gewannen die Boston Celtics zum zwölften Mal in Folge, die Warriors verloren ohne Stephen Curry knapp in Phoenix. Heute Nacht um 1 Uhr gibt es ein deutsches Duell: Schröder und Steinbach mit Charlotte gegen Tristan da Silva und Orlando. Im Quiz warten zehn neue Fragen.",
+  "aktualisiert": "2026-12-29T16:30:00+01:00",
+  "ausgabe": "Nachmittagsausgabe",
+  "gruss": "Hallo zur Nachmittagsausgabe! In der Nacht haben die Minnesota Timberwolves noch in Denver gewonnen – Rudy Gobert holte dabei 20 Rebounds. Heute Abend startet die 20. Runde der Euroleague mit Fenerbahçe gegen Panathinaikos, morgen spielt der FC Bayern gegen Beşiktaş. Und um 1 Uhr nachts treffen Schröder und Steinbach mit Charlotte auf Tristan da Silva und Orlando.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
   "quizId": "2026-12-29",
   "zahlDesTages": {
-    "zahl": "12",
-    "text": "Siege in Folge: Die Boston Celtics haben seit dem 29. November kein Spiel mehr verloren."
+    "zahl": "20",
+    "text": "Rebounds holte Rudy Gobert beim 113:101-Sieg der Minnesota Timberwolves in Denver."
   },
   "spielerDerWoche": {
     "name": "Jared McCain",
@@ -421,6 +421,85 @@
   ],
   "news": [
     {
+      "id": "2026-12-29-wolves-gobert-20-rebounds",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "jubel",
+      "datum": "2026-12-29",
+      "titel": "20 Rebounds! Gobert und McDaniels stoppen Denver",
+      "teaser": "Die Minnesota Timberwolves gewinnen in Denver mit 113:101. Rudy Gobert holt 20 Rebounds, Jaden McDaniels macht 25 Punkte.",
+      "text": [
+        "Das letzte NBA-Spiel der Nacht endete erst am Morgen deutscher Zeit. Die Minnesota Timberwolves gewannen bei den Denver Nuggets mit 113:101.",
+        "Beide Teams hatten schon am Abend vorher gespielt. Trotzdem hatte Minnesota viel mehr Energie. Die Wolves führten in der ersten Hälfte mit 25 Punkten. Zur Pause stand es 68:49.",
+        "Jaden McDaniels war mit 25 Punkten bester Werfer. Center Rudy Gobert schaffte ein Double-Double mit 17 Punkten und 20 Rebounds. Einmal traf er sogar einen Wurf von ganz weit draußen. Er dachte zuerst, es sei sein allererster Dreier in der NBA. Doch sein Schuh stand auf der Linie – es zählte nur zwei Punkte.",
+        "Bei Denver machte Nikola Jokić 32 Punkte, aber nur zwei Assists – so wenige wie noch nie in dieser Saison. Jamal Murray kam auf 19 Punkte und 9 Assists. Die Nuggets trafen nur 39 Prozent ihrer Würfe. Damit endete ihre Serie von vier Siegen.",
+        "Minnesota steht im Westen jetzt mit 22 Siegen und 12 Niederlagen auf Platz 4. Denver ist mit 18 Siegen und 13 Niederlagen Siebter. Schon am Donnerstag treffen sich beide Teams wieder, dann in Minnesota."
+      ],
+      "fakten": [
+        "Endstand: Nuggets 101, Timberwolves 113",
+        "Rudy Gobert: 17 Punkte, 20 Rebounds",
+        "Jaden McDaniels: 25 Punkte",
+        "Rebounds: Minnesota 56, Denver 37"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "tags": [],
+      "teams": [
+        "MIN",
+        "DEN"
+      ],
+      "spieler": [
+        "Rudy Gobert",
+        "Jaden McDaniels",
+        "Nikola Jokić",
+        "Jamal Murray"
+      ]
+    },
+    {
+      "id": "2026-12-29-vorschau-euroleague-bayern-besiktas",
+      "liga": "EL",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-29",
+      "titel": "Euroleague zum Jahresende: Bayern empfängt Beşiktaş",
+      "teaser": "Heute und morgen spielt die Euroleague ihre 20. Runde. Der FC Bayern trifft am Mittwoch um 20 Uhr auf Beşiktaş Istanbul. Auch in der Bundesliga geht es weiter.",
+      "text": [
+        "Zwischen Weihnachten und Silvester ist im Basketball viel los. In der Euroleague steht die 20. Runde an. Die Spiele verteilen sich auf Dienstag und Mittwoch.",
+        "Der FC Bayern spielt am Mittwoch um 20 Uhr zu Hause gegen Beşiktaş Istanbul. In der Bundesliga sind die Münchner Tabellenführer. In der Euroleague läuft es dagegen nicht gut: Bayern hat erst 5 von 19 Spielen gewonnen. Beşiktaş hat 6 Siege und ist nur knapp vor den Bayern. Mit einem Sieg könnten die Münchner also gleichziehen.",
+        "Schon heute Abend gibt es ein Spitzenspiel: Fenerbahçe Istanbul empfängt um 18:45 Uhr Panathinaikos Athen. Das ist der Zweite gegen den Dritten der Tabelle. Tabellenführer Olympiakos Piräus spielt am Mittwoch in Villeurbanne.",
+        "Auch die Bundesliga spielt den 14. Spieltag zu Ende. Heute um 18:30 Uhr empfängt Trier den Mitteldeutschen BC. Um 20 Uhr trifft Würzburg auf Jena. Jena ist Tabellenletzter, hat aber am Sonntag nach Verlängerung gegen Oldenburg gewonnen. Am Mittwoch folgen drei weitere Spiele, unter anderem Braunschweig gegen Hamburg."
+      ],
+      "fakten": [
+        "FC Bayern – Beşiktaş: Mittwoch, 20 Uhr",
+        "Bayern in der Euroleague: 5 Siege, 14 Niederlagen",
+        "Beşiktaş: 6 Siege, 13 Niederlagen",
+        "Fenerbahçe – Panathinaikos: Dienstag, 18:45 Uhr"
+      ],
+      "quellen": [
+        "euroleaguebasketball.net",
+        "easycredit-bbl.de"
+      ],
+      "tags": [],
+      "teams": [
+        "FCB",
+        "BES",
+        "FEN",
+        "PAO",
+        "OLY",
+        "ASV",
+        "TRI",
+        "MBC",
+        "WUE",
+        "JEN",
+        "OLD",
+        "BRA",
+        "HAM"
+      ],
+      "spieler": []
+    },
+    {
       "id": "2026-12-29-bayern-ludwigsburg-spitzenspiel",
       "liga": "BBL",
       "lang": "de",
@@ -822,45 +901,6 @@
       "spieler": []
     },
     {
-      "id": "2026-12-28-knicks-nets-16-siege",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "duell",
-      "datum": "2026-12-28",
-      "titel": "16. Sieg in Folge gegen Brooklyn – Knicks gewinnen das New-York-Derby",
-      "teaser": "Die Knicks schlagen die Nets 115:106. Jalen Brunson und Mikal Bridges machen je 27 Punkte. Moritz Wagner trifft einen Dreier.",
-      "text": [
-        "Im Derby der beiden Teams aus New York haben wieder die Knicks gewonnen. Sie schlugen die Brooklyn Nets mit 115:106. Es war der 16. Sieg der Knicks gegen Brooklyn hintereinander. Die Nets haben seit fast vier Jahren nicht mehr gegen die Knicks gewonnen.",
-        "Zur Halbzeit führten noch die Nets mit 60:56. Im letzten Viertel gelang den Knicks aber ein 21:2-Lauf. Damit war das Spiel entschieden.",
-        "Jalen Brunson und Mikal Bridges machten je 27 Punkte. Karl-Anthony Towns kam auf 24 Punkte und 13 Rebounds. Für die Knicks endete eine Serie von vier Niederlagen.",
-        "Bei den Nets war Julius Randle mit 23 Punkten der Topscorer. Moritz Wagner spielte acht Minuten und machte 3 Punkte mit einem Dreier. In der Nacht auf Mittwoch um 4 Uhr spielen die Nets in Portland."
-      ],
-      "fakten": [
-        "Endstand: Knicks 115, Nets 106",
-        "16. Knicks-Sieg in Folge gegen Brooklyn",
-        "Jalen Brunson und Mikal Bridges: je 27 Punkte",
-        "Karl-Anthony Towns: 24 Punkte, 13 Rebounds",
-        "Moritz Wagner: 3 Punkte in 8 Minuten"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "tags": [],
-      "teams": [
-        "NYK",
-        "BKN",
-        "POR"
-      ],
-      "spieler": [
-        "Jalen Brunson",
-        "Mikal Bridges",
-        "Karl-Anthony Towns",
-        "Julius Randle",
-        "Moritz Wagner"
-      ]
-    },
-    {
       "id": "2026-12-28-magic-porter-bucks",
       "liga": "NBA",
       "lang": "en",
@@ -921,114 +961,6 @@
         "Tristan da Silva",
         "Franz Wagner",
         "Dennis Schröder"
-      ]
-    },
-    {
-      "id": "2026-12-28-reaves-40-lakers",
-      "liga": "NBA",
-      "lang": "en",
-      "motiv": "wurf",
-      "datum": "2026-12-28",
-      "titel": "40 points! Austin Reaves leads the Lakers",
-      "teaser": "Without Luka Dončić, the Lakers beat Memphis 110:98. Austin Reaves scores 40 points and the fans shout “MVP!”.",
-      "text": [
-        "The Los Angeles Lakers beat the Memphis Grizzlies 110:98. Their star Luka Dončić did not play.",
-        "So Austin Reaves took over. He scored 40 points and had 9 assists. He made four 3-pointers and even a big two-hand dunk.",
-        "It was the sixth time in his career that Reaves scored 40 points or more. Now he is tied with the legend Magic Johnson for 11th place in Lakers history.",
-        "Quentin Grimes added 23 points. In the last minute, the fans shouted “M-V-P!” for Reaves. The Lakers have now beaten Memphis eight times in a row."
-      ],
-      "fakten": [
-        "Final score: Lakers 110, Grizzlies 98",
-        "Austin Reaves: 40 points, 9 assists",
-        "Reaves: 6th game with 40+ points",
-        "Quentin Grimes: 23 points",
-        "Cedric Coward (MEM): 16 points"
-      ],
-      "vokabeln": [
-        {
-          "en": "took over",
-          "de": "übernahm"
-        },
-        {
-          "en": "career",
-          "de": "Laufbahn"
-        },
-        {
-          "en": "tied with",
-          "de": "gleichauf mit"
-        },
-        {
-          "en": "shouted",
-          "de": "riefen"
-        }
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "tags": [],
-      "teams": [
-        "LAL",
-        "MEM"
-      ],
-      "spieler": [
-        "Austin Reaves",
-        "Luka Dončić",
-        "Quentin Grimes",
-        "Cedric Coward"
-      ]
-    },
-    {
-      "id": "2026-12-28-nba-nacht-maxey-murray",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "wurf",
-      "datum": "2026-12-28",
-      "titel": "Maxey 39, Murray 38: Die Nacht der großen Werfer",
-      "teaser": "Tyrese Maxey trifft sieben Dreier, Jamal Murray führt Denver zum vierten Sieg in Folge. Die Spurs gewinnen auch ohne Victor Wembanyama hoch.",
-      "text": [
-        "In der Nacht auf Montag gab es zwölf NBA-Spiele – und viele Spieler mit sehr vielen Punkten.",
-        "Tyrese Maxey machte beim 119:117 der Philadelphia 76ers bei den Clippers 39 Punkte. So viele hatte er in dieser Saison noch nie. Er traf sieben Dreier, zwei davon kurz vor Schluss hintereinander. LeBron James machte eine Pause und schaute von der Bank aus zu.",
-        "Jamal Murray erzielte beim 125:102 der Denver Nuggets gegen Indiana 38 Punkte. Nikola Jokić kam auf 24 Punkte und 12 Assists. Denver hat viermal in Folge gewonnen.",
-        "Die San Antonio Spurs gewannen auch ohne den verletzten Victor Wembanyama 132:96 gegen Atlanta. Dylan Harper (26 Punkte) traf sogar einen Dreier von hinter der Mittellinie. San Antonio hat mit 28 Siegen und 6 Niederlagen die beste Bilanz der Liga.",
-        "Außerdem: Cleveland schlug Washington 123:104 – Donovan Mitchell machte 34 und James Harden 29 Punkte. Utah gewann 122:117 in Sacramento, obwohl Kings-Rookie Darius Acuff Jr. 37 Punkte schaffte. Detroit siegte 104:97 gegen Portland."
-      ],
-      "fakten": [
-        "Tyrese Maxey (PHI): 39 Punkte, 7 Dreier",
-        "Jamal Murray (DEN): 38 Punkte",
-        "Spurs – Hawks 132:96 ohne Wembanyama",
-        "Donovan Mitchell (CLE): 34 Punkte",
-        "Darius Acuff Jr. (SAC): 37 Punkte"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "tags": [],
-      "teams": [
-        "PHI",
-        "LAC",
-        "DEN",
-        "IND",
-        "SAS",
-        "ATL",
-        "CLE",
-        "WAS",
-        "UTA",
-        "SAC",
-        "DET",
-        "POR"
-      ],
-      "spieler": [
-        "Tyrese Maxey",
-        "LeBron James",
-        "Jamal Murray",
-        "Nikola Jokić",
-        "Victor Wembanyama",
-        "Dylan Harper",
-        "Donovan Mitchell",
-        "James Harden",
-        "Darius Acuff Jr."
       ]
     }
   ],
@@ -1094,6 +1026,28 @@
           "Devin Booker (PHX): 32 Punkte",
           "Dejounte Murray (PHX): 23 Punkte",
           "Georges Niang (GSW): 17 Punkte"
+        ]
+      }
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-12-28",
+      "runde": "Regular Season",
+      "heim": "DEN",
+      "gast": "MIN",
+      "heimPkt": 101,
+      "gastPkt": 113,
+      "newsId": "2026-12-29-wolves-gobert-20-rebounds",
+      "bericht": {
+        "text": [
+          "Minnesota war in Denver von Beginn an stärker und führte in der ersten Hälfte schon mit 25 Punkten. Zur Pause stand es 68:49 für die Timberwolves.",
+          "Im letzten Viertel kamen die Nuggets noch auf sieben Punkte heran. Doch Rudy Gobert traf einen weiten Wurf, und Minnesota brachte den Sieg nach Hause. Denvers Serie von vier Siegen ist damit vorbei."
+        ],
+        "highlights": [
+          "Jaden McDaniels (MIN): 25 Punkte",
+          "Rudy Gobert (MIN): 17 Punkte, 20 Rebounds",
+          "Nikola Jokić (DEN): 32 Punkte",
+          "Minnesota holte 56 Rebounds, Denver nur 37"
         ]
       }
     },
@@ -1780,12 +1734,6 @@
   ],
   "spielplan": [
     {
-      "liga": "NBA",
-      "zeit": "2026-12-29T04:30:00+01:00",
-      "heim": "DEN",
-      "gast": "MIN"
-    },
-    {
       "liga": "BBL",
       "zeit": "2026-12-29T18:30:00+01:00",
       "heim": "TRI",
@@ -2346,7 +2294,7 @@
   "tabellen": {
     "nbaWest": {
       "name": "NBA West",
-      "stand": "Stand: 29.12., 6 Uhr · nach den Spielen vom 28.12. (US-Zeit), Denver gegen Minnesota lief noch",
+      "stand": "Stand: 29.12., 16 Uhr · nach allen Spielen vom 28.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2379,13 +2327,13 @@
           "n": 9
         },
         {
-          "team": "MEM",
+          "team": "MIN",
           "s": 22,
           "n": 12
         },
         {
-          "team": "MIN",
-          "s": 21,
+          "team": "MEM",
+          "s": 22,
           "n": 12
         },
         {
@@ -2396,7 +2344,7 @@
         {
           "team": "DEN",
           "s": 18,
-          "n": 12
+          "n": 13
         },
         {
           "team": "OKC",
@@ -2442,7 +2390,7 @@
     },
     "nbaOst": {
       "name": "NBA Ost",
-      "stand": "Stand: 29.12., 6 Uhr · nach den Spielen vom 28.12. (US-Zeit), Denver gegen Minnesota lief noch",
+      "stand": "Stand: 29.12., 16 Uhr · nach allen Spielen vom 28.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -3212,10 +3160,10 @@
       "nummer": "15",
       "position": "Center",
       "stats": {
-        "spiele": 30,
-        "pkt": 23.3,
-        "reb": 10.0,
-        "ast": 9.2
+        "spiele": 31,
+        "pkt": 23.5,
+        "reb": 9.9,
+        "ast": 8.9
       },
       "notiz": "22 Punkte, 14 Rebounds und 14 Assists beim 116:108 an Weihnachten in Golden State – sein 205. Triple-Double."
     },
@@ -4636,6 +4584,16 @@
       "newsId": "2026-12-29-warriors-suns-williams"
     },
     {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-12-28",
+      "titel": "Rudy Gobert",
+      "team": "MIN",
+      "wert": "20 Rebounds",
+      "grund": "Der Center von Minnesota holte in Denver 20 Rebounds. Die ganze Mannschaft der Nuggets kam zusammen nur auf 37. Dazu machte er 17 Punkte.",
+      "newsId": "2026-12-29-wolves-gobert-20-rebounds"
+    },
+    {
       "art": "spiel",
       "liga": "BBL",
       "datum": "2026-12-28",
@@ -4654,15 +4612,6 @@
       "wert": "7 Dreier",
       "grund": "Mit 28 Punkten führte er Boston zum zwölften Sieg in Folge. Keine andere NBA-Mannschaft hat gerade eine so lange Serie.",
       "newsId": "2026-12-29-celtics-pritchard-12-siege"
-    },
-    {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-12-28",
-      "titel": "Jakob Poeltl",
-      "team": "TOR",
-      "wert": "10 von 11",
-      "grund": "Der Center aus Österreich verfehlte gegen New Orleans nur einen einzigen Wurf und machte 20 Punkte."
     },
     {
       "art": "spieler",
