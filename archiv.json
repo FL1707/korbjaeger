@@ -2,6 +2,98 @@
   "hinweis": "Ältere Artikel, die aus data.json herausgefallen sind. Gleicher Aufbau wie data.json/news. Neueste zuerst; Artikel älter als 4 Wochen werden gelöscht.",
   "news": [
     {
+      "id": "2026-12-29-wolves-gobert-20-rebounds",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "jubel",
+      "datum": "2026-12-29",
+      "titel": "20 Rebounds! Gobert und McDaniels stoppen Denver",
+      "teaser": "Die Minnesota Timberwolves gewinnen in Denver mit 113:101. Rudy Gobert holt 20 Rebounds, Jaden McDaniels macht 25 Punkte.",
+      "text": [
+        "Das letzte NBA-Spiel der Nacht endete erst am Morgen deutscher Zeit. Die Minnesota Timberwolves gewannen bei den Denver Nuggets mit 113:101.",
+        "Beide Teams hatten schon am Abend vorher gespielt. Trotzdem hatte Minnesota viel mehr Energie. Die Wolves führten in der ersten Hälfte mit 25 Punkten. Zur Pause stand es 68:49.",
+        "Jaden McDaniels war mit 25 Punkten bester Werfer. Center Rudy Gobert schaffte ein Double-Double mit 17 Punkten und 20 Rebounds. Einmal traf er sogar einen Wurf von ganz weit draußen. Er dachte zuerst, es sei sein allererster Dreier in der NBA. Doch sein Schuh stand auf der Linie – es zählte nur zwei Punkte.",
+        "Bei Denver machte Nikola Jokić 32 Punkte, aber nur zwei Assists – so wenige wie noch nie in dieser Saison. Jamal Murray kam auf 19 Punkte und 9 Assists. Die Nuggets trafen nur 39 Prozent ihrer Würfe. Damit endete ihre Serie von vier Siegen.",
+        "Minnesota steht im Westen jetzt mit 22 Siegen und 12 Niederlagen auf Platz 4. Denver ist mit 18 Siegen und 13 Niederlagen Siebter. Schon am Donnerstag treffen sich beide Teams wieder, dann in Minnesota."
+      ],
+      "fakten": [
+        "Endstand: Nuggets 101, Timberwolves 113",
+        "Rudy Gobert: 17 Punkte, 20 Rebounds",
+        "Jaden McDaniels: 25 Punkte",
+        "Rebounds: Minnesota 56, Denver 37"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "tags": [],
+      "teams": [
+        "MIN",
+        "DEN"
+      ],
+      "spieler": [
+        "Rudy Gobert",
+        "Jaden McDaniels",
+        "Nikola Jokić",
+        "Jamal Murray"
+      ]
+    },
+    {
+      "id": "2026-12-29-celtics-pritchard-12-siege",
+      "liga": "NBA",
+      "lang": "en",
+      "motiv": "wurf",
+      "datum": "2026-12-29",
+      "titel": "Twelve wins in a row! Pritchard makes 7 threes for Boston",
+      "teaser": "The Boston Celtics beat the Cleveland Cavaliers 134:120. Payton Pritchard scores 28 points. Boston has not lost a game since November 29.",
+      "text": [
+        "The Boston Celtics are on fire. They beat the Cleveland Cavaliers 134:120. It was their 12th win in a row. No other NBA team has a longer winning streak right now.",
+        "Payton Pritchard came off the bench and scored 28 points. He made 7 three-pointers. Jayson Tatum scored 22 points. Paul George had 20 points and 6 assists.",
+        "The game was close for a long time. Before the last quarter, Boston was only 2 points ahead. Then the Celtics made five threes in a short time and pulled away.",
+        "Boston made 21 three-pointers in the game. Donovan Mitchell scored 24 points for Cleveland. The Celtics are first in the East with 24 wins and 8 losses. Next, they play in Chicago."
+      ],
+      "fakten": [
+        "Final score: Celtics 134, Cavaliers 120",
+        "Payton Pritchard: 28 points, 7 threes",
+        "Celtics: 12 wins in a row",
+        "Boston: 21 three-pointers in one game"
+      ],
+      "vokabeln": [
+        {
+          "en": "on fire",
+          "de": "richtig heiß, in Topform"
+        },
+        {
+          "en": "winning streak",
+          "de": "Siegesserie"
+        },
+        {
+          "en": "to come off the bench",
+          "de": "von der Bank kommen, eingewechselt werden"
+        },
+        {
+          "en": "to pull away",
+          "de": "davonziehen"
+        }
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "tags": [],
+      "teams": [
+        "BOS",
+        "CLE",
+        "CHI"
+      ],
+      "spieler": [
+        "Payton Pritchard",
+        "Jayson Tatum",
+        "Paul George",
+        "Donovan Mitchell"
+      ]
+    },
+    {
       "id": "2026-12-29-vorschau-hornets-magic-deutsche",
       "liga": "NBA",
       "lang": "de",

@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-12-30T06:14:00+01:00",
-  "ausgabe": "Morgenausgabe",
-  "gruss": "Guten Morgen zur Morgenausgabe! Shai Gilgeous-Alexander ist zurück und hat gleich 40 Punkte gegen Milwaukee gemacht. Im deutschen Duell gewann Charlotte mit Dennis Schröder und Hannes Steinbach klar gegen Tristan da Silvas Magic. Heute um 20 Uhr spielt der FC Bayern in der Euroleague gegen Beşiktaş, und morgen um 14 Uhr empfängt ALBA zum Jahresabschluss Rostock.",
+  "aktualisiert": "2026-12-30T16:06:00+01:00",
+  "ausgabe": "Nachmittagsausgabe",
+  "gruss": "Hallo zur Nachmittagsausgabe! In der Nacht gab es noch drei Spiele an der Westküste: LeBron James schaffte am Abend vor seinem 42. Geburtstag ein Triple-Double, und Luka Dončić machte bei seiner Rückkehr 40 Punkte. Heute Abend um 20 Uhr spielt der FC Bayern in der Euroleague gegen Beşiktaş, und morgen um 14 Uhr empfängt ALBA zum Jahresabschluss Rostock.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
   "quizId": "2026-12-30",
   "zahlDesTages": {
-    "zahl": "4 von 32",
-    "text": "Dreiern trafen die Orlando Magic bei der 79:102-Niederlage in Charlotte."
+    "zahl": "7 von 7",
+    "text": "Dreiern traf Quentin Grimes beim 131:113 der Lakers gegen Houston – kein einziger ging daneben."
   },
   "spielerDerWoche": {
     "name": "Jared McCain",
@@ -421,6 +421,111 @@
   ],
   "news": [
     {
+      "id": "2026-12-30-lebron-triple-double-42",
+      "liga": "NBA",
+      "lang": "en",
+      "motiv": "jubel",
+      "datum": "2026-12-30",
+      "titel": "A record the night before his birthday: LeBron James gets a triple-double",
+      "teaser": "LeBron James has 16 points, 10 rebounds and 11 assists. The Philadelphia 76ers win 128:85 in Sacramento. Today LeBron turns 42.",
+      "text": [
+        "LeBron James plays for the Philadelphia 76ers this season. On Tuesday night, the Sixers played in Sacramento against the Kings. It was LeBron's last game at the age of 41. Today, on December 30, he turns 42.",
+        "LeBron had 16 points, 10 rebounds and 11 assists. That is a triple-double. Nobody in the NBA has ever had a triple-double at an older age. He broke his own record from November.",
+        "The game was over very early. After the first quarter, Philadelphia was ahead 33:11. At half-time it was 62:32. The Sixers won 128:85.",
+        "Dominick Barlow was the best scorer for Philadelphia with 22 points. Joel Embiid and Tyrese Maxey had 18 points each. The Kings have now lost five games in a row."
+      ],
+      "fakten": [
+        "Final score: Kings 85, 76ers 128",
+        "LeBron James: 16 points, 10 rebounds, 11 assists",
+        "Oldest player with a triple-double in NBA history",
+        "Dominick Barlow: 22 points"
+      ],
+      "vokabeln": [
+        {
+          "en": "birthday",
+          "de": "Geburtstag"
+        },
+        {
+          "en": "record",
+          "de": "Rekord"
+        },
+        {
+          "en": "older",
+          "de": "älter"
+        },
+        {
+          "en": "ahead",
+          "de": "vorne, in Führung"
+        }
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "tags": [],
+      "teams": [
+        "PHI",
+        "SAC"
+      ],
+      "spieler": [
+        "LeBron James",
+        "Dominick Barlow",
+        "Joel Embiid",
+        "Tyrese Maxey",
+        "VJ Edgecombe",
+        "Malik Monk",
+        "Darius Acuff Jr."
+      ]
+    },
+    {
+      "id": "2026-12-30-lakers-doncic-grimes-blazers-nets",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "wurf",
+      "datum": "2026-12-30",
+      "titel": "Luka ist zurück mit 40 Punkten – Grimes trifft 7 von 7 Dreiern",
+      "teaser": "Die Lakers schlagen Houston 131:113. Luka Dončić macht 40 Punkte, Quentin Grimes wirft keinen einzigen Dreier daneben. Moritz Wagner verliert mit Brooklyn in Portland.",
+      "text": [
+        "Luka Dončić hatte zwei Spiele gefehlt, auch am ersten Weihnachtstag. Gegen die Houston Rockets war er wieder dabei. Schon im ersten Viertel machte er 18 Punkte. Am Ende waren es 40 Punkte und 10 Assists. Die Lakers gewannen 131:113.",
+        "Es war schon sein elftes Spiel mit mindestens 40 Punkten in dieser Saison. So oft hat das kein anderer NBA-Spieler geschafft. Und das, obwohl Luka erst 26 Spiele gemacht hat.",
+        "Noch genauer zielte Quentin Grimes: Er warf sieben Dreier – und alle sieben gingen rein! Er kam auf 21 Punkte. Die Lakers sind jetzt Zweiter im Westen, Houston ist Dritter.",
+        "In Portland gewannen die Trail Blazers 132:118 gegen die Brooklyn Nets. Damian Lillard spielte nach 14 Spielen Pause wieder mit und machte 24 Punkte. Am besten war Deni Avdija mit 34 Punkten. Moritz Wagner kam bei den Nets auf 6 Punkte und 4 Rebounds in elf Minuten."
+      ],
+      "fakten": [
+        "Endstand: Lakers 131, Rockets 113",
+        "Luka Dončić: 40 Punkte, 10 Assists, 6 Dreier",
+        "Quentin Grimes: 7 von 7 Dreiern",
+        "Blazers 132, Nets 118 – Moritz Wagner: 6 Punkte, 4 Rebounds"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "tags": [],
+      "teams": [
+        "LAL",
+        "HOU",
+        "POR",
+        "BKN"
+      ],
+      "spieler": [
+        "Luka Dončić",
+        "Quentin Grimes",
+        "Austin Reaves",
+        "Walker Kessler",
+        "Alperen Sengun",
+        "Reed Sheppard",
+        "Kevin Durant",
+        "Deni Avdija",
+        "Damian Lillard",
+        "Jrue Holiday",
+        "Donovan Clingan",
+        "Julius Randle",
+        "Jordan Poole",
+        "Moritz Wagner"
+      ]
+    },
+    {
       "id": "2026-12-30-okc-sga-40-bucks",
       "liga": "NBA",
       "lang": "de",
@@ -706,43 +811,6 @@
       "spieler": []
     },
     {
-      "id": "2026-12-29-wolves-gobert-20-rebounds",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "jubel",
-      "datum": "2026-12-29",
-      "titel": "20 Rebounds! Gobert und McDaniels stoppen Denver",
-      "teaser": "Die Minnesota Timberwolves gewinnen in Denver mit 113:101. Rudy Gobert holt 20 Rebounds, Jaden McDaniels macht 25 Punkte.",
-      "text": [
-        "Das letzte NBA-Spiel der Nacht endete erst am Morgen deutscher Zeit. Die Minnesota Timberwolves gewannen bei den Denver Nuggets mit 113:101.",
-        "Beide Teams hatten schon am Abend vorher gespielt. Trotzdem hatte Minnesota viel mehr Energie. Die Wolves führten in der ersten Hälfte mit 25 Punkten. Zur Pause stand es 68:49.",
-        "Jaden McDaniels war mit 25 Punkten bester Werfer. Center Rudy Gobert schaffte ein Double-Double mit 17 Punkten und 20 Rebounds. Einmal traf er sogar einen Wurf von ganz weit draußen. Er dachte zuerst, es sei sein allererster Dreier in der NBA. Doch sein Schuh stand auf der Linie – es zählte nur zwei Punkte.",
-        "Bei Denver machte Nikola Jokić 32 Punkte, aber nur zwei Assists – so wenige wie noch nie in dieser Saison. Jamal Murray kam auf 19 Punkte und 9 Assists. Die Nuggets trafen nur 39 Prozent ihrer Würfe. Damit endete ihre Serie von vier Siegen.",
-        "Minnesota steht im Westen jetzt mit 22 Siegen und 12 Niederlagen auf Platz 4. Denver ist mit 18 Siegen und 13 Niederlagen Siebter. Schon am Donnerstag treffen sich beide Teams wieder, dann in Minnesota."
-      ],
-      "fakten": [
-        "Endstand: Nuggets 101, Timberwolves 113",
-        "Rudy Gobert: 17 Punkte, 20 Rebounds",
-        "Jaden McDaniels: 25 Punkte",
-        "Rebounds: Minnesota 56, Denver 37"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "tags": [],
-      "teams": [
-        "MIN",
-        "DEN"
-      ],
-      "spieler": [
-        "Rudy Gobert",
-        "Jaden McDaniels",
-        "Nikola Jokić",
-        "Jamal Murray"
-      ]
-    },
-    {
       "id": "2026-12-29-vorschau-euroleague-bayern-besiktas",
       "liga": "EL",
       "lang": "de",
@@ -862,61 +930,6 @@
       ]
     },
     {
-      "id": "2026-12-29-celtics-pritchard-12-siege",
-      "liga": "NBA",
-      "lang": "en",
-      "motiv": "wurf",
-      "datum": "2026-12-29",
-      "titel": "Twelve wins in a row! Pritchard makes 7 threes for Boston",
-      "teaser": "The Boston Celtics beat the Cleveland Cavaliers 134:120. Payton Pritchard scores 28 points. Boston has not lost a game since November 29.",
-      "text": [
-        "The Boston Celtics are on fire. They beat the Cleveland Cavaliers 134:120. It was their 12th win in a row. No other NBA team has a longer winning streak right now.",
-        "Payton Pritchard came off the bench and scored 28 points. He made 7 three-pointers. Jayson Tatum scored 22 points. Paul George had 20 points and 6 assists.",
-        "The game was close for a long time. Before the last quarter, Boston was only 2 points ahead. Then the Celtics made five threes in a short time and pulled away.",
-        "Boston made 21 three-pointers in the game. Donovan Mitchell scored 24 points for Cleveland. The Celtics are first in the East with 24 wins and 8 losses. Next, they play in Chicago."
-      ],
-      "fakten": [
-        "Final score: Celtics 134, Cavaliers 120",
-        "Payton Pritchard: 28 points, 7 threes",
-        "Celtics: 12 wins in a row",
-        "Boston: 21 three-pointers in one game"
-      ],
-      "vokabeln": [
-        {
-          "en": "on fire",
-          "de": "richtig heiß, in Topform"
-        },
-        {
-          "en": "winning streak",
-          "de": "Siegesserie"
-        },
-        {
-          "en": "to come off the bench",
-          "de": "von der Bank kommen, eingewechselt werden"
-        },
-        {
-          "en": "to pull away",
-          "de": "davonziehen"
-        }
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "tags": [],
-      "teams": [
-        "BOS",
-        "CLE",
-        "CHI"
-      ],
-      "spieler": [
-        "Payton Pritchard",
-        "Jayson Tatum",
-        "Paul George",
-        "Donovan Mitchell"
-      ]
-    },
-    {
       "id": "2026-12-29-alba-rostock-silvester",
       "liga": "BBL",
       "lang": "de",
@@ -953,6 +966,73 @@
     }
   ],
   "ergebnisse": [
+    {
+      "liga": "NBA",
+      "datum": "2026-12-29",
+      "runde": "Regular Season",
+      "heim": "POR",
+      "gast": "BKN",
+      "heimPkt": 132,
+      "gastPkt": 118,
+      "info": "mit M. Wagner",
+      "newsId": "2026-12-30-lakers-doncic-grimes-blazers-nets",
+      "bericht": {
+        "text": [
+          "Portland führte schon zur Pause 71:58 und gab die Führung nicht mehr ab. Damian Lillard spielte nach 14 Spielen Pause wieder mit und machte in 26 Minuten 24 Punkte.",
+          "Moritz Wagner kam bei Brooklyn in elf Minuten auf 6 Punkte und 4 Rebounds. Für Portland endete eine Serie von vier Niederlagen."
+        ],
+        "highlights": [
+          "Deni Avdija (POR): 34 Punkte, 13 von 18 Würfen",
+          "Damian Lillard (POR): 24 Punkte bei seiner Rückkehr",
+          "Julius Randle (BKN): 26 Punkte",
+          "Moritz Wagner (BKN): 6 Punkte, 4 Rebounds"
+        ]
+      }
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-12-29",
+      "runde": "Regular Season",
+      "heim": "SAC",
+      "gast": "PHI",
+      "heimPkt": 85,
+      "gastPkt": 128,
+      "newsId": "2026-12-30-lebron-triple-double-42",
+      "bericht": {
+        "text": [
+          "Philadelphia führte schon nach dem ersten Viertel 33:11 und zur Pause 62:32. Im letzten Viertel lagen die Sixers sogar 51 Punkte vorne.",
+          "LeBron James schaffte am Abend vor seinem 42. Geburtstag ein Triple-Double – so alt war noch nie ein Spieler dabei."
+        ],
+        "highlights": [
+          "LeBron James (PHI): 16 Punkte, 10 Rebounds, 11 Assists",
+          "Dominick Barlow (PHI): 22 Punkte",
+          "Joel Embiid und Tyrese Maxey (PHI): je 18 Punkte",
+          "Sacramento: fünfte Niederlage in Folge"
+        ]
+      }
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-12-29",
+      "runde": "Regular Season",
+      "heim": "LAL",
+      "gast": "HOU",
+      "heimPkt": 131,
+      "gastPkt": 113,
+      "newsId": "2026-12-30-lakers-doncic-grimes-blazers-nets",
+      "bericht": {
+        "text": [
+          "Luka Dončić war nach zwei Spielen Pause zurück und machte schon im ersten Viertel 18 Punkte. Nach der Pause zogen die Lakers mit einem 9:0-Lauf davon.",
+          "Quentin Grimes traf alle sieben Dreier, die er warf."
+        ],
+        "highlights": [
+          "Luka Dončić (LAL): 40 Punkte, 10 Assists",
+          "Quentin Grimes (LAL): 21 Punkte, 7 von 7 Dreiern",
+          "Alperen Sengun (HOU): 28 Punkte",
+          "Reed Sheppard (HOU): 23 Punkte, 7 von 9 Dreiern"
+        ]
+      }
+    },
     {
       "liga": "NBA",
       "datum": "2026-12-29",
@@ -1695,25 +1775,6 @@
   ],
   "spielplan": [
     {
-      "liga": "NBA",
-      "zeit": "2026-12-30T04:00:00+01:00",
-      "heim": "POR",
-      "gast": "BKN",
-      "info": "mit M. Wagner"
-    },
-    {
-      "liga": "NBA",
-      "zeit": "2026-12-30T04:00:00+01:00",
-      "heim": "SAC",
-      "gast": "PHI"
-    },
-    {
-      "liga": "NBA",
-      "zeit": "2026-12-30T04:30:00+01:00",
-      "heim": "LAL",
-      "gast": "HOU"
-    },
-    {
       "liga": "BBL",
       "zeit": "2026-12-30T18:30:00+01:00",
       "heim": "BRA",
@@ -2266,7 +2327,7 @@
   "tabellen": {
     "nbaWest": {
       "name": "NBA West",
-      "stand": "Stand: 30.12., 6 Uhr · nach den Spielen vom 29.12. (US-Zeit), drei Spiele liefen noch",
+      "stand": "Stand: 30.12., 16 Uhr · nach allen Spielen vom 29.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2290,13 +2351,13 @@
         },
         {
           "team": "LAL",
-          "s": 24,
+          "s": 25,
           "n": 8
         },
         {
           "team": "HOU",
           "s": 22,
-          "n": 9
+          "n": 10
         },
         {
           "team": "MIN",
@@ -2325,7 +2386,7 @@
         },
         {
           "team": "POR",
-          "s": 17,
+          "s": 18,
           "n": 15
         },
         {
@@ -2356,13 +2417,13 @@
         {
           "team": "SAC",
           "s": 4,
-          "n": 26
+          "n": 27
         }
       ]
     },
     "nbaOst": {
       "name": "NBA Ost",
-      "stand": "Stand: 30.12., 6 Uhr · nach den Spielen vom 29.12. (US-Zeit), drei Spiele liefen noch",
+      "stand": "Stand: 30.12., 16 Uhr · nach allen Spielen vom 29.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2386,7 +2447,7 @@
         },
         {
           "team": "PHI",
-          "s": 21,
+          "s": 22,
           "n": 11
         },
         {
@@ -2442,7 +2503,7 @@
         {
           "team": "BKN",
           "s": 12,
-          "n": 20
+          "n": 21
         },
         {
           "team": "WAS",
@@ -2969,10 +3030,10 @@
       "position": "Guard",
       "favorit": true,
       "stats": {
-        "spiele": 30,
-        "pkt": 30.7,
+        "spiele": 31,
+        "pkt": 31.0,
         "reb": 4.1,
-        "ast": 5.2
+        "ast": 5.3
       },
       "notiz": "40 Punkte bei seiner Rückkehr beim 116:104 gegen Milwaukee – 17 von 25 Würfen."
     },
@@ -3012,12 +3073,12 @@
       "deutsch": true,
       "favorit": true,
       "stats": {
-        "spiele": 23,
-        "pkt": 8.0,
+        "spiele": 24,
+        "pkt": 7.9,
         "reb": 3.0,
-        "ast": 1.6
+        "ast": 1.5
       },
-      "notiz": "3 Punkte in 8 Minuten bei der 106:115-Niederlage der Nets gegen die Knicks."
+      "notiz": "6 Punkte und 4 Rebounds in elf Minuten bei der 118:132-Niederlage in Portland."
     },
     {
       "name": "Dennis Schröder",
@@ -3026,8 +3087,8 @@
       "deutsch": true,
       "favorit": true,
       "stats": {
-        "spiele": 20,
-        "pkt": 9.5,
+        "spiele": 21,
+        "pkt": 9.7,
         "reb": 2.7,
         "ast": 4.2
       },
@@ -3040,9 +3101,9 @@
       "position": "Center",
       "deutsch": true,
       "stats": {
-        "spiele": 29,
-        "pkt": 8.6,
-        "reb": 11.0,
+        "spiele": 30,
+        "pkt": 8.8,
+        "reb": 10.9,
         "ast": 3.5
       },
       "notiz": "16 Punkte und 8 Rebounds beim 116:104 gegen Milwaukee, dabei traf er 7 von 8 Würfen."
@@ -3054,9 +3115,9 @@
       "position": "Forward",
       "deutsch": true,
       "stats": {
-        "spiele": 29,
-        "pkt": 14.1,
-        "reb": 3.7,
+        "spiele": 30,
+        "pkt": 14.0,
+        "reb": 3.8,
         "ast": 1.6
       },
       "notiz": "10 Punkte und 8 Rebounds bei der 79:102-Niederlage der Magic in Charlotte."
@@ -3067,9 +3128,9 @@
       "position": "Forward",
       "deutsch": true,
       "stats": {
-        "spiele": 11,
-        "pkt": 4.2,
-        "reb": 4.6,
+        "spiele": 12,
+        "pkt": 3.8,
+        "reb": 4.4,
         "ast": 0.7
       },
       "notiz": "Spielte vier Minuten beim 102:79 der Hornets gegen Orlando."
@@ -3080,12 +3141,12 @@
       "nummer": "23",
       "position": "Forward",
       "stats": {
-        "spiele": 24,
-        "pkt": 18.1,
-        "reb": 6.6,
-        "ast": 6.5
+        "spiele": 25,
+        "pkt": 18.0,
+        "reb": 6.8,
+        "ast": 6.7
       },
-      "notiz": "24 Punkte und 12 Rebounds beim 126:104 bei den Lakers – sein 21. Weihnachtsspiel, Rekord."
+      "notiz": "Triple-Double mit 16 Punkten, 10 Rebounds und 11 Assists beim 128:85 in Sacramento – Altersrekord am Abend vor seinem 42. Geburtstag."
     },
     {
       "name": "Jalen Brunson",
@@ -3106,12 +3167,12 @@
       "nummer": "77",
       "position": "Guard",
       "stats": {
-        "spiele": 25,
-        "pkt": 36.0,
-        "reb": 6.5,
-        "ast": 7.8
+        "spiele": 26,
+        "pkt": 36.2,
+        "reb": 6.3,
+        "ast": 7.9
       },
-      "notiz": "Fehlte krank beim 104:126 gegen Philadelphia."
+      "notiz": "40 Punkte und 10 Assists bei seiner Rückkehr beim 131:113 gegen Houston – schon sein elftes 40-Punkte-Spiel der Saison."
     },
     {
       "name": "Anthony Edwards",
@@ -3145,9 +3206,9 @@
       "nummer": "1",
       "position": "Center",
       "stats": {
-        "spiele": 30,
-        "pkt": 31.9,
-        "reb": 12.7,
+        "spiele": 31,
+        "pkt": 31.7,
+        "reb": 12.5,
         "ast": 2.9
       },
       "notiz": "25 Punkte, 9 Rebounds und 7 Blocks beim 123:104 in Memphis."
@@ -3158,12 +3219,12 @@
       "nummer": "0",
       "position": "Guard",
       "stats": {
-        "spiele": 18,
-        "pkt": 20.9,
-        "reb": 3.2,
+        "spiele": 19,
+        "pkt": 21.1,
+        "reb": 3.1,
         "ast": 4.2
       },
-      "notiz": "Fehlte beim 111:120 gegen Denver. Deni Avdija machte 25 Punkte für Portland."
+      "notiz": "Nach 14 Spielen Pause zurück: 24 Punkte in 26 Minuten beim 132:118 gegen Brooklyn."
     }
   ],
   "rekorde": [
@@ -4559,31 +4620,31 @@
       "art": "spieler",
       "liga": "NBA",
       "datum": "2026-12-29",
-      "titel": "Shai Gilgeous-Alexander",
-      "team": "OKC",
+      "titel": "LeBron James",
+      "team": "PHI",
+      "wert": "16-10-11",
+      "grund": "Am Abend vor seinem 42. Geburtstag schaffte er ein Triple-Double. So alt war noch nie ein NBA-Spieler dabei – er brach seinen eigenen Rekord aus dem November.",
+      "newsId": "2026-12-30-lebron-triple-double-42"
+    },
+    {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-12-29",
+      "titel": "Quentin Grimes",
+      "team": "LAL",
+      "wert": "7 von 7 Dreiern",
+      "grund": "Er warf sieben Dreier und traf jeden einzelnen. Eine perfekte Quote bei so vielen Versuchen ist sehr selten.",
+      "newsId": "2026-12-30-lakers-doncic-grimes-blazers-nets"
+    },
+    {
+      "art": "spieler",
+      "liga": "NBA",
+      "datum": "2026-12-29",
+      "titel": "Luka Dončić",
+      "team": "LAL",
       "wert": "40 Punkte",
-      "grund": "Er kam nach einem Spiel Pause zurück und traf 17 von 25 Würfen – dazu alle drei Dreier. So führte er OKC zum vierten Sieg in Folge.",
-      "newsId": "2026-12-30-okc-sga-40-bucks"
-    },
-    {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-12-29",
-      "titel": "Cooper Flagg",
-      "team": "DAL",
-      "wert": "39-11-10",
-      "grund": "39 Punkte, 11 Rebounds und 10 Assists: Das ist sein zweites Triple-Double in der NBA. Dallas hat jetzt fünfmal in Folge gewonnen.",
-      "newsId": "2026-12-30-mavs-flagg-triple-double"
-    },
-    {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-12-29",
-      "titel": "Victor Wembanyama",
-      "team": "SAS",
-      "wert": "7 Blocks",
-      "grund": "Sieben Würfe von Memphis wehrte er ab. Die Grizzlies trafen in der ersten Hälfte nur 22 Prozent ihrer Würfe.",
-      "newsId": "2026-12-30-nba-nacht-wembanyama-hawks"
+      "grund": "Nach zwei Spielen Pause kam er zurück und machte gleich 40 Punkte. Das hat er in dieser Saison schon elfmal geschafft – öfter als jeder andere.",
+      "newsId": "2026-12-30-lakers-doncic-grimes-blazers-nets"
     },
     {
       "art": "spiel",
