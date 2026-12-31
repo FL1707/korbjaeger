@@ -1,15 +1,15 @@
 {
-  "aktualisiert": "2026-12-31T06:11:00+01:00",
-  "ausgabe": "Morgenausgabe",
-  "gruss": "Guten Morgen und einen schönen Silvestertag! Gestern Abend verlor der FC Bayern in der Euroleague ganz bitter: Beşiktaş traf mit der Schlusssirene einen Dreier zum 74:72. In der BBL drehte Vechta mit einem 31:9 im letzten Viertel das Spiel gegen Oldenburg. Heute um 14 Uhr spielt ALBA zum Jahresabschluss gegen Rostock. Und heute Abend um 19 Uhr spielen Dennis Schröder und Hannes Steinbach mit Charlotte gegen die San Antonio Spurs.",
+  "aktualisiert": "2026-12-31T16:07:00+01:00",
+  "ausgabe": "Nachmittagsausgabe",
+  "gruss": "Hallo und guten Rutsch! Heute Nachmittag verlor ALBA zum Jahresabschluss mit 86:97 gegen Rostock. ALBA führte nach drei Vierteln noch, doch dann traf TJ Crockett Jr. einen Dreier nach dem anderen. In der Nacht gewann Golden State ohne Stephen Curry mit 106:105 gegen Houston. Heute Abend um 19 Uhr spielen Dennis Schröder und Hannes Steinbach mit Charlotte gegen San Antonio, um 21 Uhr Tristan da Silva mit Orlando in Indiana. Und in der Silvesternacht um 2 Uhr empfängt OKC mit Isaiah Hartenstein die Miami Heat.",
   "favoritenTeams": [
     "OKC",
     "ALBA"
   ],
   "quizId": "2026-12-31",
   "zahlDesTages": {
-    "zahl": "31:9",
-    "text": "So hoch gewann RASTA Vechta das letzte Viertel gegen Oldenburg – aus einem 74:77 wurde ein 105:86."
+    "zahl": "5 von 30",
+    "text": "So viele Dreier trafen ALBAs Spieler gegen Rostock – das sind nur rund 17 Prozent. Rostock traf 13 von 33."
   },
   "spielerDerWoche": {
     "name": "Jared McCain",
@@ -420,6 +420,99 @@
     "Kyrie Irving"
   ],
   "news": [
+    {
+      "id": "2026-12-31-alba-rostock-crockett",
+      "liga": "BBL",
+      "lang": "de",
+      "motiv": "wurf",
+      "datum": "2026-12-31",
+      "titel": "30 Punkte im letzten Viertel: Rostock gewinnt 97:86 bei ALBA",
+      "teaser": "Nach drei Vierteln führt ALBA knapp. Dann trifft Rostock einen Dreier nach dem anderen. TJ Crockett Jr. macht 29 Punkte.",
+      "text": [
+        "Zum Jahresabschluss empfing ALBA Berlin am Silvestertag die Rostock Seawolves. Die Gäste waren Tabellenzweiter – und zeigten in der Uber Arena, warum.",
+        "Zur Halbzeit lag ALBA mit 37:49 hinten. Im dritten Viertel kämpften sich die Berliner zurück. Sie gewannen es mit 31:18 und führten danach sogar mit 68:67.",
+        "Doch das letzte Viertel gehörte Rostock. Die Seawolves gewannen es mit 30:18. TJ Crockett Jr. war nicht zu stoppen: Er machte 29 Punkte und traf 7 von 11 Dreiern. Artur Konontsuk kam auf 21 Punkte, Todd Withers auf 16.",
+        "Bei ALBA war Brandon Angel mit 24 Punkten der beste Werfer. Er traf 10 von 12 Würfen. Martin Hermannsson verteilte 12 Assists. Von der Dreierlinie lief es für ALBA aber gar nicht: Nur 5 von 30 Dreiern gingen rein.",
+        "Rostock hat jetzt 10 Siege und 4 Niederlagen. ALBA steht bei 8 Siegen und 7 Niederlagen. Am 3. Januar spielt Berlin in Jena, am 6. Januar beginnt das Play-In der Champions League gegen den FC Porto."
+      ],
+      "fakten": [
+        "ALBA Berlin 86, Rostock Seawolves 97",
+        "Letztes Viertel: 18:30 für Rostock",
+        "TJ Crockett Jr. (ROS): 29 Punkte, 7 von 11 Dreiern",
+        "Brandon Angel (ALBA): 24 Punkte, 10 von 12 Würfen",
+        "Martin Hermannsson (ALBA): 12 Assists"
+      ],
+      "quellen": [
+        "easycredit-bbl.de"
+      ],
+      "tags": [],
+      "teams": [
+        "ALBA",
+        "ROS",
+        "JEN",
+        "FCP"
+      ],
+      "spieler": []
+    },
+    {
+      "id": "2026-12-31-warriors-rockets-podziemski",
+      "liga": "NBA",
+      "lang": "en",
+      "motiv": "jubel",
+      "datum": "2026-12-31",
+      "titel": "Just one point: the Warriors beat the Rockets 106:105",
+      "teaser": "Brandin Podziemski scores 26 points. Golden State wins without Stephen Curry. Houston misses the last shot.",
+      "text": [
+        "The Golden State Warriors played at home against the Houston Rockets. Stephen Curry was out again. Kevin Durant did not play for Houston.",
+        "The game was very close all night. No team was ahead by ten points or more. After three quarters, Houston led 84:83.",
+        "Brandin Podziemski was the best scorer for Golden State. He had 26 points and made 6 three-pointers. Brandon Williams scored 18 points. He made important shots in the last minutes.",
+        "Jabari Smith had 28 points for Houston. In the last second, he took a jump shot. But he missed. The Warriors won 106:105."
+      ],
+      "fakten": [
+        "Final score: Warriors 106, Rockets 105",
+        "Brandin Podziemski: 26 points, 6 three-pointers",
+        "Jabari Smith: 28 points, 11 of 17 shots",
+        "Alperen Sengun: 17 points, 10 rebounds, 9 assists"
+      ],
+      "vokabeln": [
+        {
+          "en": "close",
+          "de": "knapp, eng"
+        },
+        {
+          "en": "ahead",
+          "de": "vorne, in Führung"
+        },
+        {
+          "en": "important",
+          "de": "wichtig"
+        },
+        {
+          "en": "to miss",
+          "de": "danebenwerfen, verfehlen"
+        }
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "tags": [],
+      "teams": [
+        "GSW",
+        "HOU"
+      ],
+      "spieler": [
+        "Brandin Podziemski",
+        "Brandon Williams",
+        "Stephen Curry",
+        "Kevin Durant",
+        "Jabari Smith",
+        "Alperen Sengun",
+        "Yaxel Lendeborg",
+        "Gui Santos",
+        "Charles Bassey"
+      ]
+    },
     {
       "id": "2026-12-31-bayern-besiktas-sirene",
       "liga": "EL",
@@ -938,44 +1031,53 @@
         "BES"
       ],
       "spieler": []
-    },
-    {
-      "id": "2026-12-29-alba-rostock-silvester",
-      "liga": "BBL",
-      "lang": "de",
-      "motiv": "duell",
-      "datum": "2026-12-29",
-      "titel": "Silvester-Spiel: ALBA empfängt den Tabellenzweiten Rostock",
-      "teaser": "Am Mittwoch um 14 Uhr spielt ALBA gegen die Rostock Seawolves. Nach der Niederlage in Hamburg will Berlin wieder gewinnen.",
-      "text": [
-        "Für ALBA Berlin endet das Jahr mit einem Heimspiel. Am Silvestertag um 14 Uhr kommen die Rostock Seawolves nach Berlin.",
-        "Rostock ist gerade Tabellenzweiter. Die Seawolves haben 9 Siege und 4 Niederlagen. Ihr letztes Spiel verloren sie aber zu Hause gegen Braunschweig mit 106:109.",
-        "ALBA steht mit 8 Siegen und 6 Niederlagen auf Platz 6. Zuletzt verloren die Berliner in Hamburg mit 91:95. Sam Griesel war dort mit 21 Punkten der beste Werfer. Martin Hermannsson verteilte 13 Assists.",
-        "Danach wird es für ALBA richtig voll: Am 3. Januar um 18 Uhr spielt Berlin in Jena. Am 6. Januar um 20 Uhr beginnt dann das Play-In der Champions League gegen den FC Porto. Wer dort zwei Spiele gewinnt, kommt ins Achtelfinale."
-      ],
-      "fakten": [
-        "Anwurf: Mittwoch, 31.12., 14 Uhr, auf Dyn",
-        "Rostock: Platz 2, 9 Siege, 4 Niederlagen",
-        "ALBA: Platz 6, 8 Siege, 6 Niederlagen",
-        "Champions League: Play-In gegen Porto ab 6. Januar"
-      ],
-      "quellen": [
-        "easycredit-bbl.de",
-        "championsleague.basketball"
-      ],
-      "tags": [],
-      "teams": [
-        "ALBA",
-        "ROS",
-        "BRA",
-        "HAM",
-        "JEN",
-        "FCP"
-      ],
-      "spieler": []
     }
   ],
   "ergebnisse": [
+    {
+      "liga": "BBL",
+      "datum": "2026-12-31",
+      "runde": "14. Spieltag",
+      "heim": "ALBA",
+      "gast": "ROS",
+      "heimPkt": 86,
+      "gastPkt": 97,
+      "newsId": "2026-12-31-alba-rostock-crockett",
+      "bericht": {
+        "text": [
+          "ALBA lag zur Pause 37:49 zurück, gewann das dritte Viertel 31:18 und führte danach 68:67. Im letzten Viertel drehte Rostock auf und gewann es 30:18.",
+          "Von der Dreierlinie traf ALBA nur 5 von 30 Würfen, Rostock dagegen 13 von 33."
+        ],
+        "highlights": [
+          "TJ Crockett Jr. (ROS): 29 Punkte, 7 von 11 Dreiern",
+          "Artur Konontsuk (ROS): 21 Punkte",
+          "Brandon Angel (ALBA): 24 Punkte, 10 von 12 Würfen",
+          "Martin Hermannsson (ALBA): 17 Punkte, 12 Assists"
+        ]
+      }
+    },
+    {
+      "liga": "NBA",
+      "datum": "2026-12-30",
+      "runde": "Regular Season",
+      "heim": "GSW",
+      "gast": "HOU",
+      "heimPkt": 106,
+      "gastPkt": 105,
+      "newsId": "2026-12-31-warriors-rockets-podziemski",
+      "bericht": {
+        "text": [
+          "Ein Krimi in San Francisco: Keine Mannschaft führte jemals mit zehn Punkten. Vor dem letzten Viertel lag Houston 84:83 vorne, dann holte sich Golden State das Schlussviertel mit 23:21.",
+          "Die Warriors spielten ohne Stephen Curry, bei Houston fehlte Kevin Durant. In der letzten Sekunde verfehlte Jabari Smith Jr. einen Sprungwurf – Golden State gewann mit einem Punkt."
+        ],
+        "highlights": [
+          "Brandin Podziemski (GSW): 26 Punkte, 6 Dreier",
+          "Brandon Williams (GSW): 18 Punkte, wichtige Körbe in den letzten Minuten",
+          "Jabari Smith Jr. (HOU): 28 Punkte, 11 von 17 Würfen",
+          "Alperen Sengun (HOU): 17 Punkte, 10 Rebounds, 9 Assists"
+        ]
+      }
+    },
     {
       "liga": "NBA",
       "datum": "2026-12-30",
@@ -1590,113 +1692,6 @@
       }
     },
     {
-      "liga": "NBA",
-      "datum": "2026-12-28",
-      "runde": "Regular Season",
-      "heim": "TOR",
-      "gast": "NOP",
-      "heimPkt": 108,
-      "gastPkt": 95,
-      "bericht": {
-        "text": [
-          "Toronto gewann zu Hause klar gegen New Orleans. Zur Pause stand es nur 55:52. Direkt nach der Halbzeit gelang den Raptors ein 19:2-Lauf.",
-          "Für die Pelicans war es schon die achte Niederlage in Folge."
-        ],
-        "highlights": [
-          "RJ Barrett (TOR): 27 Punkte",
-          "Immanuel Quickley (TOR): 23 Punkte, 10 Assists",
-          "Jakob Poeltl (TOR): 20 Punkte, 10 von 11 Würfen",
-          "Saddiq Bey (NOP): 16 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-28",
-      "runde": "Regular Season",
-      "heim": "BOS",
-      "gast": "CLE",
-      "heimPkt": 134,
-      "gastPkt": 120,
-      "newsId": "2026-12-29-celtics-pritchard-12-siege",
-      "bericht": {
-        "text": [
-          "Boston gewann zum zwölften Mal in Folge. Vor dem letzten Viertel führten die Celtics nur mit zwei Punkten. Dann gelang ihnen ein 20:5-Lauf mit fünf Dreiern."
-        ],
-        "highlights": [
-          "Payton Pritchard (BOS): 28 Punkte, 7 Dreier",
-          "Jayson Tatum (BOS): 22 Punkte",
-          "Donovan Mitchell (CLE): 24 Punkte",
-          "Boston traf 21 Dreier"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-28",
-      "runde": "Regular Season",
-      "heim": "PHX",
-      "gast": "GSW",
-      "heimPkt": 110,
-      "gastPkt": 107,
-      "newsId": "2026-12-29-warriors-suns-williams",
-      "bericht": {
-        "text": [
-          "Golden State spielte ohne Stephen Curry, Draymond Green und Al Horford. Phoenix führte schon mit 23 Punkten.",
-          "Die Warriors kamen bis auf 107:108 heran. Ein letzter Dreier von Yaxel Lendeborg sprang vom Ring."
-        ],
-        "highlights": [
-          "Brandon Williams (GSW): 34 Punkte, Saisonbestwert",
-          "Devin Booker (PHX): 32 Punkte",
-          "Dejounte Murray (PHX): 23 Punkte",
-          "Georges Niang (GSW): 17 Punkte"
-        ]
-      }
-    },
-    {
-      "liga": "NBA",
-      "datum": "2026-12-28",
-      "runde": "Regular Season",
-      "heim": "DEN",
-      "gast": "MIN",
-      "heimPkt": 101,
-      "gastPkt": 113,
-      "newsId": "2026-12-29-wolves-gobert-20-rebounds",
-      "bericht": {
-        "text": [
-          "Minnesota war in Denver von Beginn an stärker und führte in der ersten Hälfte schon mit 25 Punkten. Zur Pause stand es 68:49 für die Timberwolves.",
-          "Im letzten Viertel kamen die Nuggets noch auf sieben Punkte heran. Doch Rudy Gobert traf einen weiten Wurf, und Minnesota brachte den Sieg nach Hause. Denvers Serie von vier Siegen ist damit vorbei."
-        ],
-        "highlights": [
-          "Jaden McDaniels (MIN): 25 Punkte",
-          "Rudy Gobert (MIN): 17 Punkte, 20 Rebounds",
-          "Nikola Jokić (DEN): 32 Punkte",
-          "Minnesota holte 56 Rebounds, Denver nur 37"
-        ]
-      }
-    },
-    {
-      "liga": "BBL",
-      "datum": "2026-12-28",
-      "runde": "14. Spieltag",
-      "heim": "FCB",
-      "gast": "LUD",
-      "heimPkt": 96,
-      "gastPkt": 90,
-      "newsId": "2026-12-29-bayern-ludwigsburg-spitzenspiel",
-      "bericht": {
-        "text": [
-          "Im Spitzenspiel Erster gegen Zweiter führten die Bayern fünf Minuten vor Schluss schon 83:66. Ludwigsburg kam noch bis auf 92:88 heran, doch München brachte den Sieg ins Ziel."
-        ],
-        "highlights": [
-          "Andreas Obst (FCB): 20 Punkte",
-          "Ishmael Leggett (LUD): 22 Punkte",
-          "Ludwigsburg: nur 10 von 31 Dreiern",
-          "11.500 Fans im ausverkauften SAP Garden"
-        ]
-      }
-    },
-    {
       "liga": "DBB",
       "datum": "2026-11-30",
       "runde": "WM-Quali · Gruppe K",
@@ -1740,20 +1735,6 @@
     }
   ],
   "spielplan": [
-    {
-      "liga": "NBA",
-      "zeit": "2026-12-31T04:00:00+01:00",
-      "heim": "GSW",
-      "gast": "HOU"
-    },
-    {
-      "liga": "BBL",
-      "zeit": "2026-12-31T14:00:00+01:00",
-      "heim": "ALBA",
-      "gast": "ROS",
-      "tv": "DYN",
-      "info": "14. Spieltag · mit ALBA"
-    },
     {
       "liga": "NBA",
       "zeit": "2026-12-31T19:00:00+01:00",
@@ -2278,7 +2259,7 @@
   "tabellen": {
     "nbaWest": {
       "name": "NBA West",
-      "stand": "Stand: 31.12., 6 Uhr · nach den Spielen vom 30.12. (US-Zeit), Houston – Golden State lief noch",
+      "stand": "Stand: 31.12., 16 Uhr · nach allen Spielen vom 30.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2308,7 +2289,7 @@
         {
           "team": "HOU",
           "s": 22,
-          "n": 10
+          "n": 11
         },
         {
           "team": "MIN",
@@ -2347,7 +2328,7 @@
         },
         {
           "team": "GSW",
-          "s": 16,
+          "s": 17,
           "n": 17
         },
         {
@@ -2374,7 +2355,7 @@
     },
     "nbaOst": {
       "name": "NBA Ost",
-      "stand": "Stand: 31.12., 6 Uhr · nach den Spielen vom 30.12. (US-Zeit), Houston – Golden State lief noch",
+      "stand": "Stand: 31.12., 16 Uhr · nach allen Spielen vom 30.12. (US-Zeit)",
       "zonen": [
         {
           "von": 1,
@@ -2470,7 +2451,7 @@
     },
     "bbl": {
       "name": "BBL",
-      "stand": "Stand: 31.12. · 14. Spieltag: heute um 14 Uhr noch ALBA – Rostock",
+      "stand": "Stand: 31.12. · nach dem 14. Spieltag",
       "zonen": [
         {
           "von": 1,
@@ -2500,7 +2481,7 @@
         },
         {
           "team": "ROS",
-          "s": 9,
+          "s": 10,
           "n": 4
         },
         {
@@ -2521,7 +2502,7 @@
         {
           "team": "ALBA",
           "s": 8,
-          "n": 6
+          "n": 7
         },
         {
           "team": "FRA",
@@ -3000,7 +2981,7 @@
         "reb": 4.1,
         "ast": 3.9
       },
-      "notiz": "Fehlte bei der 107:110-Niederlage in Phoenix. Brandon Williams machte 34 Punkte."
+      "notiz": "Fehlte auch beim 106:105 gegen Houston. Brandin Podziemski machte 26 Punkte."
     },
     {
       "name": "Franz Wagner",
@@ -3105,7 +3086,7 @@
       "nummer": "11",
       "position": "Guard",
       "stats": {
-        "spiele": 31,
+        "spiele": 32,
         "pkt": 25.7,
         "reb": 3.0,
         "ast": 6.1
@@ -4573,6 +4554,26 @@
   },
   "auffaellig": [
     {
+      "art": "spieler",
+      "liga": "BBL",
+      "datum": "2026-12-31",
+      "titel": "TJ Crockett Jr.",
+      "team": "ROS",
+      "wert": "7 von 11 Dreiern",
+      "grund": "Mit 29 Punkten führte er Rostock zum 97:86 in Berlin. Vor allem im letzten Viertel traf er, als Rostock das Spiel noch drehte.",
+      "newsId": "2026-12-31-alba-rostock-crockett"
+    },
+    {
+      "art": "spiel",
+      "liga": "NBA",
+      "datum": "2026-12-30",
+      "heim": "GSW",
+      "gast": "HOU",
+      "wert": "Nur 1 Punkt!",
+      "grund": "Golden State gewann ohne Stephen Curry mit 106:105. Houston hatte in der letzten Sekunde den Ball – doch der Wurf von Jabari Smith Jr. ging daneben.",
+      "newsId": "2026-12-31-warriors-rockets-podziemski"
+    },
+    {
       "art": "spiel",
       "liga": "EL",
       "datum": "2026-12-30",
@@ -4594,6 +4595,16 @@
     },
     {
       "art": "spieler",
+      "liga": "BBL",
+      "datum": "2026-12-31",
+      "titel": "Brandon Angel",
+      "team": "ALBA",
+      "wert": "10 von 12 Würfen",
+      "grund": "Er machte 24 Punkte und war ALBAs bester Werfer gegen Rostock. Trotzdem reichte es nicht zum Sieg.",
+      "newsId": "2026-12-31-alba-rostock-crockett"
+    },
+    {
+      "art": "spieler",
       "liga": "NBA",
       "datum": "2026-12-30",
       "titel": "Miles Bridges",
@@ -4601,36 +4612,6 @@
       "wert": "11 von 14 Würfen",
       "grund": "Er machte 33 Punkte und traf dabei 6 von 8 Dreiern. Zusammen mit Devin Booker (36 Punkte) führte er Phoenix zum Sieg gegen Philadelphia.",
       "newsId": "2026-12-31-suns-booker-bridges-76ers"
-    },
-    {
-      "art": "spiel",
-      "liga": "NBA",
-      "datum": "2026-12-30",
-      "heim": "UTA",
-      "gast": "NYK",
-      "wert": "44 Punkte im 1. Viertel",
-      "grund": "In nur zwölf Minuten machten die Knicks 44 Punkte. Trotzdem lag Utah später vorne – erst im letzten Viertel holten sich die Knicks den Sieg.",
-      "newsId": "2026-12-31-nba-nacht-knicks-raptors-celtics"
-    },
-    {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-12-30",
-      "titel": "RJ Barrett",
-      "team": "TOR",
-      "wert": "35 Punkte",
-      "grund": "Er traf 12 von 20 Würfen beim 113:100 gegen Washington. Schon zwei Tage vorher war er mit 27 Punkten Torontos bester Werfer.",
-      "newsId": "2026-12-31-nba-nacht-knicks-raptors-celtics"
-    },
-    {
-      "art": "spieler",
-      "liga": "NBA",
-      "datum": "2026-12-29",
-      "titel": "Cooper Flagg",
-      "team": "DAL",
-      "wert": "39-11-10",
-      "grund": "39 Punkte, 11 Rebounds und 10 Assists beim 115:99 gegen Miami – ein Triple-Double mit fast 40 Punkten.",
-      "newsId": "2026-12-30-mavs-flagg-triple-double"
     }
   ],
   "legacyGestellt": [
