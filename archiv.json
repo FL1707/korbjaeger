@@ -2,6 +2,62 @@
   "hinweis": "Ältere Artikel, die aus data.json herausgefallen sind. Gleicher Aufbau wie data.json/news. Neueste zuerst; Artikel älter als 4 Wochen werden gelöscht.",
   "news": [
     {
+      "id": "2026-12-30-pacers-comeback-oubre",
+      "liga": "NBA",
+      "lang": "en",
+      "motiv": "korb",
+      "datum": "2026-12-30",
+      "titel": "23 points behind – and they still win! Oubre hits the winning three",
+      "teaser": "The Indiana Pacers beat the LA Clippers 120:118. They were 23 points behind. Kelly Oubre Jr. makes a three-pointer with 7.7 seconds left.",
+      "text": [
+        "The Indiana Pacers did something amazing. They were 23 points behind the Los Angeles Clippers in the third quarter. But they did not give up.",
+        "With five minutes left, the Pacers were still 15 points behind. Then they scored 23 points, and the Clippers scored only 6. Indiana scored 40 points in the last quarter.",
+        "With 7.7 seconds left, Kelly Oubre Jr. got the ball in the corner. He shot a three-pointer – and it went in! Indiana won 120:118. The Clippers had one last shot, but Brandon Ingram missed.",
+        "Pascal Siakam was the best scorer for Indiana with 26 points. Oubre had 19 points. For the Clippers, rookie Keaton Wagler scored 21 points."
+      ],
+      "fakten": [
+        "Final score: Pacers 120, Clippers 118",
+        "Indiana was 23 points behind",
+        "Kelly Oubre Jr.: winning three with 7.7 seconds left",
+        "Pacers: 40 points in the fourth quarter"
+      ],
+      "vokabeln": [
+        {
+          "en": "to give up",
+          "de": "aufgeben"
+        },
+        {
+          "en": "behind",
+          "de": "hinten, im Rückstand"
+        },
+        {
+          "en": "to miss",
+          "de": "danebenwerfen, verfehlen"
+        },
+        {
+          "en": "amazing",
+          "de": "unglaublich, erstaunlich"
+        }
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "tags": [],
+      "teams": [
+        "IND",
+        "LAC"
+      ],
+      "spieler": [
+        "Kelly Oubre Jr.",
+        "Pascal Siakam",
+        "Obi Toppin",
+        "Aaron Nesmith",
+        "Keaton Wagler",
+        "Brandon Ingram"
+      ]
+    },
+    {
       "id": "2026-12-29-wolves-gobert-20-rebounds",
       "liga": "NBA",
       "lang": "de",
@@ -134,6 +190,125 @@
         "Tristan da Silva",
         "Franz Wagner",
         "Victor Wembanyama"
+      ]
+    },
+    {
+      "id": "2026-12-29-vorschau-euroleague-bayern-besiktas",
+      "liga": "EL",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-29",
+      "titel": "Euroleague zum Jahresende: Bayern empfängt Beşiktaş",
+      "teaser": "Heute und morgen spielt die Euroleague ihre 20. Runde. Der FC Bayern trifft am Mittwoch um 20 Uhr auf Beşiktaş Istanbul. Auch in der Bundesliga geht es weiter.",
+      "text": [
+        "Zwischen Weihnachten und Silvester ist im Basketball viel los. In der Euroleague steht die 20. Runde an. Die Spiele verteilen sich auf Dienstag und Mittwoch.",
+        "Der FC Bayern spielt am Mittwoch um 20 Uhr zu Hause gegen Beşiktaş Istanbul. In der Bundesliga sind die Münchner Tabellenführer. In der Euroleague läuft es dagegen nicht gut: Bayern hat erst 5 von 19 Spielen gewonnen. Beşiktaş hat 6 Siege und ist nur knapp vor den Bayern. Mit einem Sieg könnten die Münchner also gleichziehen.",
+        "Schon heute Abend gibt es ein Spitzenspiel: Fenerbahçe Istanbul empfängt um 18:45 Uhr Panathinaikos Athen. Das ist der Zweite gegen den Dritten der Tabelle. Tabellenführer Olympiakos Piräus spielt am Mittwoch in Villeurbanne.",
+        "Auch die Bundesliga spielt den 14. Spieltag zu Ende. Heute um 18:30 Uhr empfängt Trier den Mitteldeutschen BC. Um 20 Uhr trifft Würzburg auf Jena. Jena ist Tabellenletzter, hat aber am Sonntag nach Verlängerung gegen Oldenburg gewonnen. Am Mittwoch folgen drei weitere Spiele, unter anderem Braunschweig gegen Hamburg."
+      ],
+      "fakten": [
+        "FC Bayern – Beşiktaş: Mittwoch, 20 Uhr",
+        "Bayern in der Euroleague: 5 Siege, 14 Niederlagen",
+        "Beşiktaş: 6 Siege, 13 Niederlagen",
+        "Fenerbahçe – Panathinaikos: Dienstag, 18:45 Uhr"
+      ],
+      "quellen": [
+        "euroleaguebasketball.net",
+        "easycredit-bbl.de"
+      ],
+      "tags": [],
+      "teams": [
+        "FCB",
+        "BES",
+        "FEN",
+        "PAO",
+        "OLY",
+        "ASV",
+        "TRI",
+        "MBC",
+        "WUE",
+        "JEN",
+        "OLD",
+        "BRA",
+        "HAM"
+      ],
+      "spieler": []
+    },
+    {
+      "id": "2026-12-29-bayern-ludwigsburg-spitzenspiel",
+      "liga": "BBL",
+      "lang": "de",
+      "motiv": "jubel",
+      "datum": "2026-12-29",
+      "titel": "Spitzenspiel gewonnen: Bayern schlagen Ludwigsburg 96:90",
+      "teaser": "Der Tabellenführer gewinnt vor 11.500 Fans gegen den Zweiten. Andreas Obst macht 20 Punkte. Am Ende wird es aber noch einmal spannend.",
+      "text": [
+        "Das Spitzenspiel der Bundesliga hat der FC Bayern gewonnen. Der Tabellenführer schlug die MHP RIESEN Ludwigsburg mit 96:90. Der SAP Garden in München war mit 11.500 Fans ausverkauft.",
+        "Andreas Obst traf schon in den ersten Minuten zwei Dreier. Am Ende hatte er 20 Punkte und war der beste Werfer der Bayern. Alle fünf Freiwürfe gingen bei ihm rein. Justinian Jessup kam auf 14 Punkte, Duane Washington Jr. auf 13.",
+        "Fünf Minuten vor Schluss führte München schon 83:66. Doch dann machten die Bayern Fehler. 22 Sekunden vor dem Ende stand es plötzlich nur noch 92:88. Mehr schaffte Ludwigsburg aber nicht. Bayern-Trainer Anton Gavel war mit den letzten Minuten trotzdem nicht zufrieden.",
+        "Bester Werfer bei Ludwigsburg war Ishmael Leggett mit 22 Punkten. Die Riesen hatten vorher fünfmal in Folge gewonnen. Diesmal trafen sie nur 10 von 31 Dreiern.",
+        "Bayern hat jetzt 12 Siege und 2 Niederlagen. Neuer Tabellenzweiter sind die Rostock Seawolves. Schon am Mittwoch um 20 Uhr spielen die Bayern in der Euroleague gegen Beşiktaş Istanbul. Auch dieses Spiel ist ausverkauft."
+      ],
+      "fakten": [
+        "Endstand: Bayern 96, Ludwigsburg 90",
+        "Andreas Obst (FCB): 20 Punkte",
+        "Ishmael Leggett (LUD): 22 Punkte",
+        "Zuschauer: 11.500 (ausverkauft)",
+        "Bayern: 12 Siege, 2 Niederlagen"
+      ],
+      "quellen": [
+        "easycredit-bbl.de"
+      ],
+      "tags": [],
+      "teams": [
+        "FCB",
+        "LUD",
+        "ROS",
+        "BES"
+      ],
+      "spieler": []
+    },
+    {
+      "id": "2026-12-29-warriors-suns-williams",
+      "liga": "NBA",
+      "lang": "de",
+      "motiv": "duell",
+      "datum": "2026-12-29",
+      "titel": "Ohne Curry knapp verloren – Brandon Williams macht 34 Punkte",
+      "teaser": "Golden State verliert in Phoenix 107:110. Die Warriors lagen schon 23 Punkte hinten und kamen fast noch zurück. Devin Booker macht 32 Punkte für die Suns.",
+      "text": [
+        "Die Golden State Warriors mussten in Phoenix ohne Stephen Curry spielen. Auch Draymond Green und Al Horford waren nicht dabei. Am Ende verloren die Warriors knapp mit 107:110.",
+        "Lange sah es nach einem klaren Sieg für Phoenix aus. Die Suns führten zwischendurch mit 23 Punkten. Zweieinhalb Minuten vor Schluss stand es noch 107:97 für Phoenix.",
+        "Dann holten die Warriors auf. 18 Sekunden vor dem Ende traf Brandon Williams zwei Freiwürfe zum 107:108. Devin Booker verwandelte danach zwei Freiwürfe für Phoenix. Yaxel Lendeborg versuchte es noch mit einem Dreier aus der Ecke, doch der Ball sprang vom Ring.",
+        "Brandon Williams kam von der Bank und war mit 34 Punkten der beste Werfer des Spiels. So viele Punkte hatte er in dieser Saison noch nie gemacht. Er traf 13 von 15 Freiwürfen. Auch Georges Niang schaffte mit 17 Punkten seinen Saisonbestwert.",
+        "Bei Phoenix machte Booker 32 Punkte, 17 davon schon im ersten Viertel. Dejounte Murray kam auf 23 Punkte. Golden State hat jetzt 16 Siege und 17 Niederlagen. In der Nacht auf Donnerstag um 4 Uhr spielen die Warriors zu Hause gegen Houston."
+      ],
+      "fakten": [
+        "Endstand: Suns 110, Warriors 107",
+        "Brandon Williams (GSW): 34 Punkte, Saisonbestwert",
+        "Devin Booker (PHX): 32 Punkte",
+        "Größter Rückstand der Warriors: 23 Punkte",
+        "Ohne Curry: 4 Siege, 10 Niederlagen in dieser Saison"
+      ],
+      "quellen": [
+        "ESPN",
+        "AP"
+      ],
+      "tags": [],
+      "teams": [
+        "GSW",
+        "PHX",
+        "HOU"
+      ],
+      "spieler": [
+        "Brandon Williams",
+        "Stephen Curry",
+        "Draymond Green",
+        "Al Horford",
+        "Yaxel Lendeborg",
+        "Georges Niang",
+        "Devin Booker",
+        "Dejounte Murray"
       ]
     },
     {
@@ -7194,389 +7369,6 @@
         "LeBron James",
         "Joel Embiid",
         "Jaylen Brown"
-      ]
-    },
-    {
-      "id": "2026-12-02-jazz-drehen-warriors",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "jubel",
-      "datum": "2026-12-02",
-      "tags": [],
-      "titel": "21 Punkte zurück: Utah gewinnt in Golden State",
-      "teaser": "Die Warriors führten schon mit 21 Punkten. Dann drehten die Utah Jazz das Spiel und gewannen 114:110. Ace Bailey machte so viele Punkte wie noch nie in dieser Saison.",
-      "text": [
-        "Am Anfang lief alles für die Golden State Warriors. Sie führten zu Hause gegen Utah mit bis zu 21 Punkten. Zur Halbzeit stand es 60:47.",
-        "Doch die Jazz kamen zurück. Im dritten Viertel gelang ihnen ein 15:3-Lauf. Vor dem letzten Viertel stand es 74:74. Dann brachte Jusuf Nurkić Utah mit einem Korbleger in Führung. Darryn Peterson traf einen Dreier, wurde dabei gefoult und verwandelte auch den Freiwurf – ein Vier-Punkte-Spiel zur 10-Punkte-Führung.",
-        "Bester Werfer war Ace Bailey mit 26 Punkten. So viele hatte er in dieser Saison noch nie. Utah hatte vorher elf Spiele hintereinander in der Halle der Warriors verloren – der letzte Sieg dort war im Januar 2020.",
-        "Bei Golden State machte Rookie Yaxel Lendeborg 22 Punkte. Am selben Tag war er zum besten Rookie des Monats im Westen gewählt worden. Brandin Podziemski kam auf 21 Punkte. Die Warriors hatten vorher neun Heimspiele in Folge gewonnen. Stephen Curry fehlte verletzt. Er hofft, am Montag in New Orleans wieder zu spielen."
-      ],
-      "fakten": [
-        "Endstand: Warriors 110, Jazz 114",
-        "Größter Rückstand der Jazz: 21 Punkte",
-        "Ace Bailey: 26 Punkte (Saisonbestwert)",
-        "Darryn Peterson: 19 Punkte",
-        "Jusuf Nurkić: 9 Punkte, 7 Rebounds, 9 Assists",
-        "Yaxel Lendeborg (GSW): 22 Punkte, 8 Rebounds",
-        "Die Warriors klauten 16-mal den Ball"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "GSW",
-        "UTA"
-      ],
-      "spieler": [
-        "Ace Bailey",
-        "Darryn Peterson",
-        "Keyonte George",
-        "Brice Sensabaugh",
-        "Jusuf Nurkić",
-        "Yaxel Lendeborg",
-        "Brandin Podziemski",
-        "Draymond Green",
-        "Stephen Curry"
-      ]
-    },
-    {
-      "id": "2026-12-02-bulls-drehen-knicks",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "jubel",
-      "datum": "2026-12-02",
-      "tags": [],
-      "titel": "17 Punkte aufgeholt: Bulls schlagen die Knicks",
-      "teaser": "Chicago lag gegen New York schon 71:88 hinten. Dann drehten die Bulls das Spiel und gewannen 123:117 – der vierte Sieg in Folge.",
-      "text": [
-        "Im dritten Viertel sah alles nach einem Sieg für die New York Knicks aus. Sie führten in Chicago mit 88:71. Doch die Bulls gaben nicht auf.",
-        "Mit einem 18:2-Lauf kamen sie bis auf einen Punkt heran. Im letzten Viertel trafen die Bulls 7 von 11 Dreiern. Sechs Minuten vor Schluss gingen sie in Führung und gaben sie nicht mehr ab.",
-        "Den wichtigsten Wurf machte Matas Buzelis: 66 Sekunden vor dem Ende traf er einen Dreier, genau als die Wurfuhr ablief. Buzelis und Jalen Smith machten je 26 Punkte. Für Smith war das so viel wie noch nie zuvor – er stellte seinen Karrierebestwert ein. Josh Giddey verteilte 12 Assists.",
-        "Bei New York traf Jalen Brunson 27 Punkte. Karl-Anthony Towns schaffte sein 20. Double-Double in Folge seit Saisonbeginn. Das hat bei den Knicks noch nie jemand zum Saisonstart geschafft. Chicago hat nach einem schwachen Start nun sieben der letzten zehn Spiele gewonnen."
-      ],
-      "fakten": [
-        "Endstand: Bulls 123, Knicks 117",
-        "Größter Rückstand: 17 Punkte (71:88)",
-        "Matas Buzelis: 26 Punkte",
-        "Jalen Smith: 26 Punkte, 6 Dreier",
-        "Josh Giddey: 12 Assists",
-        "Karl-Anthony Towns (NYK): 23 Punkte, 13 Rebounds"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "CHI",
-        "NYK"
-      ],
-      "spieler": [
-        "Matas Buzelis",
-        "Jalen Smith",
-        "Jordan Hawkins",
-        "Josh Giddey",
-        "Tre Jones",
-        "Noa Essengue",
-        "Jalen Brunson",
-        "Karl-Anthony Towns",
-        "Mikal Bridges",
-        "OG Anunoby"
-      ]
-    },
-    {
-      "id": "2026-12-02-siakam-38-cleveland",
-      "liga": "NBA",
-      "lang": "en",
-      "motiv": "korb",
-      "datum": "2026-12-02",
-      "tags": [],
-      "titel": "Pascal Siakam scores 38 – and Haliburton is back",
-      "teaser": "Pascal Siakam scored 38 points. Indiana won 124:107 in Cleveland. Tyrese Haliburton played again after a long break.",
-      "text": [
-        "Pascal Siakam had his best game of the season. He made 17 of his 23 shots and scored 38 points. The Indiana Pacers won 124:107 in Cleveland.",
-        "There was more good news for Indiana: Tyrese Haliburton was back on the court. It was his first game since October. He scored 12 points and had 6 assists in the first half.",
-        "The fourth quarter was all Indiana. The Pacers won it 31:16. Donovan Mitchell scored 27 points for the Cavaliers, but Cleveland lost for the fourth time in a row."
-      ],
-      "fakten": [
-        "Final score: Cavaliers 107, Pacers 124",
-        "Pascal Siakam: 38 points, 17 of 23 shots",
-        "Tyrese Haliburton: 12 points, 6 assists",
-        "Donovan Mitchell (CLE): 27 points",
-        "4th quarter: 31:16 for Indiana"
-      ],
-      "vokabeln": [
-        {
-          "en": "season",
-          "de": "Saison, Spielzeit"
-        },
-        {
-          "en": "shot",
-          "de": "Wurf"
-        },
-        {
-          "en": "to be back",
-          "de": "zurück sein"
-        },
-        {
-          "en": "court",
-          "de": "Spielfeld"
-        },
-        {
-          "en": "in a row",
-          "de": "hintereinander"
-        }
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "IND",
-        "CLE"
-      ],
-      "spieler": [
-        "Pascal Siakam",
-        "Tyrese Haliburton",
-        "Kelly Oubre Jr.",
-        "T.J. McConnell",
-        "Donovan Mitchell",
-        "Sam Merrill"
-      ]
-    },
-    {
-      "id": "2026-12-02-sixers-maxey-lebron",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "duell",
-      "datum": "2026-12-02",
-      "tags": [],
-      "titel": "Ballgewinn und Korbleger: Maxey rettet die 76ers",
-      "teaser": "Philadelphia lag gegen Memphis im letzten Viertel hinten. Ein Ballgewinn von Tyrese Maxey brachte die Wende – 103:97.",
-      "text": [
-        "Lange sah es so aus, als würden die Memphis Grizzlies in Philadelphia gewinnen. Doch am Ende drehten die 76ers auf. Die letzten Punkte des Spiels gingen 15:2 an Philadelphia.",
-        "Beim Stand von 97:97 schnappte sich Tyrese Maxey den Ball von Ty Jerome. Er lief allein zum Korb und legte den Ball zum 99:97 hinein. Danach traf LeBron James noch einen Wurf aus der Mitteldistanz. Die Fans riefen „MVP! MVP!“ für Maxey.",
-        "Maxey kam auf 29 Punkte, LeBron auf 20 Punkte. Er traf 9 von 12 Würfen. Joel Embiid holte ein Double-Double mit 14 Punkten und 11 Rebounds. Mit 17 Siegen und 5 Niederlagen ist Philadelphia das beste Team im Osten. Schon heute Nacht um 1 Uhr kommt Nikola Jokić mit Denver."
-      ],
-      "fakten": [
-        "Endstand: 76ers 103, Grizzlies 97",
-        "Schlusslauf: 15:2 für Philadelphia",
-        "Tyrese Maxey: 29 Punkte",
-        "LeBron James: 20 Punkte, 7 Rebounds, 7 Assists",
-        "Joel Embiid: 14 Punkte, 11 Rebounds",
-        "Cedric Coward (MEM): 24 Punkte"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "PHI",
-        "MEM",
-        "DEN"
-      ],
-      "spieler": [
-        "Tyrese Maxey",
-        "LeBron James",
-        "Joel Embiid",
-        "VJ Edgecombe",
-        "Dominick Barlow",
-        "Cedric Coward",
-        "Cam Spencer",
-        "Ty Jerome",
-        "Nikola Jokić"
-      ]
-    },
-    {
-      "id": "2026-12-02-barnes-39-rockets",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "wurf",
-      "datum": "2026-12-02",
-      "tags": [],
-      "titel": "Erst 41, dann 39 Punkte: Barnes trifft und trifft",
-      "teaser": "Scottie Barnes machte in Houston 39 Punkte. Trotzdem gewannen die Rockets 119:114 – ihr fünfter Sieg in Folge.",
-      "text": [
-        "Scottie Barnes ist gerade kaum zu stoppen. Am Sonntag hatte er gegen Denver 41 Punkte gemacht. Jetzt legte er in Houston 39 Punkte nach. Dazu kamen 9 Assists.",
-        "Gewonnen haben aber die Rockets. Kevin Durant machte 23 Punkte und 9 Assists. Reed Sheppard traf zwei Minuten vor Schluss einen wichtigen Dreier zum 112:104. Barnes machte danach noch acht Punkte in etwas mehr als einer Minute – doch es reichte nicht.",
-        "Houston hat jetzt fünfmal hintereinander gewonnen. Mit 17 Siegen und 5 Niederlagen stehen die Rockets im Westen ganz oben, gemeinsam mit San Antonio. Zu Hause hat Houston erst ein einziges Spiel verloren."
-      ],
-      "fakten": [
-        "Endstand: Rockets 119, Raptors 114",
-        "Scottie Barnes (TOR): 39 Punkte, 9 Assists",
-        "Kevin Durant: 23 Punkte, 9 Assists",
-        "Alperen Sengun: 19 Punkte, 10 Rebounds",
-        "Houston: 5 Siege in Folge"
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "HOU",
-        "TOR",
-        "SAS"
-      ],
-      "spieler": [
-        "Scottie Barnes",
-        "Kevin Durant",
-        "Alperen Sengun",
-        "Amen Thompson",
-        "Reed Sheppard",
-        "Tari Eason",
-        "Immanuel Quickley",
-        "Jakob Poeltl"
-      ]
-    },
-    {
-      "id": "2026-12-02-bbl-euroleague-geht-weiter",
-      "liga": "BBL",
-      "lang": "de",
-      "motiv": "pokal",
-      "datum": "2026-12-02",
-      "tags": [],
-      "titel": "Pause vorbei: Bayern gegen Paris, ALBA in Weißenfels",
-      "teaser": "Nach der Länderspielpause geht es weiter. Am Donnerstag spielt der FC Bayern in der Euroleague, am Sonntag wartet das Top-Spiel gegen Bonn.",
-      "text": [
-        "Wegen der Länderspiele hatten Bundesliga und Euroleague Pause – die Bundesliga sogar fast zwei Wochen. Am Donnerstag geht es wieder los. Um 18:30 Uhr empfangen die Skyliners Frankfurt die Würzburg Baskets.",
-        "Um 20 Uhr spielt der FC Bayern in der Euroleague zu Hause gegen Paris Basketball. Die Münchner haben bisher 4 Siege und 10 Niederlagen. Paris hat schon 8 Spiele gewonnen.",
-        "Am Sonntag um 18 Uhr steigt das Top-Spiel der Bundesliga: Tabellenführer FC Bayern (9 Siege, 1 Niederlage) gegen den Vierten aus Bonn. ALBA Berlin spielt schon um 15 Uhr beim MBC in Weißenfels. Am Dienstag um 20 Uhr muss ALBA dann in der Champions League bei Igokea ran."
-      ],
-      "fakten": [
-        "Do., 18:30 Uhr: Frankfurt – Würzburg (BBL)",
-        "Do., 20:00 Uhr: FC Bayern – Paris (Euroleague)",
-        "So., 15:00 Uhr: MBC – ALBA (BBL)",
-        "So., 18:00 Uhr: FC Bayern – Bonn (BBL)",
-        "Di., 20:00 Uhr: Igokea – ALBA (Champions League)"
-      ],
-      "quellen": [
-        "easyCredit BBL",
-        "Euroleague"
-      ],
-      "teams": [
-        "FCB",
-        "PBB",
-        "FRA",
-        "WUE",
-        "BON",
-        "ALBA",
-        "MBC",
-        "IGO"
-      ],
-      "spieler": []
-    },
-    {
-      "id": "2026-12-02-nba-mittwoch-vorschau",
-      "liga": "NBA",
-      "lang": "de",
-      "motiv": "duell",
-      "datum": "2026-12-02",
-      "tags": [],
-      "titel": "Rückspiel für OKC, Wagner gegen Flagg: Die Nacht der Deutschen",
-      "teaser": "Heute Nacht sind fast alle deutschen NBA-Spieler im Einsatz. OKC trifft schon wieder auf Brooklyn, Orlando spielt in Dallas.",
-      "text": [
-        "Erst am Montag hat Oklahoma City in Brooklyn gewonnen. In der Nacht auf Donnerstag um 2 Uhr gibt es das Rückspiel – diesmal in Oklahoma City. Isaiah Hartenstein und Moritz Wagner können sich also gleich wieder unter dem Korb begegnen.",
-        "Ebenfalls um 2 Uhr spielt Orlando in Dallas. Franz Wagner und Tristan da Silva treffen auf Cooper Flagg. Der junge Mavericks-Star macht in dieser Saison über 24 Punkte pro Spiel – fast genau so viele wie Franz Wagner.",
-        "Schon um 1:30 Uhr spielen Dennis Schröder und Hannes Steinbach mit Charlotte in Boston. Um 1 Uhr empfängt Philadelphia mit LeBron James die Denver Nuggets mit Nikola Jokić. Und um 2 Uhr ist Luka Dončić mit den Lakers in New Orleans zu Gast."
-      ],
-      "fakten": [
-        "1:00 Uhr: 76ers – Nuggets",
-        "1:30 Uhr: Celtics – Hornets (Schröder, Steinbach)",
-        "2:00 Uhr: Thunder – Nets (Hartenstein, M. Wagner)",
-        "2:00 Uhr: Mavericks – Magic (F. Wagner, da Silva)",
-        "2:00 Uhr: Pelicans – Lakers"
-      ],
-      "quellen": [
-        "ESPN",
-        "NBA.com"
-      ],
-      "teams": [
-        "OKC",
-        "BKN",
-        "DAL",
-        "ORL",
-        "BOS",
-        "CHA",
-        "PHI",
-        "DEN",
-        "NOP",
-        "LAL"
-      ],
-      "spieler": [
-        "Isaiah Hartenstein",
-        "Moritz Wagner",
-        "Shai Gilgeous-Alexander",
-        "Franz Wagner",
-        "Tristan da Silva",
-        "Cooper Flagg",
-        "Dennis Schröder",
-        "Hannes Steinbach",
-        "LeBron James",
-        "Nikola Jokić",
-        "Luka Dončić"
-      ]
-    },
-    {
-      "id": "2026-12-02-klay-fast-bei-ray-allen",
-      "liga": "NBA",
-      "lang": "en",
-      "motiv": "dreier",
-      "datum": "2026-12-02",
-      "tags": [],
-      "titel": "Seven threes: Klay Thompson is close to Ray Allen",
-      "teaser": "Klay Thompson made seven 3-pointers. Miami beat Atlanta 105:100. Giannis Antetokounmpo also scored 27 points.",
-      "text": [
-        "Klay Thompson was on fire in Miami. He made seven 3-pointers and scored 27 points. The Heat beat the Atlanta Hawks 105:100.",
-        "Klay now has 2,972 threes in his career. He needs only one more to tie Ray Allen. Then they share third place on the all-time list. Only Stephen Curry and James Harden have more.",
-        "Giannis Antetokounmpo also scored 27 points. With 54 seconds left, he scored the basket that broke the tie. The Hawks had won six games in a row. Now their streak is over. Jalen Johnson scored 29 points for Atlanta."
-      ],
-      "fakten": [
-        "Final score: Heat 105, Hawks 100",
-        "Klay Thompson: 27 points, 7 threes",
-        "Giannis Antetokounmpo: 27 points, 9 rebounds",
-        "Jalen Johnson (ATL): 29 points",
-        "Klay's career threes: 2,972"
-      ],
-      "vokabeln": [
-        {
-          "en": "to be on fire",
-          "de": "einen Lauf haben, alles treffen"
-        },
-        {
-          "en": "career",
-          "de": "Laufbahn, Karriere"
-        },
-        {
-          "en": "to tie",
-          "de": "gleichziehen; auch: ausgleichen"
-        },
-        {
-          "en": "all-time list",
-          "de": "ewige Bestenliste"
-        },
-        {
-          "en": "streak",
-          "de": "Serie"
-        }
-      ],
-      "quellen": [
-        "ESPN",
-        "AP"
-      ],
-      "teams": [
-        "MIA",
-        "ATL"
-      ],
-      "spieler": [
-        "Klay Thompson",
-        "Giannis Antetokounmpo",
-        "Davion Mitchell",
-        "Pelle Larsson",
-        "Bam Adebayo",
-        "Jalen Johnson",
-        "Nickeil Alexander-Walker",
-        "Luguentz Dort",
-        "Onyeka Okongwu"
       ]
     }
   ]
